@@ -261,13 +261,15 @@
     "平口 良司（明治大学）"
    ],
    "date": "2026-10-01",
-   "abstract": "",
+   "abstract": "In this paper, we construct a monetary endogenous growth model with idiosyncratic risk in capital formation and study the relationship between monetary policy and economic growth. The model features two types of consumption goods, namely cash goods and credit goods, with money being required to purchase cash goods. We ï¬ rst show that when the inflation rate is low, capital accumulation and economic growth are encouraged. As the inflation rate increases, the economic growth rate begins to decline. Therefore, the nominal interest rate and the economic growth rate have an inverted-U relationship. We next show that the Friedman rule of setting the nominal interest rate to zero is not the optima",
    "doi": "",
    "venue": "RIETI ディスカッション・ペーパー",
    "sources": [
+    "NEP 金融政策 (nep-mon)",
     "RIETI ディスカッション・ペーパー"
    ],
    "groups": [
+    "global",
     "jp"
    ],
    "countries": [],
@@ -370,13 +372,15 @@
     "関口 訓央（コンサルティングフェロー）"
    ],
    "date": "2026-09-28",
-   "abstract": "",
+   "abstract": "This paper examines the post-disaster effectiveness of countermeasures available to Japanese SMEs. Based on a unique survey of over 3, 500 SMEs, we document a stark disconnect: subjective evaluations of property insurance are lowest for earthquakes but highest for storms—a ranking that reverses for public relief and loans, likely reflecting differences in the predictability of disaster classes. These perceptions, however, correlate weakly with objective accounting measures. Crucially, despite these perceptual mismatches and the inherent noise in SME accounting data, proactive strategic changes yield robust, positive financial results. Furthermore, Business Continuity Plans (BCPs) generally f",
    "doi": "",
    "venue": "RIETI ディスカッション・ペーパー",
    "sources": [
+    "NEP 東南・東アジア (nep-sea)",
     "RIETI ディスカッション・ペーパー"
    ],
    "groups": [
+    "japan",
     "jp"
    ],
    "countries": [],
@@ -35301,17 +35305,21 @@
     "Ji Yeol Jimmy Oh"
    ],
    "date": "2027-01-01",
-   "abstract": "",
+   "abstract": "We show that supply-side effects arising from the bond holdings of open-end mutual funds affect corporate credit risk. In our model, open-end funds are reluctant to roll over bonds with weak prospects, fearing future outflows. This lowers rollover prices, enhancing equityholders’ default incentives, and increases credit risk. Empirically, we find that in firms with weak prospects, fund holding shares increase CDS spreads, and more so when flows are more sensitive to performance. We provide direct evidence for the relevance of the rollover channel, use two quasi-experiments and an instrument to address endogeneity concerns, and rule out reverse causality via reaching-for-yield.",
    "doi": "10.1016/j.jfineco.2026.104396",
    "venue": "Journal of Financial Economics",
    "sources": [
-    "Journal of Financial Economics"
+    "Journal of Financial Economics",
+    "NEP コーポレートファイナンス (nep-cfn)"
    ],
    "groups": [
+    "global",
     "journal"
    ],
    "countries": [],
-   "tags": [],
+   "tags": [
+    "ARRAY(0x5e38174e0710)"
+   ],
    "first_seen": "2026-11-16",
    "japan": false,
    "econometrics": false,
@@ -35446,13 +35454,15 @@
     "打越 文弥（シンガポールマネジメント大学）"
    ],
    "date": "2026-11-17",
-   "abstract": "",
+   "abstract": "The increasing educational attainment of women and the associated delay in marriage have been proposed as demographic factors contributing to a reduction in occupational gender segregation, but few studies have directly examined the extent to which these compositional changes have in fact contributed to this decline. This study examines how much change has taken place in occupational gender segregation among Japanese employees since 1980, the extent to which compositional shifts in educational attainment and marital status have contributed to this change, and whether such patterns differ by age group. Using harmonized Population Census data from Japan covering 164 occupational titles from 19",
    "doi": "",
    "venue": "RIETI ディスカッション・ペーパー",
    "sources": [
+    "NEP 東南・東アジア (nep-sea)",
     "RIETI ディスカッション・ペーパー"
    ],
    "groups": [
+    "japan",
     "jp"
    ],
    "countries": [],
@@ -42920,7 +42930,9 @@
     "global"
    ],
    "countries": [],
-   "tags": [],
+   "tags": [
+    "inflation; state-dependent models; menu cost; mean-field games; strategic complementarities; nonlinearities"
+   ],
    "first_seen": "2026-12-04",
    "japan": false,
    "econometrics": false,
@@ -43969,10 +43981,10 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
     "cs.IT",
     "econ.EM",
-    "math.ST"
+    "math.ST",
+    "stat.ME"
    ],
    "first_seen": "2026-12-07",
    "japan": false,
@@ -44045,6 +44057,7 @@
    "doi": "",
    "venue": "arXiv econ.EM",
    "sources": [
+    "NEP 計量時系列 (nep-ets)",
     "arXiv econ.EM(計量経済学)"
    ],
    "groups": [
@@ -44083,9 +44096,9 @@
    ],
    "countries": [],
    "tags": [
-    "q-fin.GN",
     "cs.CL",
-    "econ.EM"
+    "econ.EM",
+    "q-fin.GN"
    ],
    "first_seen": "2026-12-07",
    "japan": false,
@@ -44115,8 +44128,8 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
-    "econ.EM"
+    "econ.EM",
+    "stat.ME"
    ],
    "first_seen": "2026-12-07",
    "japan": false,
@@ -44277,9 +44290,9 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ML",
     "cs.LG",
-    "econ.EM"
+    "econ.EM",
+    "stat.ML"
    ],
    "first_seen": "2026-12-07",
    "japan": false,
@@ -44332,10 +44345,10 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ML",
     "econ.EM",
     "math.ST",
-    "stat.ME"
+    "stat.ME",
+    "stat.ML"
    ],
    "first_seen": "2026-12-07",
    "japan": false,
@@ -44362,9 +44375,9 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
     "econ.EM",
-    "stat.AP"
+    "stat.AP",
+    "stat.ME"
    ],
    "first_seen": "2026-12-07",
    "japan": false,
@@ -44447,9 +44460,9 @@
    ],
    "countries": [],
    "tags": [
-    "q-fin.ST",
     "econ.EM",
     "physics.soc-ph",
+    "q-fin.ST",
     "stat.AP"
    ],
    "first_seen": "2026-12-07",
@@ -44559,8 +44572,8 @@
    ],
    "countries": [],
    "tags": [
-    "math.OC",
-    "econ.EM"
+    "econ.EM",
+    "math.OC"
    ],
    "first_seen": "2026-12-07",
    "japan": false,
@@ -44618,9 +44631,9 @@
    ],
    "countries": [],
    "tags": [
-    "econ.EM",
     "cs.AI",
-    "cs.CL"
+    "cs.CL",
+    "econ.EM"
    ],
    "first_seen": "2026-12-07",
    "japan": false,
@@ -44893,9 +44906,9 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
     "cs.LG",
-    "econ.EM"
+    "econ.EM",
+    "stat.ME"
    ],
    "first_seen": "2026-12-07",
    "japan": false,
@@ -44920,9 +44933,9 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
     "econ.EM",
-    "math.ST"
+    "math.ST",
+    "stat.ME"
    ],
    "first_seen": "2026-12-07",
    "japan": false,
@@ -44975,6 +44988,2240 @@
    "countries": [],
    "tags": [],
    "first_seen": "2026-12-07",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:論文金融研究所dpsの掲載について": {
+   "title": "（論文）金融研究所DPSの掲載について",
+   "url": "http://www.boj.or.jp/research/imes/dps/dps261210.htm",
+   "authors": [],
+   "date": "2026-12-10",
+   "abstract": "",
+   "doi": "",
+   "venue": "日本銀行(WP・日銀レビュー等)",
+   "sources": [
+    "日本銀行(WP・日銀レビュー等)"
+   ],
+   "groups": [
+    "jp"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": true,
+   "econometrics": false,
+   "lang": "ja"
+  },
+  "t:workmodechoicesacrosscreativetaskstagesknowledgesharingandcommunicationinhybridwork": {
+   "title": "Work-mode Choices across Creative Task Stages: Knowledge sharing and communication in hybrid work",
+   "url": "http://www.rieti.go.jp/jp/publications/summary/26120007.html",
+   "authors": [
+    "浜口 伸明（ファカルティフェロー）"
+   ],
+   "date": "2026-12-08",
+   "abstract": "",
+   "doi": "",
+   "venue": "RIETI ディスカッション・ペーパー",
+   "sources": [
+    "RIETI ディスカッション・ペーパー"
+   ],
+   "groups": [
+    "jp"
+   ],
+   "countries": [],
+   "tags": [
+    "ディスカッション・ペーパー（英語）"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": true,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:samedestinationdifferenteyesfdiandtraderesponsestomediacoverageofgeopoliticalrisk": {
+   "title": "Same Destination, Different Eyes: FDI and trade responses to media coverage of geopolitical risk",
+   "url": "http://www.rieti.go.jp/jp/publications/summary/26120006.html",
+   "authors": [
+    "LI Haonan（早稲田大学）",
+    "戸堂 康之（ファカルティフェロー）"
+   ],
+   "date": "2026-12-08",
+   "abstract": "",
+   "doi": "",
+   "venue": "RIETI ディスカッション・ペーパー",
+   "sources": [
+    "RIETI ディスカッション・ペーパー"
+   ],
+   "groups": [
+    "jp"
+   ],
+   "countries": [],
+   "tags": [
+    "ディスカッション・ペーパー（英語）"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": true,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:alocalnonparametrictestforgrangercausality": {
+   "title": "A Local Nonparametric Test for Granger Causality",
+   "url": "https://d.repec.org/n?u=RePEc:tin:wpaper:20260098&r=&r=ets",
+   "authors": [
+    "Sicco Kooiker"
+   ],
+   "date": "2026-12-01",
+   "abstract": "Granger causality between two time series may only be observable in some periods, and the distribution of economic and financial time series may change over time. The nonparametric Diksâ€“Panchenko (DP) test pools the distributions at all points in time, and measures conditional dependence in the time-averaged distribution. As a result, it can lose power when Granger causality is only present in some periods, and it can reject when the distribution changes over time, although there is no Granger causality at any point in time. We propose a local version of the DP test that weights the observations with exponentially decaying weights around each point in time. We derive its asymptotic normal ",
+   "doi": "",
+   "venue": "NEP 計量時系列 (nep-ets)",
+   "sources": [
+    "NEP 計量時系列 (nep-ets)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "Time-varying Granger causality, Nonparametric Granger causality, Density esti mation, Exponential smoothing"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:efficiencygainsinstructuralvectorautoregressionswithmultipleproxies": {
+   "title": "Efficiency Gains in Structural Vector Autoregressions with Multiple Proxies",
+   "url": "https://d.repec.org/n?u=RePEc:diw:diwwpp:dp2190&r=&r=ets",
+   "authors": [
+    "Martin Bruns",
+    "Helmut Lütkepohl",
+    "James McNeil"
+   ],
+   "date": "2026-01-01",
+   "abstract": "In structural vector autoregressive (VAR) analysis, proxies for a structural shock are sometimes chosen by aggregating a range of instruments or by choosing a single one from a set of possibilities according to some criterion. Alternatively, one could use the disaggregate instruments as a set of proxies or choose all candidate proxies and identify a shock by multiple instruments. The two alternative approaches are compared and it is shown that using multiple instruments can lead to substantially more efficient estimates of the impact effects and impulse responses of shocks of interest.",
+   "doi": "",
+   "venue": "NEP 計量時系列 (nep-ets)",
+   "sources": [
+    "NEP 計量時系列 (nep-ets)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "Structural vector autoregression, instrumental variables, proxy VAR, two-stage least squares estimation"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:structuralbreaksintimevaryingparametersofpanelmodelsabayesianapproach": {
+   "title": "Structural Breaks in Time-Varying Parameters of Panel Models: A Bayesian Approach",
+   "url": "https://d.repec.org/n?u=RePEc:fip:fedkrw:104161&r=&r=ets",
+   "authors": [
+    "Trambak Banerjee",
+    "Padma Sharma"
+   ],
+   "date": "2026-11-24",
+   "abstract": "A Bayesian framework for change-point detection in panel models improves extant methods by addressing distinct break points across covariates.",
+   "doi": "",
+   "venue": "NEP 計量時系列 (nep-ets)",
+   "sources": [
+    "NEP 計量時系列 (nep-ets)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "Bayesian inference; structural breaks; time-varying parameters; interactive fixed effects; panel data; spike-and-slab priors"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:modelingandforecastingfinancialtailriskwithscalemixtureskewtinnovations": {
+   "title": "Modeling and Forecasting Financial Tail Risk with Scale-Mixture Skew-t Innovations",
+   "url": "https://d.repec.org/n?u=RePEc:arx:papers:2612.02999&r=&r=ets",
+   "authors": [
+    "Cathy W. S. Chen",
+    "Edward M. H. Lin",
+    "Yasuhiro Omori"
+   ],
+   "date": "2026-12-01",
+   "abstract": "This study proposes a generalized skewed distribution based on a scale mixture of normals, combined with exponential GARCH dynamics, to capture volatility persistence, skewness, and heavy tails within a coherent framework for joint Value-at-Risk (VaR) and Expected Shortfall (ES) forecasting. By estimating the skewness parameter separately from the target quantile, while retaining the asymmetric Laplace distribution as a special case, the proposed framework provides greater flexibility in capturing tail asymmetry and improves tail-risk characterization. We adopt a Bayesian approach for parameter estimation and forecasting, which accounts for parameter uncertainty. In addition, we introduce a ",
+   "doi": "",
+   "venue": "NEP 計量時系列 (nep-ets)",
+   "sources": [
+    "NEP 計量時系列 (nep-ets)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:volsdefactorlearningsymbolicfactorsforstochasticvolatilityforecasting": {
+   "title": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting",
+   "url": "https://d.repec.org/n?u=RePEc:arx:papers:2612.03947&r=&r=ets",
+   "authors": [
+    "Sayan Dhan",
+    "Selvaraju Natarajan"
+   ],
+   "date": "2026-12-01",
+   "abstract": "Accurate financial volatility forecasts help investors assess market risk and make informed investment decisions. While symbolic factor discovery has advanced stock return prediction, its integration with stochastic volatility modelling remains less explored. We propose VolSDEFactor, a framework that integrates symbolic factor discovery with stochastic volatility forecasting. A grammar masked policy uses a shared structure aware Transformer to generate formulas conditioned on partial expressions, retained factors, and their fitted decoder coefficients. The discovered factors parameterize a local Ornstein-Uhlenbeck process whose analytic conditional moments yield forward volatility forecasts.",
+   "doi": "",
+   "venue": "NEP 計量時系列 (nep-ets)",
+   "sources": [
+    "NEP 計量時系列 (nep-ets)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:diffusionofthecorrelationmatrixofstockreturnsempiricalpatternsandamodeldrivenbythevolatilityofriskfactors": {
+   "title": "Diffusion of the correlation matrix of stock returns: empirical patterns and a model driven by the volatility of risk factors",
+   "url": "https://d.repec.org/n?u=RePEc:arx:papers:2612.04096&r=&r=ets",
+   "authors": [
+    "Sebastien Valeyre"
+   ],
+   "date": "2026-12-01",
+   "abstract": "Measuring how the correlation matrix of stock returns changes over time is difficult, because the changes of the true matrix are hidden by measurement noise. We use five minute returns and reduce the matrix of 500 stocks to 23 market-neutral risk factors built from financial information, which makes it possible to measure the increments of the matrix. We characterise them by two patterns: the growth with the time lag of their largest eigenvalue, and the distribution of their eigenvalues. We consider a model in which only the volatilities of the risk factors are stochastic, a stochastic volatility model with constant correlations applied to the factors instead of the assets. Because the facto",
+   "doi": "",
+   "venue": "NEP 計量時系列 (nep-ets)",
+   "sources": [
+    "NEP 計量時系列 (nep-ets)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:augmentinglstmperformanceonfinancialtimeseriesforecastingviaarchitecturesearch": {
+   "title": "Augmenting LSTM performance on financial time series forecasting via architecture search",
+   "url": "https://d.repec.org/n?u=RePEc:arx:papers:2612.01811&r=&r=ets",
+   "authors": [
+    "Gianluca Peri",
+    "Francesco D'Angelo",
+    "Andrea Nocentini",
+    "Pier Paolo Panti",
+    "Duccio Fanelli"
+   ],
+   "date": "2026-12-01",
+   "abstract": "Modern machine learning models for financial time series forecasting, e.g. DeepLOB, leverage ad hoc architectures, characterized by strong inductive biases, to achieve state-of-the-art performance. We show that the architectural tailoring can be avoided, with minimal performance losses, by deploying appropriate NAS (Neural Architecture Search) techniques on LSTM (Long Short-Term Memory) models. The result of this novel paradigm is a machine learning framework capable of working on diverse kinds of financial time series data (e.g. top-of-the-book data, full LOB, etc.) without any adjustments. Furthermore, our benchmarking efforts employ the lens of classification-with-rejection, that to the b",
+   "doi": "",
+   "venue": "NEP 計量時系列 (nep-ets)",
+   "sources": [
+    "NEP 計量時系列 (nep-ets)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:multifractalflexiblydetrendedfluctuationanalysisasfeatureengineeringforattentionaugmentedlstmcommoditypriceforecasting": {
+   "title": "Multifractal Flexibly Detrended Fluctuation Analysis as Feature Engineering for Attention-Augmented LSTM Commodity Price Forecasting",
+   "url": "https://d.repec.org/n?u=RePEc:arx:papers:2611.35157&r=&r=ets",
+   "authors": [
+    "Ahmad Nasser",
+    "Syed M. Abdullah"
+   ],
+   "date": "2026-11-01",
+   "abstract": "This paper investigates whether rolling multifractal regime descriptors, computed via Multifractal Flexibly Detrended Fluctuation Analysis (MFFDFA), can improve deep-learning-based commodity return forecasting. We implement a vectorised MFFDFA algorithm following Rak and Zi\\k{e}ba (2015) and extract rolling estimates of the generalised Hurst exponent $h(q)$, spectrum width $\\Delta\\alpha$, and spectrum asymmetry as auxiliary input features for an attention-augmented Long Short-Term Memory (LSTM) network. The hybrid model is compared against a baseline LSTM trained on standard price-based features, using identical architecture, hyperparameters, and chronological train/validation/test splits ac",
+   "doi": "",
+   "venue": "NEP 計量時系列 (nep-ets)",
+   "sources": [
+    "NEP 計量時系列 (nep-ets)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:predictinginflationusingobservationdrivenneuralnetworkensembles": {
+   "title": "Predicting Inflation Using Observation-Driven Neural Network Ensembles",
+   "url": "https://d.repec.org/n?u=RePEc:tin:wpaper:20260097&r=&r=ets",
+   "authors": [
+    "Sicco Kooiker",
+    "Janneke van Brummelen",
+    "Julia Schaumburg"
+   ],
+   "date": "2026-12-01",
+   "abstract": "We propose an observation-driven neural network framework in which the parameters change over time using an updating scheme based on past forecast errors. The framework combines the flexibility of neural networks with observation-driven parameter dynamics, allowing for online learning without repeated re-estimation. To address sensitivity to hyperparameter choices, we combine neural networks with different configurations using weights estimated by recursive least squares. We derive sufficient conditions for invertibility of a restricted neural network filter and establish consistency and asymptotic forecast optimality of the recursively estimated combination weights. We apply the framework t",
+   "doi": "",
+   "venue": "NEP 計量時系列 (nep-ets)",
+   "sources": [
+    "NEP 計量時系列 (nep-ets)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:meanrevertingneuralcontrolledstochasticdifferentialequationsforfinancialvolatilityforecasting": {
+   "title": "Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting",
+   "url": "https://d.repec.org/n?u=RePEc:arx:papers:2612.05357&r=&r=ets",
+   "authors": [
+    "Sayan Dhan",
+    "Aryan Bhambu",
+    "Selvaraju Natarajan"
+   ],
+   "date": "2026-12-01",
+   "abstract": "Financial volatility forecasting remains challenging due to volatility persistence, nonstationarity, and abrupt market fluctuations. Existing structured neural stochastic differential equations (SDEs) incorporate observations through learned transformations rather than directly using changes in the observed path to drive latent dynamics. We propose a mean-reverting neural controlled stochastic differential equation (ReC-SDE) that decomposes the latent drift into learnable coordinate wise mean reversion and an observation path controlled neural term, while retaining multiplicative latent diffusion. This decomposition enables direct responses to observed fluctuations while counteracting excess",
+   "doi": "",
+   "venue": "NEP 計量時系列 (nep-ets)",
+   "sources": [
+    "NEP 計量時系列 (nep-ets)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:economictailriskdynamicsusingpaneldataanddoublepooling": {
+   "title": "Economic Tail Risk Dynamics: Using Panel Data and Double-Pooling",
+   "url": "https://d.repec.org/n?u=RePEc:tin:wpaper:20260096&r=&r=ets",
+   "authors": [
+    "Yicong Lin",
+    "Andre Lucas",
+    "Shiqi Ye"
+   ],
+   "date": "2026-12-01",
+   "abstract": "We propose a novel Double-Pooling (DP) framework for jointly estimating time-varying economic tail risk measures, e.g., Growth-at-Risk (GaR) and Growth Expected Shortfall (GES), for connected economic regions using a panel of low-frequency economic time series. The new method filters these risk dynamics simultaneously for different levels of extreme risk by pooling information across both time, the cross-section, and tail areas. It does so using a nonlinear three-factor model motivated by extreme value theory, with score-driven dynamics and a penalized distribution-free objective function. An application of the DP model to 14 European economies over the period 1961-2026 shows that the new ap",
+   "doi": "",
+   "venue": "NEP 計量時系列 (nep-ets)",
+   "sources": [
+    "NEP 計量時系列 (nep-ets)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "dynamic tail estimation, score-driven models, Extreme Value Theory, Growth-at-Risk, quantile and expected shortfall modeling"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:privatesectorperspectivesonmsmechallengesandaseansupportinitiatives": {
+   "title": "Private Sector Perspectives on MSME Challenges and ASEAN Support Initiatives",
+   "url": "https://d.repec.org/n?u=RePEc:era:wpaper:dp-2026-05&r=&r=sea",
+   "authors": [
+    "Megawati",
+    "Dionisius A. Narjoko",
+    "Ressita Ramadhani",
+    "Cynthia Eka Wahyuni",
+    "Gil Gonzales",
+    "Anthony Patrick Chua",
+    "Angelito A. Bombarda Jr."
+   ],
+   "date": "2026-11-13",
+   "abstract": "Micro, small, and medium-sized enterprises (MSMEs) in the Association of Southeast Asian Nations (ASEAN) continue to face interconnected challenges in market access, finance, trade integration, digitalisation, and the green transition. A regional survey of 106 respondents in the 11 ASEAN Member States shows that the category of market access, trade integration, and standards is the most serious constraint, while businesses also face challenges in finding overseas buyers and accessing trade finance. Existing ASEAN MSME initiatives show potential but have limited reach: overall awareness is only 20.75%, while 80.2% of respondents have never participated in ASEANâ€™s MSME initiatives. This pape",
+   "doi": "",
+   "venue": "NEP 東南・東アジア (nep-sea)",
+   "sources": [
+    "NEP 東南・東アジア (nep-sea)"
+   ],
+   "groups": [
+    "japan"
+   ],
+   "countries": [],
+   "tags": [
+    "-"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:closingthegapsenablingphilippinesmestoadoptcircularpracticestoreduceplasticpollution": {
+   "title": "Closing the Gaps: Enabling Philippine SMEs to Adopt Circular Practices to Reduce Plastic Pollution",
+   "url": "https://d.repec.org/n?u=RePEc:era:wpaper:pb-2026-08&r=&r=sea",
+   "authors": [
+    "Celine Kusnadi",
+    "Nobuhiro Aizawa",
+    "Indradi Faisal Ibrahim"
+   ],
+   "date": "2026-10-30",
+   "abstract": "Small and medium-sized enterprises (SMEs) are important actors across plastic packaging-intensive Philippine value chains. In 2023, the country had 114, 675 SMEs employing 3.1 million people, about a third of employment in registered establishments (DTI, 2024). Yet circular economy policy is built around large producers, leaving SMEs outside the obligations, incentives, and guidance it creates. The CIRCONOMICS (Circular Economics for Business Transformation) training workshop in Manila on 30 September 2025 shows that targeted capacity building works: participantsâ€™ weakest areas at baseline, extended producer responsibility (EPR) and policy awareness, improved most. It also shows its limits",
+   "doi": "",
+   "venue": "NEP 東南・東アジア (nep-sea)",
+   "sources": [
+    "NEP 東南・東アジア (nep-sea)"
+   ],
+   "groups": [
+    "japan"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:financefortheclimatetransitionharmonisingaseangreenbankingframeworks": {
+   "title": "Finance for the Climate Transition: Harmonising ASEAN Green Banking Frameworks",
+   "url": "https://d.repec.org/n?u=RePEc:era:wpaper:pb-2026-07&r=&r=sea",
+   "authors": [
+    "Economic Research Institute for ASEAN and East Asia (ERIA)",
+    "Romora Edward Sitorus",
+    "Nobuhiro Aizawa",
+    "Alloysius Joko Purwanto",
+    "Citra Amanda",
+    "Inka Yusgiantoro"
+   ],
+   "date": "2026-09-29",
+   "abstract": "ASEANâ€™s green banking practices remain fragmented, with banks and supervisors operating under different national approaches and voluntary international standards. This fragmentation can raise the cost of cross-border green and transition finance and limit the mobilisation of capital for the regionâ€™s low-carbon transition. Building on the ASEAN Taxonomy for Sustainable Finance, this Policy Brief proposes a regional green banking interoperability framework based on eight principles covering governance, target-setting, risk management, market development, emissions accounting, stakeholder engagement, assurance, and capacity building. A common framework would provide banks and supervisors wi",
+   "doi": "",
+   "venue": "NEP 東南・東アジア (nep-sea)",
+   "sources": [
+    "NEP 東南・東アジア (nep-sea)"
+   ],
+   "groups": [
+    "japan"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:causesandconsequencesofhyperinflationthecaseofindonesiaduringthe1960s": {
+   "title": "Causes and Consequences of Hyperinflation: The Case of Indonesia during the 1960s",
+   "url": "https://d.repec.org/n?u=RePEc:auu:hpaper:140&r=&r=sea",
+   "authors": [
+    "Pierre van der Eng"
+   ],
+   "date": "2026-11-01",
+   "abstract": "This paper analyses Indonesia's experience with hyperinflation during the 1960s. Inflation accelerated due to the rapid increases in the money supply generated by huge and growing government budget deficits financed largely with advances from the country's central bank, aggravated by excess demand. At its peak, the magnitude of inflation was not known due to government bans on the publication of economic data and media censorship in Indonesia. Using reports by correspondents in Indonesia in foreign media, the paper identifies key consequences of high inflation for Indonesia's financial sector, companies, wage earners, and consumers. Discontent with high inflation supported calls for regime c",
+   "doi": "",
+   "venue": "NEP 東南・東アジア (nep-sea)",
+   "sources": [
+    "NEP 東南・東アジア (nep-sea)",
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global",
+    "japan"
+   ],
+   "countries": [],
+   "tags": [
+    "inflation, prices, economic growth, monetary policy, Indonesia"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:competingwithchinainthirdmarkets": {
+   "title": "Competing with China in Third Markets",
+   "url": "https://d.repec.org/n?u=RePEc:diw:diwwpp:dp2189&r=&r=sea",
+   "authors": [
+    "Sonali Chowdhry",
+    "Katharina Erhardt",
+    "Julian Hinz"
+   ],
+   "date": "2026-01-01",
+   "abstract": "Between 2002 and 2024 China’s goods exports grew more than seven-fold and its share of world exports rose from 7.6% to 16%, increasingly concentrated in the capital and technology-intensive products in which advanced economies have long specialised. Using bilateral trade data from BACI over 2002–2024, we document three facts about this “second” China shock. First, China’s export basket has reallocated decisively toward more complex products and converged on the export structures of the EU and its high-income partners. Second, this convergence has been accompanied by widespread displacement of advanced economy exporters in third markets, concentrated in complex manufacturing. Third, the incid",
+   "doi": "",
+   "venue": "NEP 東南・東アジア (nep-sea)",
+   "sources": [
+    "NEP 東南・東アジア (nep-sea)"
+   ],
+   "groups": [
+    "japan"
+   ],
+   "countries": [],
+   "tags": [
+    "China, export competition, market shares, third markets, industrial policy"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:canlabourproductivitygrowthoffsetchinasdemographicheadwindsadynamiccomputablegeneralequilibriumanalysis": {
+   "title": "Can Labour Productivity Growth Offset China's Demographic Headwinds? A Dynamic Computable General Equilibrium Analysis",
+   "url": "https://d.repec.org/n?u=RePEc:cop:wpaper:g-374&r=&r=sea",
+   "authors": [
+    "Xiujian Peng",
+    "Guillaume Marois"
+   ],
+   "date": "2026-11-01",
+   "abstract": "China's demographic transition, characterised by persistently low fertility, rapid population ageing and a shrinking labour force, raises fundamental questions about its long-run economic prospects. This paper employs CHINAGEM, a recursive-dynamic computable general equilibrium model, integrated with demographic, education and labour-force projections, to examine how labour productivity improvements can mitigate demographic contraction through 2100. Six scenarios combine three fertility assumptions with two education pathways, while two counterfactual simulations quantify the contributions of education-driven and total labour productivity improvements. The results show that productivity impr",
+   "doi": "",
+   "venue": "NEP 東南・東アジア (nep-sea)",
+   "sources": [
+    "NEP 東南・東アジア (nep-sea)"
+   ],
+   "groups": [
+    "japan"
+   ],
+   "countries": [],
+   "tags": [
+    "Demographic transition, Labour productivity, Human capital, Dynamic computable general equilibrium (CGE) model, China"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:relatingcorporatesustainabilityengagementwithenvironmentalqualityempiricalevidencefromindiausingwebaiandearthobservationdata": {
+   "title": "Relating corporate sustainability engagement with environmental quality: Empirical evidence from India using webAI and earth observation data",
+   "url": "https://d.repec.org/n?u=RePEc:zbw:zewdip:344835&r=&r=sea",
+   "authors": [
+    "Schmidt, Sebastian",
+    "Jain, Devika",
+    "Dahlke, Johannes",
+    "Kinne, Jan",
+    "Dehghan, Robert Shahin",
+    "Gandhi, Shaily",
+    "Kim, Rockli",
+    "Subramanian, S. V."
+   ],
+   "date": "2026-01-01",
+   "abstract": "Environmental pollution remains a critical challenge in developing countries. This paper thus investigates the relationship between corporate sustainability engagement and the environmental conditions of the districts in which firms operate across districts in India. Operationalising organisational websites, we apply deep learning methods to construct firm-level sustainability engagement scores and aggregate them to the district level. We combine these indicators with earth-observation measures of air pollution and vegetation and estimate district-level regressions using spatial lag models to account for spatial dependencies. We find that more polluted districts host more sustainability-enga",
+   "doi": "",
+   "venue": "NEP 東南・東アジア (nep-sea)",
+   "sources": [
+    "NEP 東南・東アジア (nep-sea)"
+   ],
+   "groups": [
+    "japan"
+   ],
+   "countries": [],
+   "tags": [
+    "WebAI, sustainability engagement, air pollution, spatial regression analysis"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:entrepreneurialsoftskillsandsocialnormsexperimentalevidencefromruralindia": {
+   "title": "Entrepreneurial Soft Skills and Social Norms: Experimental Evidence from Rural India",
+   "url": "https://d.repec.org/n?u=RePEc:ces:ceswps:_13164&r=&r=sea",
+   "authors": [
+    "Sofia Amaral",
+    "Isis Gaddis",
+    "Shirleen Manzur",
+    "Alreena Pinto",
+    "Jayati Sethi",
+    "Raisa Sherif"
+   ],
+   "date": "2026-01-01",
+   "abstract": "Can soft skills interventions help entrepreneurs navigate prevailing gender norms? To investigate this question, we implement a gender-stratified RCT among 2, 550 micro-entrepreneurs in rural India, combining a soft skills training program with spousal data and a novel norms-elicitation framework. Over a two-year horizon, the training increases average profits and sales by 8 percent. However, this aggregate effect masks a sharp divergence: while male entrepreneurs sustain intensive-margin growth, firm-performance gains for female-led businesses fully dissipate by year two. We demonstrate that this divergence is driven by the normative environment and asymmetric household spillovers. The inte",
+   "doi": "",
+   "venue": "NEP 東南・東アジア (nep-sea)",
+   "sources": [
+    "NEP 東南・東アジア (nep-sea)"
+   ],
+   "groups": [
+    "japan"
+   ],
+   "countries": [],
+   "tags": [
+    "entrepreneurship, social norms, soft skills, household dynamics, spillovers"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:coreinfrastructureforaitransformationthecurrentstateandimplicationsofthekoreanserverindustry": {
+   "title": "Core Infrastructure for AI Transformation: The Current State and Implications of the Korean Server Industry",
+   "url": "https://d.repec.org/n?u=RePEc:ris:kieter:023964&r=&r=sea",
+   "authors": [
+    "Jongki Kim"
+   ],
+   "date": "2026-10-31",
+   "abstract": "Since the emergence of generative AI, the server market has been growing rapidly as demand for data centers surges due to the acceleration of AI transformation (AX). Going forward, the server market is expected to shift from the training phase of large language models (LLMs) to a focus on inference-based demand for actual service implementation, which will drive further growth. Servers have evolved beyond mere IT infrastructure to become the core foundation for processing and storing the exploding volume of data worldwide, as well as a key indicator of AI competitiveness. This is also why global Big Tech companies such as Meta and Amazon are designing their own servers. Within the server ind",
+   "doi": "",
+   "venue": "NEP 東南・東アジア (nep-sea)",
+   "sources": [
+    "NEP 東南・東アジア (nep-sea)"
+   ],
+   "groups": [
+    "japan"
+   ],
+   "countries": [],
+   "tags": [
+    "servers; data centers; AI transformation; digital transformation; industrial competitiveness"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:theonlywayisupasymmetricexchangeratepassthroughinscrapeddailypricedata": {
+   "title": "The only way is up? Asymmetric exchange rate pass-through in scraped daily price data",
+   "url": "https://d.repec.org/n?u=RePEc:ice:wpaper:wp103&r=&r=mon",
+   "authors": [
+    "Alisar Nakour",
+    "Bjarni G. Einarsson",
+    "Thorsteinn S. Sveinsson",
+    "Palmar Thorsteinsson"
+   ],
+   "date": "2026-11-01",
+   "abstract": "Exchange rate changes can have significant effects on prices in small and open economies such as Iceland. This paper examines exchange rate pass-through in Icelandic food and beverage prices using both daily and monthly data. A high-frequency price index is constructed from retail price data and local projection methods are applied to estimate the effects of exchange rate movements on domestic food prices. The results indicate that pass-through is asymmetric: depreciations of the Icelandic króna against the euro lead to significant and persistent price increases, while appreciations have weaker and often insignificant effects. The findings highlight the importance of accounting for asymmetri",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:inflationcomponentspilloversandthelimitsofmonetarysovereigntyininflationtargetingeurope": {
+   "title": "Inflation component spillovers and the limits of monetary sovereignty in inflation-targeting Europe",
+   "url": "https://d.repec.org/n?u=RePEc:ehl:lserod:142271&r=&r=mon",
+   "authors": [
+    "Stenfors, Alexis",
+    "Gabauer, David",
+    "Shabani, Mimoza",
+    "Toporowski, Jan"
+   ],
+   "date": "2026-11-30",
+   "abstract": "This study examines inflation component spillovers across five European economies operating under inflation-targeting monetary arrangements during 1995–2024. Using the model-free connectedness approach applied to twelve CPI components, we find that cross-border spillovers dominate domestic inflation dynamics. Inflation shocks extend beyond energy and food to housing, transport, and furnishings, while non-tradable sectors remain relatively insulated. The empirical findings reveal a mismatch between nationally defined inflation benchmarks and an increasingly transnational inflation process. For inflation-targeting central banks, identifying the origin and propagation of inflationary pressures ",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "ARRAY(0x5e381733c318)"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:wholesalecbdconpublicpermissionlessblockchainschallengestradeoffsanddesignchoices": {
+   "title": "Wholesale CBDC on public permissionless blockchains: Challenges, trade-offs, and design choices",
+   "url": "https://d.repec.org/n?u=RePEc:snb:snbecs:2026-15&r=&r=mon",
+   "authors": [
+    "Jan Camenisch",
+    "Julien Donnet",
+    "Simon Lavater",
+    "Thomas Moser"
+   ],
+   "date": "2026-01-01",
+   "abstract": "Stablecoins are the dominant settlement asset on public permissionless blockchains, but as private money they expose users to credit and liquidity risk and can trade away from par. Wholesale central bank digital currency (wCBDC) offers settlement in central bank money, free of credit risk, but has so far been implemented only on permissioned platforms. This paper examines the feasibility of issuing wCBDC on public permissionless blockchains, where tokenized financial activity is growing. It does not advocate such a step. Rather, it analyzes the safeguards such a design would require, focusing on direct Layer-1 issuance as the case in which the central bank has the least control over the unde",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "Wholesale CBDC, Tokenized reserves, Public permissionless blockchains, Distributed ledger technology (DLT), Stablecoins, Settlement finality"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:itscomplicatedtheimpactofwagesoninflation": {
+   "title": "It's complicated - The impact of wages on inflation",
+   "url": "https://d.repec.org/n?u=RePEc:ice:wpaper:wp105&r=&r=mon",
+   "authors": [
+    "Thórarinn G. Pétursson"
+   ],
+   "date": "2026-11-01",
+   "abstract": "How strongly do labour cost increases feed through to consumer price inflation, and does the relationship change over time? Using Icelandic data since the early 1990s, we analyse the direct pass-through of labour costs using a reduced-form Phillips curve and alternative local projection specifications. We find significant pass-through over the full sample, but substantial time variation in its magnitude and persistence. Passthrough was relatively weak in the years leading up to the global pandemic but has increased considerably in recent years, reflecting both a stronger short-run effect and greater propagation of labour cost increases. The effects also appear to be statedependent, with pass",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:thegeographyoffinancialfrictions": {
+   "title": "The geography of financial frictions",
+   "url": "https://d.repec.org/n?u=RePEc:ecb:ecbwps:20263312&r=&r=mon",
+   "authors": [
+    "Haas, Alexander",
+    "Jamilov, Rustam"
+   ],
+   "date": "2026-11-01",
+   "abstract": "This paper studies the aggregate implications of the geography of financial frictions faced by firms in Europe. Using proprietary data from the European Central Bank’s Survey on the Access to Finance of Enterprises, we document substantial regional heterogeneity in the access to external finance, which is persistent over time and matters for monetary policy: high-friction countries are less responsive to monetary shocks. We formalize these findings in a tractable New Keynesian model of a monetary union with 22 countries that are heterogeneous in financial frictions (loan recovery rate), productivity, and size. High-friction countries respond less to monetary shocks because firms face a steep",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "financial frictions, investment, monetary policy, monetary unions, New Keynesian, regional heterogeneity"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:theeffectsoffederalfundsratechangesonhouseholddebt": {
+   "title": "The Effects of Federal Funds Rate Changes on Household Debt",
+   "url": "https://d.repec.org/n?u=RePEc:fip:fednsr:104194&r=&r=mon",
+   "authors": [
+    "Rajashri Chakrabarti",
+    "Kasey Chatterji-Len",
+    "Daniel Garcia",
+    "Maxim L. Pinkovskiy"
+   ],
+   "date": "2026-11-01",
+   "abstract": "We study how monetary policy affects household debt in areas that are more and less exposed to changes in the Federal Funds Rate. Comparing more- and less-exposed counties, we find that monetary tightening increases the growth of adverse household debt outcomes, including delinquencies, foreclosures, and bankruptcies, and reduces credit score growth and borrowing for homes and cars in more-exposed counties relative to less-exposed counties. These declines in auto and mortgage borrowing are even larger in more-exposed counties that are low-income or have higher shares of subprime borrowers or Black residents. Furthermore, we find that the effects of monetary policy are asymmetric; monetary co",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "monetary policy; local projections; household debt; adjustable-rate mortgages; Fixed-rate mortgage"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:macroprudentialpolicyunderfiscalandmonetarypolicycoordinationthecaseofsouthafrica": {
+   "title": "Macroprudential policy under fiscal and monetary policy coordination the case of South Africa",
+   "url": "https://d.repec.org/n?u=RePEc:rbz:wpaper:11108&r=&r=mon",
+   "authors": [
+    "by Andy Esterhuizen",
+    "Guangling Liu"
+   ],
+   "date": "2026-11-30",
+   "abstract": "This paper investigates how fiscal-monetary policy regimes affect both the transmission of financial shocks and the effectiveness of macroprudential policy in South Africa.",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:fiscalconstraintsonmonetarypolicyhowdebtlimitsmonetaryeffectiveness": {
+   "title": "Fiscal Constraints on Monetary Policy: How Debt Limits Monetary Effectiveness",
+   "url": "https://d.repec.org/n?u=RePEc:ajk:ajkdps:449&r=&r=mon",
+   "authors": [
+    "Christian Bayer",
+    "Zheng Gong",
+    "Keith Kuester"
+   ],
+   "date": "2026-11-01",
+   "abstract": "Monetary policy invariably leaves a fiscal footprint; not only whether but also when that footprint is eliminated is central to monetary transmission. We provide closed-form solutions for a New Keynesian model with government debt. Debt provides liquidity services. Debt, thus, affects the natural rate of interest. We show how the timing of fiscal adjustment shapes the effects of monetary tightening. As adjustment is deferred, outcomes become reminiscent of active fiscal policy, even if fiscal policy is known eventually to absorb the footprint: Even with finite fiscal delays, a rate hike can become inflationary, and potentially expansionary. The effect is found in data and quantitatively also",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "Fiscal theory of the price level, fiscal-monetary interaction, natural rate of interest, liquidity services of government debt, HANK, OLG"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:oilpricepassthroughandinflationexpectationsinsightsfromtimevaryingandrealtimeapproaches": {
+   "title": "Oil Price Pass-Through and Inflation Expectations: Insights from Time-Varying and Real-Time Approaches",
+   "url": "https://d.repec.org/n?u=RePEc:ltv:wpaper:202606&r=&r=mon",
+   "authors": [
+    "Anete Kravinska",
+    "Andrejs Zlobins"
+   ],
+   "date": "2026-11-16",
+   "abstract": "The surge in energy prices following the outbreak of the war in Iran has renewed interest in the second-round effects of oil price shocks. This paper documents the pass-through of oil supply shocks to inflation and inflation expectations in the euro area and proposes a framework to monitor the pass-through in real time using financial market data. We first establish the historical narrative with a structural vector autoregression with time-varying parameters and stochastic volatility (TVP-SVARSV), identified with the high-frequency oil supply news shock of Kanzig (2021) and estimated over 1999-2025. We then track the propagation of oil supply shocks at daily frequency using a Bayesian SVAR i",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "oil supply shocks, inflation expectations, anchoring, monetary policy, TVPSVAR-SV, high-frequency identification"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:granularmonetarypolicysurprises": {
+   "title": "Granular monetary policy surprises",
+   "url": "https://d.repec.org/n?u=RePEc:zbw:bubdps:344825&r=&r=mon",
+   "authors": [
+    "Fecht, Falko",
+    "Imbierowicz, Björn",
+    "Kellers, Moritz"
+   ],
+   "date": "2026-01-01",
+   "abstract": "Monetary policy surprises are conventionally measured as a single number per announcement, common to all banks. We construct bank-specific surprises from banks' executed overnight index swap transactions in euro area regulatory data, which record identity, price, and intraday timing for every trade around the 36 ECB Governing Council meetings between January 2021 and June 2025. Aggregated across banks, the measure closely tracks established euro area surprise series; within announcements, it reveals dispersion across banks of the same order as the time-series variation of the aggregate surprise. This bank-event variation permits identification that a common shock cannot deliver: firm-month f",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "Monetary policy, overnight index swaps, bank heterogeneity, same-borrower identification, loan rates, deposit rates, proprietary trading"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:inflationforecastinginthepostpandemicerainsightsfrommachinelearning": {
+   "title": "Inflation Forecasting in the Post-Pandemic Era: Insights from Machine Learning",
+   "url": "https://d.repec.org/n?u=RePEc:boc:bocoec:1121&r=&r=mon",
+   "authors": [
+    "Paul McNelis, S.J.",
+    "Ma. Ellysah Joy T. Guliman"
+   ],
+   "date": "2026-07-15",
+   "abstract": "This paper evaluates the performance of three machine learning (ML) methods relative to a benchmark linear model in terms of both forecasting accuracy and the identification of key drivers of inflation before, during, and after the COVID-19 pandemic. The analysis uses a broad set of variables grouped into domestic and external macroeconomic indicators, alongside crisis-related controls such as COVID-19 infection and mortality rates in the Philippines. Results show that ML methods outperform the moving-window linear model in forecasting accuracy during and after the pandemic. In terms of variable importance, external factors— particularly metals and food price inflation, as well as currency d",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "Forecasting, policy evaluation, machine learning, inflation"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:whosafraidofstablecoinscurrencyriskanddollarhedginginemergingmarkets": {
+   "title": "Who’s Afraid of Stablecoins? Currency Risk and Dollar Hedging in Emerging Markets",
+   "url": "https://d.repec.org/n?u=RePEc:gwc:wpaper:2026-020&r=&r=mon",
+   "authors": [
+    "Silvia Sgherri"
+   ],
+   "date": "2026-11-01",
+   "abstract": "A dollar stablecoin held by a resident of an emerging economy is a dollar deposit whose backing sits abroad. Its holder gets the same hedge; what changes is who holds the backing, and with it where the currency risk of the hedge lands. A balance-sheet model with two clauses, backing and the unit of account, shows what that change does, and quarterly bank data for 82 emerging and developing economies since 2005 measure it. First, backing abroad costs dollar credit: a persistent one percent loss of residents’ dollar deposits removes 0.38 percent of dollar loans within a year, more where banks hold few liquid foreign assets. Second, the currency risk sits in the dollar loans banks already hold:",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "stablecoins, financial dollarization, currency risk, emerging-market banks, dollar credit, backing"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:monetarypolicyduringtechnologicaltransformation": {
+   "title": "Monetary Policy During Technological Transformation",
+   "url": "https://d.repec.org/n?u=RePEc:fip:fedlwp:104198&r=&r=mon",
+   "authors": [
+    "Miguel Faria-e-Castro",
+    "Serdar Ozkan"
+   ],
+   "date": "2026-11-30",
+   "abstract": "Can monetary policy contain inflation during a technology investment boom without slowing adoption? We develop and estimate a New Keynesian model in which firms must build intangible capital to realize the gains from a new technology. Measured total factor productivity falls as firms divert resources from goods production and then rises as adoption proceeds. Inflation rises on impact, as the initial investment boom expands aggregate demand before productivity gains materialize. Relative to the estimated Taylor rule, aggressive inflation targeting dampens this short-run expansion in output and hours with little effect on the pace of adoption. This result holds for both advances in the product",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "monetary policy; productivity; automation; artificial intelligence (AI)"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:monetarytighteningwithoutdisinflationcrosscountryevidenceonheterogeneoustransmission": {
+   "title": "Monetary Tightening Without Disinflation? Cross-Country Evidence on Heterogeneous Transmission",
+   "url": "https://d.repec.org/n?u=RePEc:ris:adbewp:023957&r=&r=mon",
+   "authors": [
+    "João Tovar Jalles",
+    "John Beirne",
+    "Donghyun Park"
+   ],
+   "date": "2026-11-27",
+   "abstract": "This paper examines how institutional, fiscal, and external conditions shaped monetary transmission in 40 economies over 1991–2022. Using forecast-based policy innovations and local projections, we estimate cumulative consumer price index (CPI) price level and real gross domestic product (GDP) responses. On average, monetary tightening produces a positive but imprecise price response, consistent with the well-known price puzzle, and a modest, delayed output contraction. Heterogeneity is more pronounced for activity than for prices: GDP declines most clearly in flexible regime emerging markets, whereas regime differences in price responses are generally weak. In joint moderator models, financ",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "monetary policy transmission;inflation dynamics;exchange rate regimes;central bank independence;financial openness;external buffers;global financial cycle;local projections;cross-country heterogeneity"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:doesthestockmarketstigmatizebanksthatborrowfromthefed": {
+   "title": "Does the Stock Market Stigmatize Banks that Borrow from the Fed?",
+   "url": "https://d.repec.org/n?u=RePEc:fip:fednls:104181&r=&r=mon",
+   "authors": [
+    "Natalia Fischl-Lanzoni",
+    "Martin Hiti",
+    "Asani Sarkar"
+   ],
+   "date": "2026-11-17",
+   "abstract": "Banks may resist borrowing from the Federal Reserve during a panic if such borrowing is stigmatized (that is, viewed by the market as a sign of financial weakness), thus hampering the Fed’s ability to resolve the crisis. The problem may be particularly acute for publicly traded banks since their stock prices immediately reflect the market’s opinion of them. In this post, based on a recent paper, we track what happened to stock investors’ perceptions of a bank’s risk level right after it first borrowed from Fed facilities in the first month of the bank run of 2023. We find that, after a first trip to the Fed’s Discount Window (DW), investors became more sensitive to that bank’s weaknesses. In",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "Silicon Valley Bank (SVB); bank run; Discount Window Stigma History; stock market"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:whoopenedfederalreserveaccountsafterthe1980monetarycontrolact": {
+   "title": "Who Opened Federal Reserve Accounts After the 1980 Monetary Control Act?",
+   "url": "https://d.repec.org/n?u=RePEc:fip:fedhwp:104141&r=&r=mon",
+   "authors": [
+    "David DeCarlo",
+    "Jonathan D. Rose"
+   ],
+   "date": "2026-08-12",
+   "abstract": "Recent debates about Federal Reserve accounts have focused on interpreting the provisions of the 1980 Monetary Control Act (MCA) which expanded account access to 35, 000 additional depository institutions. However, these debates have not had the benefit of an empirical foundation on historic account take-up, which we provide here. We find that opening of accounts after 1980 was gradual and concentrated among the largest institutions. These findings are consistent with the expectations of contemporaries that the MCA was not expected or intended to displace the system of correspondent banking that served smaller institutions.",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "Federal Reserve master accounts; correspondent banking"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:whatwouldjeevesdoinflationexpectationsaiadviceandhouseholdspending": {
+   "title": "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending",
+   "url": "https://d.repec.org/n?u=RePEc:nbr:nberwo:36084&r=&r=mon",
+   "authors": [
+    "Yuriy Gorodnichenko",
+    "Philipp Heil"
+   ],
+   "date": "2026-11-01",
+   "abstract": "Using a large survey, we provide new evidence on how households use generative AI for macroeconomic information and advice. In a randomized controlled trial, we generate exogenous variation in inflation expectations and in access to a conversation with an AI assistant, allowing us to study how interactions with AI shape behavioral responses to expectations. Respondents mostly ask about their household budgets, and the AI generally recommends cutting back on expenditures. We show that this advice changes how expectations translate into planned and actual spending, so the pass-through from beliefs to actions is malleable. At the same time, the conversation leaves respondents' uncertainty, narr",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:exchangeratesunderfiscaldominance": {
+   "title": "Exchange Rates under Fiscal Dominance",
+   "url": "https://d.repec.org/n?u=RePEc:rtv:ceisrp:633&r=&r=mon",
+   "authors": [
+    "Fabrizio Mattesini",
+    "Valerio Nispi Landi",
+    "Cosimo Petracchi"
+   ],
+   "date": "2026-12-01",
+   "abstract": "We study the consequences of fiscal dominance for exchange rates by developing an open-economy model that combines the distinction between funded and unfunded fiscal shocks with segmented international financial markets. We show that an unfunded fiscal shock raises inflation and depreciates the nominal exchange rate, while leaving the real exchange rate largely unaffected. We first construct a simple flexible-price framework to illustrate the underlying mechanisms and then develop a quantitative model incorporating a cash-in-advance constraint through which unfunded fiscal shocks affect real variables. The model accounts for the weaker co-movement between nominal and real exchange rates obse",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:exchangeratemisalignmentscentralbankindependenceandeconomicgrowthinsubsaharanafrica": {
+   "title": "Exchange Rate Misalignments, Central Bank Independence and Economic Growth in Sub-Saharan Africa",
+   "url": "https://d.repec.org/n?u=RePEc:exs:wpaper:26/080&r=&r=mon",
+   "authors": [
+    "Simplice A. Asongu",
+    "Jean Paul Lisele Shuwa",
+    "Prince P. Asaloko",
+    "Pierre Christian Tsopmo"
+   ],
+   "date": "2026-01-01",
+   "abstract": "This paper analyses the effects of exchange rate misalignments on economic growth in sub-Saharan Africa as a function of central bank independence, which is considered a policy or moderating variable in sub-Saharan African countries. To make the assessment, this study uses the generalised method of moments (GMM), in this case the system GMM estimator. The choice of using this method is based on its relevance in accounting for some dimensions of endogeneity. The results show that exchange rate misalignments promote economic growth in sub-Saharan Africa, but the underlying positive effect is dampened by central bank independence. This result implies that the interaction of central bank indepen",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "Exchange Rate Misalignments; Economic Growth; Central Bank Independence"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:isprogrammableliquidityprovisionanydifferentfromdiscretionaryaccess": {
+   "title": "Is Programmable Liquidity Provision Any Different from Discretionary Access?",
+   "url": "https://d.repec.org/n?u=RePEc:gwc:wpaper:2026-019&r=&r=mon",
+   "authors": [
+    "Silvia Sgherri"
+   ],
+   "date": "2026-11-01",
+   "abstract": "Official liquidity is meant to stop runs, but the safeguards that restrict its use can strip it of that power. The paper studies the trade-off in a global-games model of a run out of a peripheral currency into a global digital liability and shows that the terms of official liquidity matter more than its size. First, access that fails more often than the crisis probability at which investors are indifferent has catalytic power bounded whatever the size of the facility; because that probability is small, only credible access is catalytic at scale, and digital exit, cheap and possibly yield-bearing, raises the bar further. Second, restrictions on what official liquidity can finance trade cataly",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "official liquidity, catalytic finance, global financial safety net, currency crises, programmable money, global games"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:jointmodelingofsectoralinflationdynamicsineurozonecountries": {
+   "title": "Joint Modeling of Sectoral Inflation Dynamics in Eurozone Countries",
+   "url": "https://d.repec.org/n?u=RePEc:tin:wpaper:20260090&r=&r=mon",
+   "authors": [
+    "Julia Schaumburg",
+    "Quint Wiersma"
+   ],
+   "date": "2026-11-25",
+   "abstract": "",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:monetarypolicywithmentalaccountingreconcilingthempcwiththeeis": {
+   "title": "Monetary Policy with Mental Accounting: Reconciling the MPC with the EIS",
+   "url": "https://d.repec.org/n?u=RePEc:upf:upfgen:1962&r=&r=mon",
+   "authors": [
+    "Jaime Gimeno-Ribes"
+   ],
+   "date": "2026-11-01",
+   "abstract": "This paper studies the monetary transmission to consumption in a heterogeneous-agent new Keynesian (HANK) environment with idiosyncratic income risk, illiquid assets, and mental accounting. In standard models, a realistic elasticity of intertemporal substitution (EIS) depresses the share of hand-to-mouth households and their marginal propensity to consume (MPC). Mental accounting resolves this tension, with the following implications for monetary policy: relative to a standard 2-asset model, a weaker intertemporal substitution reduces the total effects by 38%, consistent with aggregate estimates, while the labor income channel grows 20pp in share. Interacted with monetary policy, government ",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "Monetary policy; mental accounting; EIS; MPC; HANK; fiscal-monetary interaction; government multiplier; cost-push shock."
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:financialinnovationsinmobilemoneyafactorinacceleratingwomensfinancialinclusioninafrica": {
+   "title": "Financial Innovations in Mobile Money: A Factor in Accelerating Women's Financial Inclusion in Africa",
+   "url": "https://d.repec.org/n?u=RePEc:exs:wpaper:26/076&r=&r=mon",
+   "authors": [
+    "Prince P. Asaloko",
+    "Joyce Blanche Huga",
+    "Simplice A. Asongu",
+    "Grace M. Mosunga",
+    "Aristot Nzuzi Kaninda"
+   ],
+   "date": "2026-01-01",
+   "abstract": "This article analyzes the impact of mobile money on women's financial inclusion in 36 African countries between 2011 and 2021. Using the OLS estimation technique, the main result shows that mobile money accelerates women's financial inclusion. The positive result is robust to the use of sub-indices of women's financial inclusion. The positive relationship is robust to GLS, IV-2SLS, quantile regression, Tobit, censored Poisson and truncated negative binomial estimators. Furthermore, we find that ICT and human capital improve the effect of mobile money on women's financial inclusion. Policy implications are discussed.",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "Financial Innovation; Mobile Money; Women; Africa"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:inflationperceptionandexpectationgapsunderveryhighinflation": {
+   "title": "Inflation perception and expectation gaps under very high inflation",
+   "url": "https://d.repec.org/n?u=RePEc:met:wpaper:2607&r=&r=mon",
+   "authors": [
+    "Adviye Hazal Guzel"
+   ],
+   "date": "2026-11-01",
+   "abstract": "This study analyzes inflation perception and expectation gaps–measured as the proportional deviation of perceived and expected inflation from the official rate–during periods of very high inflation (34.37%) and moderate inflation (10.13%) in Türkiye. Using a sample of students and staff at Middle East Technical University, we examine the determinants of these relative gaps via Ordinary Least Squares, quantile regression and structural equation modeling (SEM). Our findings show that relative perception gaps are larger during very high inflation than moderate inflation and that larger perception gaps are associated with larger expectation gaps. While certain financial knowledge indicators corr",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "survey methods, inflation, behavioral economics, financial literacy score matching, real effective exchange rate"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:amacroeconomicmodelofthecrosssectionofcurrencies": {
+   "title": "A Macroeconomic Model of the Cross-Section of Currencies",
+   "url": "https://d.repec.org/n?u=RePEc:nbr:nberwo:36066&r=&r=mon",
+   "authors": [
+    "Aleksei Oskolkov",
+    "Diego J. Perez"
+   ],
+   "date": "2026-11-01",
+   "abstract": "We study the cross-section of currencies using a macroeconomic model that admits a two-factor structure of exchange rates. The factors combine global output shocks and financial shocks that reprice risk. Countries’ exposures depend on their commodity exports and dollar asset holdings. Estimating the model-implied factor structure, we find substantial heterogeneity in the drivers of dollar exchange rates. Currencies of economies with high commodity exposure or low dollar assets respond to global output and risk shocks, whereas those of countries with low commodity exposure and high dollar assets are less volatile and mostly driven by idiosyncratic shocks.",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:principledpragmatismfourteenyearsontheeuropeancentralbanksgoverningcouncil": {
+   "title": "Principled Pragmatism: Fourteen Years on the European Central Bank's Governing Council",
+   "url": "https://d.repec.org/n?u=RePEc:iie:pbrief:pb26-17&r=&r=mon",
+   "authors": [
+    "Klaas Knot"
+   ],
+   "date": "2026-10-01",
+   "abstract": "Klaas Knot continues to believe that Europe's sui generis integration creates unique challenges for economic policy and for monetary policy, creates a distinct responsibility for central bankers, and demands that the ECB's policy be bound by laws, conditionality, and be anchored to the price stability mandate. But Europe's integration also calls for pragmatism in updating this policy framework in order to protect its original principles.",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:banklendingintheeuroareatheroleofbankfirmswitchingandmarketconcentration": {
+   "title": "Bank lending in the euro area: The role of bank-firm switching and market concentration",
+   "url": "https://d.repec.org/n?u=RePEc:bcl:bclwop:bclwp210&r=&r=mon",
+   "authors": [
+    "Gabriele Di Filippo",
+    "Gastón Giordana",
+    "Bob Kaempff",
+    "David Kremer",
+    "Léonore Lebouteiller"
+   ],
+   "date": "2026-09-01",
+   "abstract": "This paper investigates how euro area firms switching between banks can improve the terms at which they can borrow, using granular data on more than seven million new loans to non-financial corporations from January 2021 to June 2025. Borrowers that switch banks receive significantly lower interest rates, larger amounts and longer maturities on their new loans than comparable firms who are existing customers at the new bank. In addition, the size of the initial rate discount varies across countries and is positively correlated with loan-market concentration at the regional level. In more concentrated markets, banks grant larger discounts, but fewer firms switch banks. However, the magnitude ",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "Bank-firm relationships, credit conditions, loan market concentration, euro area, AnaCredit"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:substitutionormarketcreationcausalevidencefrompolandsdomesticmobilepaymentscheme": {
+   "title": "Substitution or market creation? Causal evidence from Poland's domestic mobile payment scheme",
+   "url": "https://d.repec.org/n?u=RePEc:sgh:kaewps:2026123&r=&r=mon",
+   "authors": [
+    "Piotr Dybka",
+    "Stanisław Bartha",
+    "Maciej Łopusiński",
+    "Michał Kowalczuk"
+   ],
+   "date": "2026-05-01",
+   "abstract": "Do mobile payment innovations merely shift transactions from cards to mobile interfaces, or do they expand the frontier of digital commerce by converting previously cash-only exchanges? We address this question by exploiting the introduction of BLIK, that is a domestic mobile payment scheme in Poland, as a quasi-natural experiment. Using the penalized synthetic control method, we construct a counterfactual based on a weighted donor pool of 21 European economies to estimate the aggregate causal effect of the system over the period 2015-2024. Our two-stage identification strategy separates the technology effect from a concurrent supply-side intervention: the Cashless Payment Support Program (C",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "Mobile Payments, Synthetic Control Method, Financial Innovation, Technology Diffusion, Market Creation, Payment Sovereignty"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:easytocollectcostlytobearmobilemoneytaxationandnetworkspilloversintanzania": {
+   "title": "Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania",
+   "url": "https://d.repec.org/n?u=RePEc:nbr:nberwo:36065&r=&r=mon",
+   "authors": [
+    "Youssef Benzarti",
+    "Santiago Garriga",
+    "Darío Tortarolo"
+   ],
+   "date": "2026-11-01",
+   "abstract": "This paper provides evidence that a tax on mobile money transactions shrinks its base by a third, that the base responds to whether it is taxed rather than to how much, and that the damage spreads through the payment network to users and payments that are not taxed. First, using the complete transaction records of Tanzania's three largest providers around a levy on transfers and withdrawals introduced in July 2021, we show that the levy reduces the volume of taxed transactions by 23 percent and their average value by 13 percent relative to untaxed transactions, an elasticity of about 10. Second, we show that a cut of about 30 percent seven weeks later brings none of it back, nor do two furth",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:irrevocableexposureissuerfailureandthelimitsofsettlementfinalityintheeucashleg": {
+   "title": "Irrevocable Exposure: Issuer Failure and the Limits of Settlement Finality in the EU Cash Leg",
+   "url": "https://d.repec.org/n?u=RePEc:osf:lawarc:5dvgm_v1&r=&r=mon",
+   "authors": [
+    "Abdulla, Mehin"
+   ],
+   "date": "2026-11-17",
+   "abstract": "Settlement finality ensures that a completed transfer cannot later be reversed. But finality says little about the value or quality of the asset being transferred. Historically, prudential regulation dealt with much of this risk outside the settlement-finality framework, because settlement generally took place in central bank money or through funds held at a supervised institution. Article 5(8) of the DLT Pilot Regime changed this position by permitting a competent authority to exempt a settlement system from the central bank money requirement and to accept a privately issued e-money token in its place. The December 2025 Market Integration Package would make that exemption permanent and exte",
+   "doi": "",
+   "venue": "NEP 金融政策 (nep-mon)",
+   "sources": [
+    "NEP 金融政策 (nep-mon)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:thejaggedfirmleveloriginsofaggregatecreditdisintermediation": {
+   "title": "The Jagged Firm-Level Origins of Aggregate Credit Disintermediation",
+   "url": "https://d.repec.org/n?u=RePEc:fip:fednsr:104197&r=&r=cfn",
+   "authors": [
+    "Nina Boyarchenko",
+    "Leonardo Elias"
+   ],
+   "date": "2026-11-01",
+   "abstract": "Corporate bond markets have grown steadily, and this growth is often interpreted as firms shifting from bank to market finance. In the aggregate the shift looks smooth, but for individual firms it is not. Using national accounts for 36 countries and firm-level data for more than 50, we show that part of the growth is credit deepening. Where the financing mix does change, it changes within large firms, and in jumps: a firm’s bond share rises when it issues, and new bank loans erode it unless the firm issues again. Large bond issues account for 30 percent of the variance of annual changes in the aggregate bond share, although issuers’ share of corporate debt is only 15 percent. A shift toward ",
+   "doi": "",
+   "venue": "NEP コーポレートファイナンス (nep-cfn)",
+   "sources": [
+    "NEP コーポレートファイナンス (nep-cfn)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "corporate debt composition; corporate bonds; bank loans; lumpy issuance; disintermediation"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "arxiv:2612.15204": {
+   "title": "Joint Selection of Cross-Section Averages and Predictors in Factor-Augmented Forecasts",
+   "url": "https://arxiv.org/abs/2612.15204",
+   "authors": [
+    "Jan Ditzen",
+    "Christina Maschmann",
+    "Ovidijus Stauskas"
+   ],
+   "date": "2026-12-09",
+   "abstract": "We develop the Information Criteria, which consistently select estimated factors used in factor-augmented forecasts. Instead of extracting factors by principal components, we use cross-sectional averages to proxy them, which is a natural choice in large macroeconomic databases. Data driven selection is important because practitioners typically face too large a number of factor proxies, which does not guarantee improvements in forecast accuracy. Also, factor-augmented forecasts usually treat the baseline observed variables as known, which is unrealistic in practice. We introduce uncertainty around this set of variables so that our criteria conduct a consistent joint selection by properly taki",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.15145": {
+   "title": "Functional Difference-in-Differences",
+   "url": "https://arxiv.org/abs/2612.15145",
+   "authors": [
+    "Florian Heinrichs",
+    "Martin Schumann"
+   ],
+   "date": "2026-12-09",
+   "abstract": "We develop difference-in-differences methods for panel data with curve-valued outcomes. In the canonical simultaneous-adoption design, the functional average treatment effect on the treated is identified under parallel trends imposed pointwise along the curve, and the estimator coincides with the usual two-way fixed effects event-study regression run at every point of the curve. We establish a function-valued central limit theorem for the multi-period event-study process and construct multiplier-bootstrap simultaneous confidence bands. To assess parallel trends, we extend equivalence tests for pre-trends from scalars to curves, allowing researchers to test whether placebo deviations are negl",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.15087": {
+   "title": "Approximately Parallel Trends",
+   "url": "https://arxiv.org/abs/2612.15087",
+   "authors": [
+    "Nikolaj A. Harmon",
+    "Timo Schenk",
+    "Mikkel Sølvsten"
+   ],
+   "date": "2026-12-09",
+   "abstract": "Canonical event study designs require parallel trends but are also applied when this assumption is hard to defend or pre-trend tests show economically small but significant violations. To rationalize this practice, we reinterpret event studies as function approximation: rather than assuming exact parallel trends, researchers treat the control group's outcome path as a local approximation to the treatment group's counterfactual outcome path. Standard inference is invalid under this interpretation because it ignores uncertainty about the implied approximation error. We develop inference procedures that use pre-treatment data to account for this uncertainty and remain valid when parallel trends",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.14486": {
+   "title": "When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions",
+   "url": "https://arxiv.org/abs/2612.14486",
+   "authors": [
+    "Abhijit Gupta"
+   ],
+   "date": "2026-12-09",
+   "abstract": "Training a neural forecaster with a hindsight teacher -- refining a sparse latent code from realized future targets while an amortized encoder predicts it from history -- instantiates privileged-information learning in time series. We test whether this improves deployed commodity futures forecasts or yields valid latent factors across 15 public daily futures markets (2007-2026; 3 development, 12 transfer) using purged splits, matched direct controls, and exact diagnostics. On copper, WTI, and gold, revealing targets cuts reconstruction RMSE by 67.6-74.8% (within 1.22-1.47% of the convex optimum). At deployment, matched direct supervision beats the compact teacher in 8/9 historical cells, per",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "cs.CE",
+    "cs.LG",
+    "econ.EM",
+    "q-fin.ST",
+    "stat.AP"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.14104": {
+   "title": "On Instrument Selection Under Heterogeneity",
+   "url": "https://arxiv.org/abs/2612.14104",
+   "authors": [
+    "Ben Deaner"
+   ],
+   "date": "2026-12-08",
+   "abstract": "A number of methods are designed to select valid instruments and estimate causal quantities when an unknown, but sufficiently large, subset of available instruments are valid. These include plurality voting, the median of IV estimates, and Lasso-based approaches. These methods are usually motivated by models in which causal effects are homogeneous, which raises the question of whether these methods still estimate meaningful causal quantities when causal effects differ between individuals. We fill this gap by providing a number of positive and negative results. We show that plurality-vote approaches and the Lasso method of Kang et. al. (2016) can fail to recover positively weighted averages o",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "math.ST",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.14045": {
+   "title": "Equilibrium with Differentiated Products as the Quantile Function of the Economy",
+   "url": "https://arxiv.org/abs/2612.14045",
+   "authors": [
+    "Paul Navas"
+   ],
+   "date": "2026-12-08",
+   "abstract": "A continuum of consumers spends a budget on differentiated products in fixed supply. With homothetic preferences, the equilibrium allocation is a quantile function: the optimal-transport map, for a logarithmic cost, from the distribution of consumer characteristics (the reference) to the supply, with the price system as its potential. Homothetic preferences and Shephard's duality are the multiplicative counterparts of quasilinear utility and the Legendre transform, respectively. The reference is identified, not chosen: a consumer's choice depends only on her budget shares, which household surveys record. The quantile regions, centered at equal budget shares, consist of the products bought by",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "econ.TH",
+    "math.OC"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.14032": {
+   "title": "Quantile Treatment Effects by Propensity Score Matching",
+   "url": "https://arxiv.org/abs/2612.14032",
+   "authors": [
+    "Antonio F. Galvao",
+    "Ulrich Hounyo",
+    "Li Lu"
+   ],
+   "date": "2026-12-08",
+   "abstract": "Propensity-score matching is among the most widely used tools in applied causal inference, but its sampling theory has largely focused on average effects, while many empirical questions concern how treatment shifts different parts of the outcome distribution. We derive limit theory for nearest-neighbor matching estimators of quantile treatment effects and quantile treatment effects on the treated by using propensity-score matches to estimate counterfactual distribution functions and then inverting these estimates. With a fixed number of matches, we characterize the variance and show how estimating the propensity score changes it. For effects on the treated, local changes in treatment-assignm",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.13858": {
+   "title": "Structural density estimation under endogeneity",
+   "url": "https://arxiv.org/abs/2612.13858",
+   "authors": [
+    "Alexander Mayer",
+    "Dominik Wied"
+   ],
+   "date": "2026-12-08",
+   "abstract": "We develop techniques for estimation and inference on the structural density, the derivative of the distribution structural function, in a triangular model. We compare two estimators built on the same distribution regression: one smooths the estimated distribution structural function with local polynomials, the other differentiates the moment conditions. Both estimators coincide asymptotically for the local cubic specifications for which robust bias correction yields uniform confidence bands with asymptotically exact coverage. Simulations and applications to Engel curves and to a distributional Mincer earnings equation show the usefulness in finite samples.",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.13809": {
+   "title": "Factor-Augmented Local Projections with External Instruments",
+   "url": "https://arxiv.org/abs/2612.13809",
+   "authors": [
+    "Zhan Shi"
+   ],
+   "date": "2026-12-08",
+   "abstract": "This paper studies factor-augmented local projections with external instruments (FA-LP-IV) in a dynamic factor model in which the outcome, the policy variable, and the controls are all measured with error. The two-step FA-LP-IV estimator, based on principal components and two-stage least squares, is consistent and asymptotically normal, unaffected in the limit by factor estimation error. Relative to standard LP-IV, factor augmentation weakens the exogeneity condition required for identification, makes the heteroskedasticity-robust standard error sufficient for inference without lag augmentation while improving efficiency, and increases effective instrument strength. These results hold even w",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.13427": {
+   "title": "When the Best Items Disappear First: Availability Bias in Recommender Systems",
+   "url": "https://arxiv.org/abs/2612.13427",
+   "authors": [
+    "Wenjun Zhou",
+    "Pan Li",
+    "D. J. Wu"
+   ],
+   "date": "2026-12-08",
+   "abstract": "Many digital platforms, such as crowdfunding, job, and housing marketplaces, are demand-depleted, in that the most attractive items draw the most demand and close first. Recommender systems learn by contrasting each chosen item with items sampled from the catalog (i.e., negative sampling), which treats the closed items as if they were rejected by later users. We argue that, when demand decides which items close, this practice penalizes the best items and misguides model training and selection. We term this phenomenon availability bias. We prove that, even with unlimited data, the naive estimator does not recover the true utility of each item. Its limit is offset by an item-specific shift det",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "cs.IR",
+    "cs.LG",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.12378": {
+   "title": "Specification Tests for Binary Response Panel Models",
+   "url": "https://arxiv.org/abs/2612.12378",
+   "authors": [
+    "Xinyue Bei",
+    "Andrew Chesher",
+    "Adam M. Rosen"
+   ],
+   "date": "2026-12-08",
+   "abstract": "This paper presents new specification tests for a class of binary response panel data models that allow for arbitrary dependence between fixed effects and observable covariates, including both the much-used linear probability (LP) model and the classical fixed effect logit (FEL) model. Exhaustive collections of the panel models' observable implications are shown to take the form of conditional moment inequalities derived from the support function of the convex hull of model-implied probabilities. The specification tests are based on a test statistic that aggregates violations of empirical versions of these implications evaluated at a point estimator for model parameters that is consistent un",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.12253": {
+   "title": "Correcting Mortality Bias in Population Health Comparisons",
+   "url": "https://arxiv.org/abs/2612.12253",
+   "authors": [
+    "Onil Boussim"
+   ],
+   "date": "2026-12-08",
+   "abstract": "Health surveys interview survivors, and mortality is selective with respect to health. Comparisons of health across populations with different mortality therefore compare differently selected samples. Every correction requires an assumption about how survival depended on health: existing approaches ignore selection, assign fixed values to the dead, or deliver bounds that are too wide to order populations. I propose a correction that requires only the survey, life tables, and a published hazard ratio for the health measure. Survival is modelled as a threshold-crossing selection equation in which cumulative mortality risk is the product of a function of the individual's health rank, common to ",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.11551": {
+   "title": "High-dimensional moderate deviations and Gaussian bootstrap over rectangles",
+   "url": "https://arxiv.org/abs/2612.11551",
+   "authors": [
+    "Victor Chernozhukov",
+    "Denis Chetverikov"
+   ],
+   "date": "2026-12-07",
+   "abstract": "In this paper, we establish Cramér-type relative Gaussian approximations over high-dimensional rectangles for both ordinary sums and coordinatewise self-normalized sums, together with the corresponding Gaussian multiplier bootstrap. Our starting point is a simple replication device that turns an additive high-dimensional central limit theorem over rectangles into a relative approximation for a rare rectangular exit. Under an arbitrary correlation matrix, we derive joint dimension and tail-level ranges for bounded and sub-Weibull (\\(ψ_γ\\), \\(γ\\ge 1\\)) vectors for both sums, and for self-normalized sums under finite-moment envelope conditions, and we show that the finite-moment exponent is sha",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "math.ST",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.11415": {
+   "title": "Chat-First Data Analytics",
+   "url": "https://arxiv.org/abs/2612.11415",
+   "authors": [
+    "Ulrich Matter"
+   ],
+   "date": "2026-12-07",
+   "abstract": "Using natural language to drive data analysis is an old idea, but large language models (LLMs) have made it suddenly ubiquitous. A widely observed and concerning workflow has users upload a dataset to ChatGPT and ask for an analysis; the model generates and executes code on a remote virtual machine, producing results that are difficult to verify, difficult to reproduce, and incompatible with data-privacy requirements. This paper presents a different approach: chat-first data analytics. It rests on three principles: First, interpretation and computation are separate. Second, methods are pre-validated, not generated. Third, only metadata and aggregates are transmitted, never the dataset itself",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.CO",
+    "cs.HC",
+    "cs.SE",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.10038": {
+   "title": "Generalized Covariance Online Estimator and Sample Split Inference",
+   "url": "https://arxiv.org/abs/2612.10038",
+   "authors": [
+    "Joann Jasiak",
+    "Aryan Manafi Neyazi"
+   ],
+   "date": "2026-12-06",
+   "abstract": "We introduce a Generalized Covariance Online (GCovOnline) estimator with Stochastic Gradient Descent (SGD) algorithm for the estimation of dynamic nonlinear models from streaming and potentially large datasets in real time. For online inference, we propose a sample split-based Generalized Covariance (GCov) test with a test statistic computed from partially overlapping training and test sets. In application to collected and stored datasets of observations on multivariate time series, this method provides GCov test statistics with a known limiting $χ^2$ distribution for any consistent estimator of the model. In online applications to streaming data, the sample split improves the inference and ",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.AP"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.09876": {
+   "title": "Finding Lorelei? A Tensor-Spectral Approach to Protest Cycles",
+   "url": "https://arxiv.org/abs/2612.09876",
+   "authors": [
+    "Amir Abdul Reda",
+    "Mohamed El Guide"
+   ],
+   "date": "2026-12-06",
+   "abstract": "Do protest cycles exist, and if so, what do they reveal about contentious politics? In this paper, we introduce a new method for identifying protest cycles and show its value by using it to address key debates in the study of protests. Based on a tensor spectral approach, it improves on past methods by allowing the identification of cyclical structures across multi-country panels and irregular, time-varying dynamics. We apply it on weekly protest data for all African countries from 1997 to 2023 using the ACLED dataset. We find no sustained cyclical structure before the late 2000s, but detect annual (52-week) and, more prominently, biannual (104-week) cycles emerging around 2008 and receding ",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "cs.SI",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.09270": {
+   "title": "Bias-reduced covariate adjustment for survival outcomes in randomized controlled trials with leave-one-out",
+   "url": "https://arxiv.org/abs/2612.09270",
+   "authors": [
+    "Jiahan Zhu",
+    "Lin Liu",
+    "Kelly Van Lancker",
+    "Xin Zhang"
+   ],
+   "date": "2026-12-06",
+   "abstract": "Survival outcomes are common in randomized controlled trials, for which the log-rank test and the Cox proportional hazards model are widely used to assess treatment effects. Prespecified regression adjustment for prognostic baseline covariates offers an opportunity to improve statistical efficiency. Ye et al. (2024) developed a regression-based covariate-adjusted log-rank test that is asymptotically valid and more powerful than the unadjusted test when the covariate dimension $p$ remains fixed as the sample size $n$ grows; they also developed a corresponding covariate-adjusted estimator of the hazard ratio. When $p$ is large relative to $n$, however, bias introduced by regression fitting can",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.ME",
+    "econ.EM",
+    "stat.AP"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.08511": {
+   "title": "The evolution of econometric methods: AI-augmented topic modeling",
+   "url": "https://arxiv.org/abs/2612.08511",
+   "authors": [
+    "Mingli Chen",
+    "Tianxi Li",
+    "Hongyu Liu",
+    "Tianze Tang",
+    "Kai Yang",
+    "Hanzhe Zhang",
+    "Zhengyu Zhang",
+    "Wen Zhou"
+   ],
+   "date": "2026-12-05",
+   "abstract": "We measure how econometric research changed from 1980 to 2020 across nearly 9,000 methodological papers in thirteen economics journals, using a two-stage pipeline that separates concept construction from topic estimation. A large language model groups expressions for the same concept within each paper and defines each in context; explicit similarity rules align these definitions across papers into concept classes that remain traceable to the source texts. A biterm topic model recovers research topics from co-occurring concepts; under mild conditions, the topics are identified when each has at least two concepts of its own. We find three overlapping waves: early emphasis on linear regression ",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.07826": {
+   "title": "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series",
+   "url": "https://arxiv.org/abs/2612.07826",
+   "authors": [
+    "Matteo Vezzoli",
+    "Matteo Farnè"
+   ],
+   "date": "2026-12-04",
+   "abstract": "This study presents a comprehensive comparison of econometric, machine learning and deep learning models for multivariate time series forecasting. A unified evaluation framework is developed, combining five controlled simulation scenarios, including stationary dynamics, seasonal components, outlier contamination, higher-order dependence and heteroskedastic volatility, with an empirical application to seven monthly Italian macroeconomic indicators. The benchmark Vector Autoregression (VAR) is compared with ensemble tree methods (Bagging, Random Forest, XGBoost, LightGBM, CatBoost), Support Vector Regression with linear, polynomial and radial kernels, and Long Short-Term Memory (LSTM) networks",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.ME",
+    "econ.EM",
+    "stat.ML"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.07787": {
+   "title": "Identification and Estimation of Social Interactions in Binary Choice Games with Egocentric Network Data",
+   "url": "https://arxiv.org/abs/2612.07787",
+   "authors": [
+    "Shuo Qi"
+   ],
+   "date": "2026-12-04",
+   "abstract": "This paper studies social interactions in a binary-choice game on a single dense network of $n$ agents. Random egocentric sampling collects outcomes and covariates for all agents but link statuses only for dyads incident to sampled egos. With logistic link-formation shocks, tetrad comparisons identify the dyadic surplus function nonparametrically. I introduce anchored-triad comparisons to identify each fixed agent's degree heterogeneity, even for agents outside the ego sample. These results identify conditional link probabilities, which replace unobserved link statuses in an oracle hybrid adjacency matrix. Equilibrium restrictions using this matrix asymptotically identify the utility paramet",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.07557": {
+   "title": "Semiparametrically Efficient Difference-in-Differences Estimation with Multiple Time Points under Right Censoring",
+   "url": "https://arxiv.org/abs/2612.07557",
+   "authors": [
+    "Emilie Wessel",
+    "Frank Eriksson",
+    "Helene Charlotte Wiese Rytgaard"
+   ],
+   "date": "2026-12-04",
+   "abstract": "In this article, we provide Difference-in-Differences (DiD) methods that accommodate right-censoring under sequential missingness at random. We provide identification, efficient influence functions, and estimators under a nonparametric model, enabling valid inference. This contribution is important because DiD is a widely used causal inference design for evaluating policy interventions, and recent advances -- most notably by Callaway and Sant'Anna (2021) -- extend the classical two-period DiD to settings with multiple time periods and staggered treatment adoption, targeting group-time average treatment effects and aggregations to summarize or highlight treatment effect heterogeneity. In appl",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.ME",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.07524": {
+   "title": "Average first, then normalise: Pitfalls of relative scores in forecast evaluation",
+   "url": "https://arxiv.org/abs/2612.07524",
+   "authors": [
+    "Marc-Oliver Pohle",
+    "Johannes Resin",
+    "Sebastian Lerch",
+    "Johannes Bracher"
+   ],
+   "date": "2026-12-04",
+   "abstract": "Relative scores of the form $S(x, y)/S(b, y)$, where $x$ is a prediction, $b$ is a baseline forecast, $y$ is the observation, and $S$ is some scoring or loss function, are an intuitive way of judging relative predictive performance. In this paper, we provide a detailed analysis of the statistical and decision-theoretic properties of relative scores. Considering both probabilistic and point forecast settings, we uncover two major drawbacks of mean relative scores. Firstly, they give an unfair advantage to the baseline, which especially in point forecasting can be drastic. Secondly, they distort the incentives for forecasters and encourage hedging, meaning that forecasters have no incentive to",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.ME",
+    "econ.EM",
+    "physics.ao-ph"
+   ],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2776099": {
+   "title": "The Dynamic Generalized Covariance Measure for Conditional Independence Testing with Nonstationary Time Series",
+   "url": "https://doi.org/10.1080/07350015.2026.2776099",
+   "authors": [
+    "Michael Wieck-Sosa",
+    "Michel F. C. Haddad",
+    "Aaditya Ramdas"
+   ],
+   "date": "2026-12-08",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2776099",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2773502": {
+   "title": "Robust Decentralized Vertical Federated Learning based on Adaptive Huber with Elastic Net Regularization",
+   "url": "https://doi.org/10.1080/07350015.2026.2773502",
+   "authors": [
+    "Junzhuo Gao",
+    "Bei Zhang",
+    "Zemin Zheng",
+    "Ling Peng",
+    "Heng Lian"
+   ],
+   "date": "2026-12-08",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2773502",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2766435": {
+   "title": "Option-Implied Risk Premia and Cryptocurrency Market Regimes",
+   "url": "https://doi.org/10.1080/07350015.2026.2766435",
+   "authors": [
+    "Caio Almeida",
+    "Maria Grith",
+    "Ratmir Miftachov",
+    "Zijin Wang"
+   ],
+   "date": "2026-12-07",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2766435",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1111/jofi.70108": {
+   "title": "Carbon Offsets: Decarbonization or Transition‐Washing?",
+   "url": "https://doi.org/10.1111/jofi.70108",
+   "authors": [
+    "SEHOON KIM",
+    "TAO LI",
+    "YANBIN WU"
+   ],
+   "date": "2026-12-10",
+   "abstract": "ABSTRACT Using rich hand‐collected data, we examine how firms use carbon offset credits issued by third‐party developers to claim emission reductions. Guided by a conceptual framework, we show that following an exogenous ESG rating downgrade, firms facing greater internal abatement costs, including those with lower emissions, retire more carbon offsets rather than decarbonize in‐house. Firms that lack climate‐related governance mechanisms or face limited external scrutiny of climate claims strategically retire larger quantities of low‐quality, inexpensive offsets. Our findings are consistent with offsets being used to outsource transition efforts as well as with the strategic use of offsets ",
+   "doi": "10.1111/jofi.70108",
+   "venue": "The Journal of Finance",
+   "sources": [
+    "Journal of Finance"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1111/jofi.70103": {
+   "title": "Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought",
+   "url": "https://doi.org/10.1111/jofi.70103",
+   "authors": [
+    "RAGHURAM G. RAJAN",
+    "RODNEY RAMCHARAN"
+   ],
+   "date": "2026-12-09",
+   "abstract": "ABSTRACT The local availability of credit shaped whether, and how, farmers adapted to the long 1950s drought in the United States. Investment in irrigation increased substantially more in drought‐exposed areas with greater access to bank finance. Overall, these areas suffered significantly less population decline, both in the short term and long term. The results suggest that enhancing local access to finance can help communities adapt to large adverse climatic shocks, mitigating outmigration.",
+   "doi": "10.1111/jofi.70103",
+   "venue": "The Journal of Finance",
+   "sources": [
+    "Journal of Finance"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1111/jofi.70109": {
+   "title": "Eliciting Expectations",
+   "url": "https://doi.org/10.1111/jofi.70109",
+   "authors": [
+    "SAMUEL M. HARTZMARK",
+    "ABIGAIL B. SUSSMAN"
+   ],
+   "date": "2026-12-09",
+   "abstract": "ABSTRACT We document how variation in question format used to elicit beliefs of percentage changes (e.g., return expectations) influences reported beliefs. We provide a ground truth distribution and vary whether participants directly report beliefs or build a distribution. Participants accurately report differences in means and volatilities irrespective of method. For levels , directly asking for means induces large positive bias and significant noise. Volatilities from confidence intervals are unreliable. Reporting full distributions yields more accurate means and volatilities. Our analysis highlights the validity and limitations of survey evidence for finance applications and helps researc",
+   "doi": "10.1111/jofi.70109",
+   "venue": "The Journal of Finance",
+   "sources": [
+    "Journal of Finance"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1093/rfs/hhag104": {
+   "title": "Financial Advice and Investor Beliefs: Experimental Evidence on Active vs. Passive Strategies",
+   "url": "https://doi.org/10.1093/rfs/hhag104",
+   "authors": [
+    "Antoinette Schoar",
+    "Yang Sun"
+   ],
+   "date": "2026-12-09",
+   "abstract": "Abstract Using a randomized controlled trial, we examine the demand side of financial advice: how do retail investors assess and update beliefs if the advice either aligns with or contradicts their priors. We compare advice narratives emphasizing passive versus active strategies. Participants rate advice higher that aligns with their priors, but update beliefs toward the advice they received. Responses are heterogeneous: Financially literate subjects react positively to passive strategies and reject active strategies. Less literate subjects respond symmetrically to both. Subjects with higher self-assessed literacy are harder to convince of opposing advice. Finally, misaligned advisor incenti",
+   "doi": "10.1093/rfs/hhag104",
+   "venue": "The Review of Financial Studies",
+   "sources": [
+    "Review of Financial Studies"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1093/rfs/hhag107": {
+   "title": "Capital Controls, Corporate Debt, and Real Effects: Evidence from Boom and Crisis Times",
+   "url": "https://doi.org/10.1093/rfs/hhag107",
+   "authors": [
+    "Andrea Fabiani",
+    "Martha López Piñeros",
+    "José-Luis Peydró",
+    "Paul Soto"
+   ],
+   "date": "2026-12-08",
+   "abstract": "Abstract We analyze the effects of capital controls on corporate debt and associated real effects. For identification, we exploit a tax on foreign currency (FX) debt inflows in Colombia, the Global Financial Crisis, and firm-level and loan-level administrative data sets. Around the policy change, capital controls reduce FX debt inflows. Firms that borrowed FX from foreign banks cannot fully substitute FX debt with local debt, thereby reducing total corporate debt and imports in the boom. However, results suggest that, by preemptively reducing corporate debt, capital controls boost exports during the subsequent Global Financial Crisis, especially for financially constrained firms. Moreover, c",
+   "doi": "10.1093/rfs/hhag107",
+   "venue": "The Review of Financial Studies",
+   "sources": [
+    "Review of Financial Studies"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1016/j.japwor.2026.101394": {
+   "title": "The Differential Effects of Multiple Crypto Assets on Asset Portfolios",
+   "url": "https://doi.org/10.1016/j.japwor.2026.101394",
+   "authors": [
+    "Chaehyun Park",
+    "Byoung Hoon Seok"
+   ],
+   "date": "2026-12-01",
+   "abstract": "",
+   "doi": "10.1016/j.japwor.2026.101394",
+   "venue": "Japan and the World Economy",
+   "sources": [
+    "Japan and the World Economy"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-10",
    "japan": false,
    "econometrics": false,
    "lang": "en"
@@ -45575,6 +47822,41 @@
     "CiNii:ファイナンス 実証": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)"
    },
    "new": 38
+  },
+  {
+   "date": "2026-12-10 18:58",
+   "counts": {
+    "日本銀行(WP・日銀レビュー等)": 2,
+    "RIETI ディスカッション・ペーパー": 179,
+    "内閣府 経済社会総合研究所(ESRI)": 2,
+    "金融庁(金融研究センター等)": 0,
+    "NEP 計量経済学 (nep-ecm)": 28,
+    "NEP 計量時系列 (nep-ets)": 12,
+    "NEP 東南・東アジア (nep-sea)": 11,
+    "NEP 金融市場 (nep-fmk)": 3,
+    "NEP 金融政策 (nep-mon)": 33,
+    "NEP 銀行 (nep-ban)": 20,
+    "NEP コーポレートファイナンス (nep-cfn)": 2,
+    "arXiv econ.EM(計量経済学)": 88,
+    "Econometrica": 17,
+    "Journal of Econometrics": 6,
+    "Journal of Business & Economic Statistics": 5,
+    "Journal of Financial Economics": 9,
+    "Journal of Finance": 10,
+    "Review of Financial Studies": 7,
+    "Japan and the World Economy": 2,
+    "Journal of the Japanese and International Economies": 2
+   },
+   "errors": {
+    "NBER 新着ワーキングペーパー": "mismatched tag: line 52, column 2",
+    "OpenAlex:日本の研究機関の著者を含む論文": "HTTPError: HTTP Error 401: Unauthorized",
+    "OpenAlex:タイトル・抄録に Japan を含む論文": "HTTPError: HTTP Error 401: Unauthorized",
+    "CiNii:計量経済": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)",
+    "CiNii:実証分析 経済": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)",
+    "CiNii:実証分析 金融": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)",
+    "CiNii:ファイナンス 実証": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)"
+   },
+   "new": 85
   }
  ]
 }
