@@ -48391,9 +48391,9 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
     "econ.EM",
     "math.ST",
+    "stat.ME",
     "stat.ML"
    ],
    "first_seen": "2026-12-14",
@@ -48533,9 +48533,9 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ML",
     "cs.LG",
-    "econ.EM"
+    "econ.EM",
+    "stat.ML"
    ],
    "first_seen": "2026-12-14",
    "japan": false,
@@ -48741,6 +48741,1586 @@
    "tags": [],
    "first_seen": "2026-12-14",
    "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:thecenteroftheworldeconomypastpresentandfuturebyjeffreydsachs": {
+   "title": "The Center of the World Economy: Past, Present, and Future -- by Jeffrey D. Sachs",
+   "url": "https://www.nber.org/papers/w36105#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Where is the center of the world economy, and how has it moved? This paper computes the geographic centers of world output, population and land on the sphere, distinguishing the center of mass, the Fréchet mean and the geodesic median, and adds a transport-cost center, the Weber point on a land–sea network with ports, chokepoints and Arctic ice. In 2026, on gridded purchasing-power-parity output, the geodesic median lies on the Russia–Kazakhstan border between Troitsk and Kostanay (about 54°N, 63°E). It is a broad plateau rather than a point, and the Fréchet mean departs from it only as an artifact of squared distance on a sphere. When overland carriage costs more than about 1.4 times sea ca",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:optimaldosestretchingundervaccinesupplyconstraintsbymichaelkremerchristophermsnyderwitoldwięcek": {
+   "title": "Optimal Dose Stretching Under Vaccine Supply Constraints -- by Michael Kremer, Christopher M. Snyder, Witold Więcek",
+   "url": "https://www.nber.org/papers/w36111#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "The urgency to quell an epidemic by vaccinating a large population as quickly as possible can lead to shortages, which can be alleviated with fractional doses. Using a tractable model capturing the essence of more complex epidemiological studies, we show how the optimal dose varies with the scarcity of supplies, shape of the dose-response function, and extent of side effects and other vaccination costs. Quantitative results from a dynamic epidemiological model, allowing mortality and disease transmission to vary by age, calibrated to Covid-19 parameters, suggests fractional dosing can reduce mortality under full doses by as much as 28%.",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:thechristmastimestheyareachanginbymichałmyckdanielshamermesh": {
+   "title": "The [Christmas]times They Are A-Changin’ -- by Michał Myck, Daniel S. Hamermesh",
+   "url": "https://www.nber.org/papers/w36112#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We examine time use around Christmas using data from Poland (2003, 2023) and the U.S. (2003-07, 2021-25), the only countries whose data make this research possible. In both professedly religious countries little time was spent recently in religious activities during Christmas Week, 16 minutes/day in Poland, 8 in the U.S. This has not changed relative to a comparison week in the U.S., and it is low even on Christmas Day. Poland shows a sharp drop in religious activities, including at Christmastime. The biggest change in both countries is in TV-watching, which decreased in Poland, increased in the U.S. at Christmas. Americans now spend more time during Christmas Week with non-resident family m",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:earlychildhoodprogramschangetestscoresbutdotheychangebrainactivitybykarenjyeanyasamekkeithyoderjeandecetyalihortaçsujohnalist": {
+   "title": "Early Childhood Programs Change Test Scores but Do They Change Brain Activity? -- by Karen J. Ye, Anya Samek, Keith Yoder, Jean Decety, Ali Hortaçsu, John A. List",
+   "url": "https://www.nber.org/papers/w36113#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Early childhood programs impact test scores, but do they also affect brain activity, and how do these neural changes impact future skills? To study these questions, we use a field experiment that randomized children to preschool or to a control group for one year. Following the intervention, we simultaneously collected data on children’s neural activity during academic and executive functioning tasks using electroencephalography (EEG). Compared to children in the control group, children assigned to preschool had greater brain activity related to executive functioning. Further, this activity was predictive of academic skills, particularly in math, up to four years after the intervention.",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:howdoventurecapitalistsmakedecisionstenyearslaterbypaulgomperswillgornallstevennkaplanilyaastrebulaev": {
+   "title": "How Do Venture Capitalists Make Decisions? Ten Years Later -- by Paul Gompers, Will Gornall, Steven N. Kaplan, Ilya A. Strebulaev",
+   "url": "https://www.nber.org/papers/w36114#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We survey 1,234 institutional venture capitalists (VCs) at 1,076 firms in 2026 and compare their answers to those of the 885 institutional VCs at 681 firms we surveyed in 2016. Using the framework in Kaplan and Strömberg (2001), we examine how VCs’ practices in pre-investment screening, structuring investments, and post-investment monitoring and advising have changed. Of the 61 comparable outcomes examined across the two surveys, 30 changed significantly, with some VC practices changing substantially since 2016. VCs close deals faster, perform less due diligence, target smaller ownership stakes, are more founder-friendly on control rights but less flexible on redemption rights, and engage le",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:publicpaidleaveandprivatebenefitsevidenceoncrowdoutandwelfarebyjohannacatherinemacleanstefanpichlernicolasrziebarth": {
+   "title": "Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare -- by Johanna Catherine Maclean, Stefan Pichler, Nicolas R. Ziebarth",
+   "url": "https://www.nber.org/papers/w36115#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "The United States is one of the few high-income countries without a national paid leave program. Since 2017, ten U.S. states and the District of Columbia have enacted paid family and medical leave (PFML) programs, financed through payroll taxes. Do firms adjust their fringe benefits when such social insurance is introduced? We use restricted-use, representative firm-job-level data from the National Compensation Survey for 2009-2023 and estimate staggered difference-in-differences models that exploit the start of PFML benefits in D.C., Washington, Massachusetts, and Connecticut between 2020 and 2022. We find substantial crowd-out. The share of jobs with employer-provided paid family leave fal",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:humancapitalcirculationamongisraelisevidencefromlinkedinbyitaiaterpaulgomperszakhirschjonahweiniger": {
+   "title": "Human Capital Circulation among Israelis: Evidence from LinkedIn -- by Itai Ater, Paul Gompers, Zak Hirsch, Jonah Weiniger",
+   "url": "https://www.nber.org/papers/w36116#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "As skilled emigration from Israel rises, we examine how Israelis’ attachments to Israel changed from 2015 to 2024. Using LinkedIn employment and education histories for about 1.16 million Israeli-classified profiles, we track new work and study starts in Israel and abroad. Among Israelis active abroad, the annual share beginning new work or study in Israel fell from 5.2% in 2022 to 2.5% in 2024, even as this population grew. The same decline is also evident among high-tech workers, STEM graduates, and IDF Unit 8200 alumni. New starts abroad fell less sharply, increasing the net outflow of activity starts. These patterns indicate a rebalancing of Israelis’ ties away from Israel, weakening the",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:rareearthsupplychainspredatorypricingforstrategicdominancebyjaedochoinityapandalainayarhiroshitoma": {
+   "title": "Rare Earth Supply Chains: Predatory Pricing for Strategic Dominance -- by Jaedo Choi, Nitya Pandalai-Nayar, Hiroshi Toma",
+   "url": "https://www.nber.org/papers/w36117#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Rare earth elements are critical inputs for high-technology industries, yet their global supply chain, particularly in the refining stage, is dominated by China. We develop a quantitative multi-country general equilibrium model with three vertically linked sectors (mining, refining, and advanced manufacturing). In this model, an incumbent refining firm deters entry through strategic overproduction, which endogenously determines the market structure of the refining sector. Using confidential US microdata and an instrument based on China's 2011 export restriction, we estimate the demand elasticity of rare earths. Calibrating the model to match key moments in global rare earth trade and the est",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:coworkersandcareersworkplaceskillcompositionandtheupwardmobilityofnoncollegeworkersbyfrancismdillonedwardlglaeserwilliamrkerr": {
+   "title": "Coworkers and Careers: Workplace Skill Composition and the Upward Mobility of Non-College Workers -- by Francis M. Dillon, Edward L. Glaeser, William R. Kerr",
+   "url": "https://www.nber.org/papers/w36118#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Does workplace skill composition shape the careers of non-college workers? Using LEHD data, we show that greater exposure to college-educated coworkers predicts substantially higher long-run earnings, even within firms. Event studies around large worker movements show that earnings differences emerge gradually following changes in coworker composition. These gains also appear to persist when workers subsequently change employers. Linking workers to occupations observed in the Census and ACS, we further find that workplace task exposure predicts the task content of later occupations. Together, the evidence is consistent with workplace learning shaping portable human capital and the long-run c",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:structuraltransformationoflandandthecarbonbalancebynicolascoeurdaciercécilegaubertemerichenry": {
+   "title": "Structural Transformation of Land and the Carbon Balance -- by Nicolas Coeurdacier, Cécile Gaubert, Emeric Henry",
+   "url": "https://www.nber.org/papers/w36119#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Structural transformation reallocates not only labor but also land, across agriculture, cities, and forests. This reshapes the carbon balance of the economy. We develop a quantitative spatial model in which agriculture, cities, and forestry compete for land, and calibrate it to newly assembled data for France covering 1950–2020 and approximately 1,500 regions. In the model, higher agricultural productivity raises a location's farmland in the cross-section, but lowers it economy-wide once prices adjust. As agricultural productivity increases in the aggregate, land leaves farming, forests expand in rural areas, and cities sprawl. The quantification reveals that on its own, this structural chan",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:thewhatandhowofmeasuringdigitalplatformworkbyannepolivka": {
+   "title": "The What and How of Measuring Digital Platform Work -- by Anne Polivka",
+   "url": "https://www.nber.org/papers/w36120#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "The rapid expansion of digital technologies and online platforms has transformed labor markets, creating new forms of digitally mediated work commonly described as digital platform employment (DPE). Despite growing scholarly, policy, and public interest in platform work, there remains no widely accepted definition of what constitutes a digital platform worker. As a result, estimates of the size and characteristics of the platform workforce vary substantially across studies, institutions, and countries, limiting comparability and complicating efforts to assess its economic significance and inform policy. This paper develops a conceptual framework for defining and measuring digital platform em",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:beyondbeliefsexperimentalevidenceonfollowthroughfrictionsatschooltransitionsbycarlacocciaericvedmondsmartinajakobmauricioromero": {
+   "title": "Beyond Beliefs: Experimental Evidence on Follow-Through Frictions at School Transitions -- by Carla Coccia, Eric V. Edmonds, Martina Jakob, Mauricio Romero",
+   "url": "https://www.nber.org/papers/w36121#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Why do households underinvest in education despite high returns? We study barriers to acting on schooling plans in a randomized trial across 231 schools in rural Guatemala. We contrast an information-only intervention with a mentoring intervention that combines the same information with individualized counseling and socioemotional training. In the control group, 65 percent of students planned to enter lower secondary school, and 34 percent of planners did not enroll. Information had no detectable effect. Mentoring increased enrollment by 7.6 percentage points relative to information. The estimated gain was larger among students who planned to enroll, though the difference was imprecisely est",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:aggregatingtheeffectofbankcreditsupplyshocksonfirmsbyjuanherreño": {
+   "title": "Aggregating the Effect of Bank Credit Supply Shocks on Firms -- by Juan Herreño",
+   "url": "https://www.nber.org/papers/w36122#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "A body of compelling evidence shows that reductions in bank credit supply to corporate customers lead to declines in employment and credit at affected firms. I characterize the aggregate implications of these cross-sectional effects. I aggregate these effects using a model that connects firm-level, regional, and aggregate responses. The model explicitly incorporates the key general equilibrium effects that cross-sectional regressions difference out. Cross-sectional employment and credit elasticities are informative but insufficient to identify aggregate effects of credit supply shocks. Regional and spillover estimates discipline the strength of general equilibrium effects. These pieces of ev",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:inheelsandbackwardstheeconomiccostofwomendoingmoreforlessbydavidautorsimenmarkussenmartinnybompascualrestrepoknutrøedannamsalomons": {
+   "title": "In Heels and Backwards: The Economic Cost of Women Doing More for Less -- by David Autor, Simen Markussen, Martin Nybom, Pascual Restrepo, Knut Røed, Anna M. Salomons",
+   "url": "https://www.nber.org/papers/w36123#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Canonical models of gender misallocation predict women will be positively selected in occupations where barriers are high but negatively selected where barriers are low. Instead, Norwegian and Swedish data on cognitive ability, measured from male relatives' military conscription tests, show that women in 1970 were cognitively overqualified across most jobs, exceeding men in the same occupations by $0.21σ in Norway and $0.18σ in Sweden, a gap that had vanished by 2020. We argue this overqualification reflects gender barriers that were highest in the most cognitively demanding occupations, creating a downward ability cascade: women deterred from top occupations were displaced into lower-ranked",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:genderviewsamissionimpossibleforwomenandarestrictedpathformenbyjoshuatdeanchristinelexleydavidklinowskimurielniederleheathersarsons": {
+   "title": "Gender Views: A Mission Impossible for Women and a Restricted Path for Men -- by Joshua T. Dean, Christine L. Exley, David Klinowski, Muriel Niederle, Heather Sarsons",
+   "url": "https://www.nber.org/papers/w36124#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We introduce a framework for measuring beliefs about how society views women and men who engage in several career-advancing behaviors, such as being confident, competitive, or a leader, negotiating, and self-promoting. For each behavior, we elicit whether people expect a woman and a man to be praised and to be criticized. Women face two mission impossible results: compared with men, fewer people expect them to be praised (66 versus 91 percent) and more expect them to be criticized (61 versus 21 percent). To measure societal incentives, we also elicit beliefs about the counterfactual: women and men who do not engage in these behaviors. Men face a restricted path: deviating from career-advanci",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:crossassetriskallocationofdealerbanksbyfalkbräuningwenxinduhillarystein": {
+   "title": "Cross-asset Risk Allocation of Dealer Banks -- by Falk Bräuning, Wenxin Du, Hillary Stein",
+   "url": "https://www.nber.org/papers/w36125#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We study the interrelation between trading desk risk limits and asset market dynam- ics across multiple asset classes. We first show that desk limits respond endogenously to risk-adjusted intermediation income. We then document significant spillovers between the limits of different asset classes, using a causal identification scheme that hinges on exogenous desk closures and associated loss in intermediation capacity. In response to idiosyncratic desk closures, remaining desks in a given asset market experience higher trading margins, and banks increase trading limits in these assets, but the increase comes at the expense of a limit reduction in other asset classes. Overall, the results high",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:geographicfundingriskandmarketpowerindepositmarketsbyjuanmartinmorellimatiasmorettivenkyvenkateswaran": {
+   "title": "Geographic Funding Risk and Market Power in Deposit Markets -- by Juan Martin Morelli, Matias Moretti, Venky Venkateswaran",
+   "url": "https://www.nber.org/papers/w36126#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We develop a spatial model to study how banks’ geographic footprints shape deposit pricing. In the model, deposit spreads reflect both markups and risk premia from undiversified geographic funding risk. We discipline the model with rich micro data and find sizable risk premia, especially in small counties, where banks are less diversified. Evidence from past mergers shows that the estimated responses of spreads to risk premia and markups line up well with the model’s predictions. Changes in banks’ geographic footprints since the 1990s have reduced risk premia, mostly in small counties, while markups have changed only modestly. The potential for further diversification gains remains large: ac",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:theshapeofbeliefsforecastskewnessandtreasurybondsbyadematmazmichaeldbauerandreambuffamikhailchernov": {
+   "title": "The Shape of Beliefs: Forecast Skewness and Treasury Bonds -- by Adem Atmaz, Michael D. Bauer, Andrea M. Buffa, Mikhail Chernov",
+   "url": "https://www.nber.org/papers/w36127#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We study how asymmetry in the cross-section of investor beliefs affects Treasury prices and risk premia. Survey forecasts reveal substantial variation in skewness, largely independent of consensus and disagreement. We develop a dynamic equilibrium model in which the mean, variance, and skewness of expected consumption growth are distinct state variables. In equilibrium, belief skewness translates into skewness of interest-rate forecasts and captures information distinct from the time-series skewness of interest rates. The model predicts that higher cross-sectional skewness lowers short rates and bond risk premia. New evidence based on a survey of professional forecasters supports these predi",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:theeffectsofexposuretowaterborneleadonafqtscoresbyjosephpferriebhashkarmazumderkarlschulze": {
+   "title": "The Effects of Exposure to Waterborne Lead on AFQT Scores -- by Joseph P. Ferrie, Bhashkar Mazumder, Karl Schulze",
+   "url": "https://www.nber.org/papers/w36128#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Lead pipes are much more likely to contaminate drinking water at both very high (low acidity) and very low (high acidity) levels of pH. We exploit differences in water chemistry across cities with historical lead piping to identify the causal effects of waterborne lead exposure on cognitive ability. Combining historical piping and pH measurement data with the AFQT scores of the universe of applicants to the US military from 1976 to 1991, we find that childhood exposure to lead pipes in cities with extreme pH levels lowers AFQT scores by at least 1.3 percentiles. By contrast, differences in water’s pH levels have no effect where pipes are not made of lead. Lead exposure corresponds to reducti",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:forecastinformationapractitionersguidetoincorporatingaipredictionsintoempiricalmeasurementbyryanekesslerdmitrytaubinsky": {
+   "title": "Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement -- by Ryan E. Kessler, Dmitry Taubinsky",
+   "url": "https://www.nber.org/papers/w36129#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Evaluating product changes using A/B tests, conjoint analyses, and quasi-experiments is time consuming, expensive, and often still leaves a meaningful margin for error. We develop a statistical framework for using auxiliary forecasts, such as those produced by agentic AI, to augment these empirical analyses. We characterize the optimal use of the forecasts, both in isolation and in combination with empirical estimates. To compare the value of different forecasting methodologies, we introduce forecast information as the fraction of the variation in the forecasts attributable to the underlying true values of the product changes, and provide a method for estimating it from a small set of popula",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:majorityvotingwithmultidimensionalsinglecrossingpreferencesbyjoshuasgans": {
+   "title": "Majority Voting with Multidimensional Single-Crossing Preferences -- by Joshua S. Gans",
+   "url": "https://www.nber.org/papers/w36130#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "With one characteristic, single-crossing preferences make the median voter decisive. With several, majorities can cycle even with single-crossing in each. A supermajority protects a type’s ideal policy exactly when the voters weakly below that type in every characteristic, and those weakly above, can each block a challenge. In two dimensions, a supermajority guarantees a stable policy exactly when it protects some type, not necessarily the median. Under independence, the supermajority that guarantees stability on every finite menu also guarantees a stable policy that rises with the electorate. Below it, an arbitrarily small upward shift in one characteristic can lower the only stable policy.",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:mixedfrequencyconsiderationsforfunctionalvarsbystephanieettmeierchihyunkimfrankschorfheide": {
+   "title": "Mixed-Frequency Considerations for Functional VARs -- by Stephanie Ettmeier, Chi Hyun Kim, Frank Schorfheide",
+   "url": "https://www.nber.org/papers/w36131#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We extend the functional vector autoregression (fVAR), which models cross-sectional densities jointly with macroeconomic aggregates, to a mixed-frequency setting via state-space methods and distinguish two sources of information loss: low-frequency sampling of the cross-section, and observation of yearly averages in place of period-level outcomes. Using an analytical decomposition, simulation experiments, and German administrative earnings data (SIAB), we show that low-frequency sampling introduces only minor distortions under sufficient shrinkage, whereas temporal aggregation can distort estimated distributions and impulse responses when idiosyncratic volatility is high relative to the hete",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:workingfromhomeheterogeneousgainsandtheroleofmanagersbyalessandrafeniziatomkirchmaier": {
+   "title": "Working from Home: Heterogeneous Gains and the Role of Managers -- by Alessandra Fenizia, Tom Kirchmaier",
+   "url": "https://www.nber.org/papers/w36132#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Evidence on how working from home (WFH) affects productivity is strikingly mixed. Using administrative data from a setting where workers rotate exogenously between home and office and an algorithm assigns tasks, we estimate the average and distributional effects of WFH. WFH reduces absenteeism and, conditional on working, raises productivity by 8%, primarily through reduced distractions. The average masks substantial heterogeneity: 29% of workers are less productive when assigned to WFH. When supervisors match tasks to work locations, productivity gains increase from 8% to 18%. Who works from home and how remote work is managed critically shape its effects.",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:howthegreatrecessionshapedusfertilityratesbygeerangmarthabaileylisadettling": {
+   "title": "How the Great Recession Shaped U.S. Fertility Rates -- by Geer Ang, Martha Bailey, Lisa Dettling",
+   "url": "https://www.nber.org/papers/w36133#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recession’s severity across commuting zones, we find that a deeper recession explains around one-quarter of the decline in U.S. birth rates between 2007 and 2019, almost exclusively through its effects on the fertility rates of Hispanic/Latina women. A mediation analysis suggests the collapse in construction employment as a key mechanism.",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:dorecreationalmarijuanalawsigniteyouthvapingbyjoaquinarellanesanthonychuodhavalmdavejosephjsabia": {
+   "title": "Do Recreational Marijuana Laws Ignite Youth Vaping? -- by Joaquin Arellanes, Anthony Chuo, Dhaval M. Dave, Joseph J. Sabia",
+   "url": "https://www.nber.org/papers/w36134#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Recreational marijuana laws (RMLs) legalize marijuana access for adults while adolescents remain prohibited from purchasing the product, raising an important question about how adult-use legalization affects underage consumers and related substance markets. Using 2015–2023 State Youth Risk Behavior Surveillance System data and a generalized difference-in-differences framework, we find no evidence that RMLs increase youth use of electronic nicotine delivery systems (ENDS). Instead, RML adoption is followed by lagged reductions in male nicotine vaping, concentrated in states and periods permitting retail marijuana sales. RMLs also reduce youth marijuana use and male dual marijuana-ENDS use. Th",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:himtooanalyzingtheeffectsofepsteinconnectionsbymarinagertsbergmichaelapagelekaterinavolkova": {
+   "title": "Him Too? Analyzing the Effects of Epstein Connections -- by Marina Gertsberg, Michaela Pagel, Ekaterina Volkova",
+   "url": "https://www.nber.org/papers/w36135#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Who benefits from elite connections? We use the Epstein Files to reconstruct contacts between Jeffrey Epstein and directors of U.S. public companies. Firms with connected directors experience more misconduct incidents. Misconduct rises after a director's first contact, within firms and within directors, especially when emails indicate closer ties. When the connections became public in January 2026, investors penalized firms covered in the news. We find no benefits to firms or professional gains for directors. Instead, directors obtained non-pecuniary benefits such as hospitality, status, and prestigious non-profit positions. Elite connections thus appear to serve directors' private interests",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:atheoryofpartialautomationwilljobsbecommoditizedorwinnertakeallbytianyufanpascualrestrepo": {
+   "title": "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All? -- by Tianyu Fan, Pascual Restrepo",
+   "url": "https://www.nber.org/papers/w36136#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "AI can automate some components of a job but not all, leaving workers to decide what to delegate. We develop a theory of partial automation. Who wins depends not on how much of a job is automated but on which components are. Automating core components, where the return to job-specific skill is steepest, brings commoditization, as wages compress and top incumbents lose. Automating peripheral components brings winner-takes-all, as wages disperse and top incumbents gain. Using large language models to measure the coreness and automation exposure of O*NET tasks, we find support for the theory in 1980--2020 and forecast AI's effects.",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:thelabormarketcostsofmentalhealthevidencefromdepressionanxietyandselfharmbyemilycuddyronjahelénsdotterelisajácomeasenatmantovani": {
+   "title": "The Labor Market Costs of Mental Health: Evidence from Depression, Anxiety, and Self-harm -- by Emily Cuddy, Ronja Helénsdotter, Elisa Jácome, Asenat Mantovani",
+   "url": "https://www.nber.org/papers/w36137#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Depression and anxiety are among the leading causes of disability worldwide, yet causal evidence on their labor market consequences is scarce. Using Swedish administrative data linking health, social insurance, and employment records, we estimate the labor market costs of severe depression, anxiety, and self-harm. Leveraging the unpredictability in the timing of acute deterioration, we compare individuals hospitalized for these conditions to individuals hospitalized for the same conditions several years later. Mental health crises reduce employment by 13 percent and earnings by 22 percent over the following four years, with little recovery thereafter. Sweden's safety net replaces two-thirds ",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:unconditionaltransfersfoodsecurityandnewbornhealthbypabloblanchardnoemíkatzkowiczvictorlavy": {
+   "title": "Unconditional Transfers, Food Security, and Newborn Health -- by Pablo Blanchard, Noemí Katzkowicz, Victor Lavy",
+   "url": "https://www.nber.org/papers/w36138#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "This paper assesses the impact of an unconditional, restricted-use transfer program implemented in Uruguay on newborn health outcomes. We estimate the effect on birth weight and the incidence of low birth weight among women whose household was enrolled in the program at conception or at birth. For identification, we exploit program assignment based on a discontinuous function of a poverty score. We find that the program increased birth weight by approximately 110 grams and reduced the incidence of low birth weight by around 5 percentage points. We also examine potential mechanisms behind these effects and find that they are accompanied by a large, persistent reduction in household food insec",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:nonparametricidentificationofdemandusingvariationinproductavailabilitybyadamdearing": {
+   "title": "Non-Parametric Identification of Demand Using Variation in Product Availability -- by Adam Dearing",
+   "url": "https://www.nber.org/papers/w36139#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Without micro data, non-parametric identification of multi-product demand typically relies on instruments for all prices and quantities. Micro data can eliminate the need for quantity instruments, but existing results require rich variation driven by at least as many observed consumer attributes as products. We show that variation in products' availability to consumers within markets alleviates much of the burden on consumer attributes. Such variation identifies marginal diversion ratios arising from quality changes, enabling far less rich consumer-attribute-driven variation to obviate quantity instruments. We consider availability variation from three sources: second-choice data, experiment",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:thelabormarketreturnstocollegegradesbykennedyjohnstonjonathanmeer": {
+   "title": "The Labor Market Returns to College Grades -- by Kennedy Johnston, Jonathan Meer",
+   "url": "https://www.nber.org/papers/w36140#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "How strong is the association between college grades and early-career labor market outcomes? We link course-level grades for graduates of Texas public universities to earnings data and estimate a set of descriptive relationships. Higher GPAs are strongly associated with higher first-year earnings, with a rich set of observable characteristics attenuating the earnings shortfall at low GPA levels, but explaining little of the premium at high levels. The gaps are largest for men and engineering graduates.",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:theh1bwagegapandthebonusbiasbygeorgejborjas": {
+   "title": "The H-1B Wage Gap and the Bonus Bias -- by George J. Borjas",
+   "url": "https://www.nber.org/papers/w36141#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "The salaries of newly hired H-1B workers are about 17 percent lower than the earnings of comparable natives. The estimate compares administrative data on base pay of H-1B workers with survey data on native earnings that typically include bonuses. It has been argued that much of the wage gap may reflect this difference in earnings concepts. This paper quantifies the bonus bias. I estimate the H-1B wage gap using the American Community Survey, the March CPS (ASEC), and the CPS Outgoing Rotation Groups (ORG), where the earnings measure does not explicitly include bonuses. Once well-known problems with the ORG earnings data are addressed (imputation, topcoding, and part-year work), the bonus bia",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:coveragewithoutcapacitydoulasupplyandtheeffectivenessofmedicaiddoulacoveragepoliciesbysaramarkowitz": {
+   "title": "Coverage Without Capacity? Doula Supply and the Effectiveness of Medicaid Doula Coverage Policies -- by Sara Markowitz",
+   "url": "https://www.nber.org/papers/w36142#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "As Medicaid coverage of doula services expands across the United States, a key question is whether the size and accessibility of the doula workforce are sufficient to serve Medicaid beneficiaries and improve maternal and infant health. Using administrative data, this paper examines trends in and the geographic distribution of doulas who obtain National Provider Identifiers and enroll in Medicaid. Linking these data to natality records reveals a substantial mismatch between the locations of doulas and Medicaid births. I then estimate the effects of Medicaid doula coverage policies on doula supply and birth outcomes. Although these policies increase the number of doulas, the resulting expansio",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:financeandthepoliticsofcorporateexternalitiesbynadyamalenko": {
+   "title": "Finance and the Politics of Corporate Externalities -- by Nadya Malenko",
+   "url": "https://www.nber.org/papers/w36143#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Can financial markets help address corporate externalities when the rules under which firms operate are themselves shaped by politics? Much of the finance literature studies how investors influence corporate externalities through capital allocation and corporate governance, taking these rules as given. However, regulation itself can respond to investors’ actions and citizens’ financial holdings. Differences in whose preferences are represented in corporate and political decision-making can provoke political opposition to investor action, while the global reach of finance can create tensions with local political interests. This paper discusses several directions for future research arising fr",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:occupationalincomescoresfortheusfullcountcensuses18501950constructionandvalidationbyjosephpferrie": {
+   "title": "Occupational Income Scores for the U.S. Full-Count Censuses, 1850-1950: Construction and Validation -- by Joseph P. Ferrie",
+   "url": "https://www.nber.org/papers/w36144#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We build occupational income scores that vary by year and state, and for farmers by county as well, 1850-1950, to be used in conjunction with the IPUMS 100% files from these censuses. The scores cover every individual with an occupation in the U.S. full-count censuses. The paper also repairs gaps in the occupation coding and provides women with their own scores, built on women’s earnings benchmarks rather than a combined figure that mixes in men’s pay. In generating the scores, occupations that had previously been either untranscribed or uncoded were added for nearly 10 million individuals.",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:homeownershipandthecostoflivingbygabrielchodorowreichedwardlglaeserxavierjaravelavilipton": {
+   "title": "Homeownership and the Cost of Living -- by Gabriel Chodorow-Reich, Edward L. Glaeser, Xavier Jaravel, Avi Lipton",
+   "url": "https://www.nber.org/papers/w36145#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "How should price indices treat durable goods like housing, which are debt-financed, held for years, and resold? The U.S. Consumer Price Index equates owner costs with rental costs, which is correct if households are always indifferent between owning and renting. The substantial divergence of rents and one-period user cost of owner-occupied housing challenges that assumption. In this paper, we derive price indexes for shelter allowing for heterogeneous preferences and transaction costs, which can rationalize that divergence. Our preferred index first calculates the shift in the value function associated with changing housing market conditions, and then allocates that shift over time based on ",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:theeffectsofteacherfacinggenerativeainationalk12evidencebychristophercamposericchynryanleejohnsingleton": {
+   "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence -- by Christopher Campos, Eric Chyn, Ryan Lee, John Singleton",
+   "url": "https://www.nber.org/papers/w36146#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing AI platforms on student achievement. Using newly collected procurement records linked to school-level achievement, we estimate impacts relying on variation in adoption timing in a staggered difference-indifferences framework. We find that district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 standard deviations two years after adoption. The gains are largest in middle schools, where the est",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "arxiv:2612.24954": {
+   "title": "Generic Identification of Finite Luce Mixtures from Menu Variation",
+   "url": "https://arxiv.org/abs/2612.24954",
+   "authors": [
+    "Elchin Suleymanov"
+   ],
+   "date": "2026-12-15",
+   "abstract": "This paper studies the identification of finite mixtures of Luce rules from aggregate choice data. I consider a population of agents that consists of finitely many types with unknown utilities and unknown weights. An analyst observes only the aggregate choice probabilities of this population on a collection of menus. I show that, as long as the number of alternatives is large enough relative to the number of types, the model is identified for generic utilities and every strictly positive weight vector. The proof is constructive and provides a procedure that recovers the utilities and the weights from the data.",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.TH",
+    "cs.LG",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.24323": {
+   "title": "Generalised Autoregressive Gamma Processes",
+   "url": "https://arxiv.org/abs/2612.24323",
+   "authors": [
+    "Federico Bassetti",
+    "Roberto Casarin",
+    "Antonio Peruzzi"
+   ],
+   "date": "2026-12-15",
+   "abstract": "A new class of autoregressive gamma processes is introduced based on Generalised Poisson mixtures of gamma variables. The model is both flexible and parsimonious, yet still tractable, and includes the standard autoregressive gamma as a special case. In the literature, mixture truncation has been employed to approximate the gamma autoregressive likelihood. This paper establishes new optimal truncation results based on exponential concentration bounds. Several other useful properties are derived, including stationarity, a thinning representation, a continuous-time limit, and the conditional Laplace function in an exponentially affine form. This demonstrates that the process can be easily emplo",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.ME",
+    "econ.EM",
+    "math.ST"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.24098": {
+   "title": "CUSUM tests of common-break models",
+   "url": "https://arxiv.org/abs/2612.24098",
+   "authors": [
+    "Hans Manner",
+    "Sven Otto"
+   ],
+   "date": "2026-12-15",
+   "abstract": "We develop CUSUM tests for assessing the adequacy of common-break models for multivariate time series. Multivariate changepoint procedures can detect breaks with greater power and estimate their locations more precisely than separate univariate analyses, but assume that breaks occur at the same time across series. We propose tests of this assumption with power against a broad range of alternatives, including different break dates, temporary shifts and smooth changes. One approach treats common breaks as a common feature and uses linear combinations of the data to eliminate them. Maximizing the standardized CUSUM statistic over these linear combinations leads to a projection-based test. We al",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.23754": {
+   "title": "On a Semi-homogeneous Panel Vector Autoregressive Model",
+   "url": "https://arxiv.org/abs/2612.23754",
+   "authors": [
+    "Zihao Pu",
+    "Bing Su",
+    "Ke Zhu"
+   ],
+   "date": "2026-12-15",
+   "abstract": "Large panel vector data often exhibit common economic relationships alongside heterogeneity in their strength and direction. To capture this coexistence of commonality and heterogeneity, we propose a new semi-homogeneous panel vector autoregressive (PVAR) model in which each unit's slope coefficient matrix is the product of a homogeneous matrix and a heterogeneous exposure parameter. For this model, we develop a two-step least squares (LS) procedure to estimate heterogeneous exposure parameters and the homogeneous matrix step-wisely. Under certain conditions allowing the cross-sectional and serial dimensions to diverge at the same rate, we establish consistency and asymptotic normality of th",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.ME",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.23393": {
+   "title": "Demand Analysis with Coarse Sales Data",
+   "url": "https://arxiv.org/abs/2612.23393",
+   "authors": [
+    "Guido Deiana",
+    "Kenneth Lai"
+   ],
+   "date": "2026-12-14",
+   "abstract": "In many applications of discrete-choice demand models, product characteristics are widely available but exact sales are not, and the data provide only bounds on true market shares. Examples include rankings of best-selling products on a platform; sales reported jointly for groups of products; and unreported shares of fringe products. This paper proposes a framework for estimating discrete-choice demand models, including nested and random-coefficient logit models, where the data restrict the shares in each market to a set defined by linear restrictions. We characterize the sharp identified set of the demand parameters consistent with coarse data with moment inequalities and provide a computat",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.23338": {
+   "title": "Inference at a Computational Budget for Integrated Likelihood Models",
+   "url": "https://arxiv.org/abs/2612.23338",
+   "authors": [
+    "Eduardo Fonseca Mendes"
+   ],
+   "date": "2026-12-14",
+   "abstract": "We develop inference for maximum likelihood estimates of latent-variable models computed by stochastic gradient algorithms with simulated scores. These algorithms use a small batch of observations per iteration, at a cost free of the sample size $N$, and stop at a fixed budget, often with approximate draws of the latent variables. Hence, the estimate carries a computational error that conventional standard errors ignore. Existing results assume fresh data at each iteration, exact draws or a negligible computational error. We show that the sampling and computational errors are jointly Gaussian for every number of passes over the data, and that an approximate sampler adds a bias that no varian",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.ME",
+    "econ.EM",
+    "stat.CO"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.22712": {
+   "title": "Shelter choice behavior during travel under sustained threat",
+   "url": "https://arxiv.org/abs/2612.22712",
+   "authors": [
+    "Andrii Galkin",
+    "Kaili Wang",
+    "Moshe Ben-Akiva"
+   ],
+   "date": "2026-12-14",
+   "abstract": "This study introduces in-motion protection as a mobility-sensitive framework for examining whether travelers seek shelter or continue their trips across varying travel and threat contexts and introduces interruptibility as a transport-policy concept. The analysis uses a stated-preference choice experiment conducted in Kharkiv, Ukraine, with 401 valid respondents. An Independent Availability Logit model with a latent variable (IAL-LV) is developed to jointly represent probabilistic choice-set formation, in which a common continuous attitudinal construct enters the alternative-specific availability function. Conceptually, the study extends civil protection planning beyond fixed-site sheltering",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.22043": {
+   "title": "Estimation and Inference in Panel Models with Grouped Heterogeneity",
+   "url": "https://arxiv.org/abs/2612.22043",
+   "authors": [
+    "Jinyong Hahn",
+    "Zhipeng Liao",
+    "Konrad Menzel",
+    "Quang Vuong",
+    "Wenyu Zhou"
+   ],
+   "date": "2026-12-14",
+   "abstract": "Grouped, time-varying heterogeneity offers a flexible alternative to conventional panel fixed effects, but estimating many group-specific effects complicates inference on common parameters. We develop a unified framework for estimation and inference in linear and nonlinear panel models with known individual and time groups. We derive an asymptotic expansion of the pooled M-estimator that characterizes the leading incidental-parameter bias and develop feasible analytical bias correction and heteroskedasticity and autocorrelation robust inference procedures. Our theory accommodates diverging numbers of individual and time groups, unbalanced group sizes, including groups with bounded numbers of",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.21985": {
+   "title": "Interactive Effects with a Fixed Number of Units: Identification and Estimation",
+   "url": "https://arxiv.org/abs/2612.21985",
+   "authors": [
+    "Yousef Kaddoura"
+   ],
+   "date": "2026-12-14",
+   "abstract": "Panels of a few firms, markets or countries observed over many periods are common in finance and economics, and their units are tied together by unobserved factors that cannot be estimated consistently when the number of units is fixed. We show that the slope of a unit is nevertheless identified, under a rank condition on observable moments, when the other units can be divided into two groups that span the factors and whose errors are uncorrelated with each other, one with the regressor errors of the unit and the other with its outcome error. We also show that none of these three restrictions can in general be dropped, even when the errors of all units are uncorrelated, as there are then str",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.21755": {
+   "title": "Network Priors for Bayesian Vector Autoregressions with Stochastic Volatility",
+   "url": "https://arxiv.org/abs/2612.21755",
+   "authors": [
+    "Panagiotis Andreou",
+    "Eric Ghysels"
+   ],
+   "date": "2026-12-14",
+   "abstract": "We study Bayesian vector autoregressions in which a known network regularizes lag coefficients, stochastic volatility, or both. The graph Laplacian encourages linked series to have similar lag coefficients and similar changes in log innovation variances. For fixed predictors, known constant innovation covariance, and fixed prior precisions, we bound the prediction risk of the conditional posterior mean and give a sufficient condition for graph smoothing to improve on ridge shrinkage. For stochastic volatility, we give a sufficient condition for the network to improve the expected cumulative joint log score over a diagonal model with matching marginal increment variances, even when the networ",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.ME",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.21272": {
+   "title": "A Covariance Structure Approach to Identification and Estimation in Short Linear Panel Regressions with Dynamics, Endogeneity, and Interactive Fixed Effects",
+   "url": "https://arxiv.org/abs/2612.21272",
+   "authors": [
+    "Kazuhiko Hayakawa",
+    "Takashi Yamagata"
+   ],
+   "date": "2026-12-14",
+   "abstract": "We study identification and estimation in short linear panel regression models that allow for dynamics, endogenous regressors, and interactive fixed effects. We show that the structural parameters are locally identified using only second-moment information on the dependent and explanatory variables, even in the presence of endogeneity. Our approach is based on the covariance structure of the observed variables, and neither identification nor estimation requires instruments to be selected or constructed. Instead, the restrictions on the variances and covariances of the dependent and explanatory variables are used jointly, including the restriction that the regressors are uncorrelated with fut",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.20451": {
+   "title": "How much can a short panel reveal about inefficiency? Inference in stochastic frontier models with fixed effects",
+   "url": "https://arxiv.org/abs/2612.20451",
+   "authors": [
+    "Xibin Zhang"
+   ],
+   "date": "2026-12-13",
+   "abstract": "In short panels, random shocks can obscure transitory inefficiency. How precisely can efficiency gaps be measured once fixed effects absorb persistent productivity differences? Using Haar integration, this paper shows why a third period matters. Differencing two observations eliminates skewness, whereas contrasts across three or more periods can retain it. Under Gaussian noise and nonzero leading cumulants, the local lower bound on the diameter of confidence regions changes from order $N^{-1/4}$ to $N^{-1/3}$ for N producers. When inefficiency is small, a uniform prior on its relative scale can produce credible bounds with less than nominal coverage. Inverting Monte Carlo rank tests ensures ",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.20343": {
+   "title": "Robust Inference for the Regression Coefficients in Dynamic Panel Data Models",
+   "url": "https://arxiv.org/abs/2612.20343",
+   "authors": [
+    "Donald W. K. Andrews",
+    "Ming Li",
+    "Yapeng Zheng"
+   ],
+   "date": "2026-12-13",
+   "abstract": "This paper develops confidence intervals for regression coefficients in dynamic linear panel data models with firm and time effects and predetermined regressors. A companion paper considers inference on the autoregressive parameter. Here, we test each candidate value of a subvector of regression coefficients jointly with the autoregressive parameter and profile out the remaining coefficients. We then project the joint confidence set onto the subvector of interest. The initial condition and the firm effect may depend arbitrarily on the regressors and errors. For a fixed number of time periods, we establish uniform asymptotic validity even when the remaining coefficients are weakly identified.",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.20223": {
+   "title": "Estimating Local Average Treatment Effects Under Weak Monotonicity",
+   "url": "https://arxiv.org/abs/2612.20223",
+   "authors": [
+    "Thomas Carr"
+   ],
+   "date": "2026-12-12",
+   "abstract": "Weak monotonicity arises when monotonicity holds conditional on observable covariates. Both compliers, who are induced to opt in to treatment by the instrument, and defiers, who are induced to opt out, can be present, but each observable group can include only one of the two. In this case, the instrumental variable still identifies a local average treatment effect, but conventional two-stage least squares does not consistently estimate it. An oracle with knowledge of the observable characteristics of defiers can correct the two-stage least squares estimator by reversing the ordering of the instrument for defiers. I propose a feasible version of this estimator where estimated treatment probab",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.20221": {
+   "title": "ssiv: Shift-Share Instrumental Variables in Python",
+   "url": "https://arxiv.org/abs/2612.20221",
+   "authors": [
+    "Serik Iskakov"
+   ],
+   "date": "2026-12-12",
+   "abstract": "Shift-share (Bartik) instruments combine sector-level shocks with regional exposure shares. Recent econometric work has shown that such instruments can identify causal effects in two different ways, through many as-good-as-random shocks or through exogenous shares, that conventional standard errors are too small, and that each route comes with its own diagnostics; Borusyak, Hull and Jaravel (2025) condense these results into two practical checklists. The tools that implement them are spread over several R and Stata packages. This paper describes ssiv, an open-source Python package that implements exposure-robust AKM and AKM0 inference, shock-level estimation, Rotemberg weights, estimators th",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.CO"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.19704": {
+   "title": "Design-Robust Estimators for Causal Panel Analysis",
+   "url": "https://arxiv.org/abs/2612.19704",
+   "authors": [
+    "Ye Wang",
+    "Yiqing Xu"
+   ],
+   "date": "2026-12-12",
+   "abstract": "Causal panel analyses commonly rely on either strict exogeneity, which allows treatment assignment to depend on stable unobserved attributes such as fixed effects, or sequential ignorability, which allows dependence on past treatments and outcomes. In practice, both channels often exist simultaneously, yet neither fixed effects nor conditioning on recent outcomes addresses both, and adding lagged outcomes can induce post-treatment bias. Interpreting both assumptions as treatment-assignment rules, we study cumulative treatment-history effects when stable unobserved confounders, outcome dynamics, and carryover are present altogether. For block or staggered adoption with sufficient pre-treatmen",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.ME",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.19627": {
+   "title": "Information Geometry of Neyman Orthogonality: Finite Displacements and Higher-Order Structure in Double/Debiased Machine Learning",
+   "url": "https://arxiv.org/abs/2612.19627",
+   "authors": [
+    "Dimitri Loutchko",
+    "Ayaka Sakata"
+   ],
+   "date": "2026-12-12",
+   "abstract": "Debiasing techniques are central to semiparametric inference, particularly when nuisance parameters are estimated using machine learning. Double/debiased machine learning provides a framework for such inference through Neyman orthogonalization of estimating scores. We develop an information-geometric foundation for Neyman orthogonalization by treating scores as covector fields and evaluating them along horizontal lifts of target directions. For Hessian geometries induced by likelihood functions or moment conditions, the dually flat structure naturally describes the horizontal foliation and decouples finite target and nuisance displacements. We derive exact score-transport and finite-displace",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "math.ST",
+    "econ.EM",
+    "math.DG",
+    "stat.ML"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.19400": {
+   "title": "Pointwise Regime-Specific Copula Controls, Threshold Bias, and Fixed-Threshold-Effect Asymptotics",
+   "url": "https://arxiv.org/abs/2612.19400",
+   "authors": [
+    "Dimitris Christopoulos",
+    "Peter McAdam",
+    "Elias Tzavalis"
+   ],
+   "date": "2026-12-11",
+   "abstract": "This paper develops asymptotic theory for threshold regression with an endogenous threshold variable using pointwise, regime-specific copula controls. A Gaussian-copula benchmark motivates truncated probability-integral-transform scores, while fixed winsorization defines a separate, maintained bounded-control specification allowing regime-dependent endogeneity. The augmented regression remains linear, with consistently estimable structural coefficients. We characterize population threshold distortion from omitted controls and establish consistency of feasible threshold and coefficient estimators with candidate-dependent generated controls. Under fixed-threshold effects, we establish the loca",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "doi:10.1016/j.jeconom.2026.106358": {
+   "title": "Forecasted treatment effects with short panels",
+   "url": "https://doi.org/10.1016/j.jeconom.2026.106358",
+   "authors": [
+    "Irene Botosaru",
+    "Raffaella Giacomini",
+    "Martin Weidner"
+   ],
+   "date": "2027-02-01",
+   "abstract": "",
+   "doi": "10.1016/j.jeconom.2026.106358",
+   "venue": "Journal of Econometrics",
+   "sources": [
+    "Journal of Econometrics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2770658": {
+   "title": "Discrete Time-to-Event Regression Analysis Under Left-Truncation with Applications to Consumer Finance",
+   "url": "https://doi.org/10.1080/07350015.2026.2770658",
+   "authors": [
+    "Jackson P. Lautier",
+    "Vladimir Pozdnyakov",
+    "Jun Yan"
+   ],
+   "date": "2026-12-16",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2770658",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2777902": {
+   "title": "A computationally efficient multivariate volatility model for many assets",
+   "url": "https://doi.org/10.1080/07350015.2026.2777902",
+   "authors": [
+    "Wenyu Li",
+    "Yuchang Lin",
+    "Qianqian Zhu",
+    "Guodong Li"
+   ],
+   "date": "2026-12-16",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2777902",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2776106": {
+   "title": "Robust Bayesian VARs through Power Posteriors*",
+   "url": "https://doi.org/10.1080/07350015.2026.2776106",
+   "authors": [
+    "Florian Huber",
+    "Massimiliano Marcellino",
+    "Tobias Scheckel"
+   ],
+   "date": "2026-12-16",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2776106",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2777900": {
+   "title": "Tail-oriented Factor Models Using Expectiles",
+   "url": "https://doi.org/10.1080/07350015.2026.2777900",
+   "authors": [
+    "Seeun Park",
+    "Hee-Seok Oh"
+   ],
+   "date": "2026-12-16",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2777900",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2776108": {
+   "title": "Marriage, Market Productivity, and Inequality in the United States, 1970–2021*",
+   "url": "https://doi.org/10.1080/07350015.2026.2776108",
+   "authors": [
+    "Olivier Donni",
+    "Ulysse Lawogni"
+   ],
+   "date": "2026-12-16",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2776108",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2776940": {
+   "title": "Efficient outlier detection and robust estimation for large time series databases",
+   "url": "https://doi.org/10.1080/07350015.2026.2776940",
+   "authors": [
+    "Pedro Galeano",
+    "Daniel Peña",
+    "Ruey S. Tsay"
+   ],
+   "date": "2026-12-16",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2776940",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2776107": {
+   "title": "Multifractal Cryptocurrencies",
+   "url": "https://doi.org/10.1080/07350015.2026.2776107",
+   "authors": [
+    "Veronika Czellar",
+    "Engin Iyidogan"
+   ],
+   "date": "2026-12-16",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2776107",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2735064": {
+   "title": "Quantile Treatment Effects in High Dimensional Panel Data",
+   "url": "https://doi.org/10.1080/07350015.2026.2735064",
+   "authors": [
+    "Yihong Xu",
+    "Li Zheng"
+   ],
+   "date": "2026-12-16",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2735064",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2770656": {
+   "title": "Property of Inverse Covariance Matrix-based Financial Adjacency Matrix for Detecting Groups",
+   "url": "https://doi.org/10.1080/07350015.2026.2770656",
+   "authors": [
+    "Minseog Oh",
+    "Donggyu Kim"
+   ],
+   "date": "2026-12-14",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2770656",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1016/j.jfineco.2026.104418": {
+   "title": "Monetary policy transmission through cross-selling banks",
+   "url": "https://doi.org/10.1016/j.jfineco.2026.104418",
+   "authors": [
+    "Christoph Basten",
+    "Ragnar Juelsrud"
+   ],
+   "date": "2027-01-01",
+   "abstract": "",
+   "doi": "10.1016/j.jfineco.2026.104418",
+   "venue": "Journal of Financial Economics",
+   "sources": [
+    "Journal of Financial Economics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1016/j.japwor.2026.101396": {
+   "title": "Who Goes Cashless at Merchants that Accept Cashless Payments? Heterogeneity in the Conditions Under Which Consumers Stop Using Cash in Japan",
+   "url": "https://doi.org/10.1016/j.japwor.2026.101396",
+   "authors": [
+    "Hiroshi Fujiki"
+   ],
+   "date": "2026-12-01",
+   "abstract": "",
+   "doi": "10.1016/j.japwor.2026.101396",
+   "venue": "Japan and the World Economy",
+   "sources": [
+    "Japan and the World Economy"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": true,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1016/j.jjie.2026.101462": {
+   "title": "Why do managers voluntarily disclose target dividend payout ratio? Evidence from Japan",
+   "url": "https://doi.org/10.1016/j.jjie.2026.101462",
+   "authors": [
+    "Yusuke Takasu"
+   ],
+   "date": "2026-12-01",
+   "abstract": "",
+   "doi": "10.1016/j.jjie.2026.101462",
+   "venue": "Journal of the Japanese and International Economies",
+   "sources": [
+    "Journal of the Japanese and International Economies"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-17",
+   "japan": true,
    "econometrics": false,
    "lang": "en"
   }
@@ -49410,6 +50990,41 @@
     "CiNii:ファイナンス 実証": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)"
    },
    "new": 58
+  },
+  {
+   "date": "2026-12-17 10:56",
+   "counts": {
+    "日本銀行(WP・日銀レビュー等)": 2,
+    "RIETI ディスカッション・ペーパー": 178,
+    "内閣府 経済社会総合研究所(ESRI)": 1,
+    "金融庁(金融研究センター等)": 0,
+    "NEP 計量経済学 (nep-ecm)": 28,
+    "NEP 計量時系列 (nep-ets)": 10,
+    "NEP 東南・東アジア (nep-sea)": 10,
+    "NEP 金融市場 (nep-fmk)": 3,
+    "NEP 金融政策 (nep-mon)": 28,
+    "NEP 銀行 (nep-ban)": 20,
+    "NEP コーポレートファイナンス (nep-cfn)": 2,
+    "NBER 新着ワーキングペーパー": 37,
+    "arXiv econ.EM(計量経済学)": 85,
+    "Econometrica": 0,
+    "Journal of Econometrics": 8,
+    "Journal of Business & Economic Statistics": 15,
+    "Journal of Financial Economics": 7,
+    "Journal of Finance": 11,
+    "Review of Financial Studies": 7,
+    "Japan and the World Economy": 3,
+    "Journal of the Japanese and International Economies": 2
+   },
+   "errors": {
+    "OpenAlex:日本の研究機関の著者を含む論文": "HTTPError: HTTP Error 401: Unauthorized",
+    "OpenAlex:タイトル・抄録に Japan を含む論文": "HTTPError: HTTP Error 401: Unauthorized",
+    "CiNii:計量経済": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)",
+    "CiNii:実証分析 経済": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)",
+    "CiNii:実証分析 金融": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)",
+    "CiNii:ファイナンス 実証": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)"
+   },
+   "new": 68
   }
  ]
 }
