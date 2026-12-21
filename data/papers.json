@@ -49539,9 +49539,9 @@
    ],
    "countries": [],
    "tags": [
-    "econ.TH",
     "cs.LG",
-    "econ.EM"
+    "econ.EM",
+    "econ.TH"
    ],
    "first_seen": "2026-12-17",
    "japan": false,
@@ -49568,9 +49568,9 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
     "econ.EM",
-    "math.ST"
+    "math.ST",
+    "stat.ME"
    ],
    "first_seen": "2026-12-17",
    "japan": false,
@@ -49624,8 +49624,8 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
-    "econ.EM"
+    "econ.EM",
+    "stat.ME"
    ],
    "first_seen": "2026-12-17",
    "japan": false,
@@ -49676,9 +49676,9 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
     "econ.EM",
-    "stat.CO"
+    "stat.CO",
+    "stat.ME"
    ],
    "first_seen": "2026-12-17",
    "japan": false,
@@ -49786,8 +49786,8 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
-    "econ.EM"
+    "econ.EM",
+    "stat.ME"
    ],
    "first_seen": "2026-12-17",
    "japan": false,
@@ -49944,8 +49944,8 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
-    "econ.EM"
+    "econ.EM",
+    "stat.ME"
    ],
    "first_seen": "2026-12-17",
    "japan": false,
@@ -49971,9 +49971,9 @@
    ],
    "countries": [],
    "tags": [
-    "math.ST",
     "econ.EM",
     "math.DG",
+    "math.ST",
     "stat.ML"
    ],
    "first_seen": "2026-12-17",
@@ -50321,6 +50321,725 @@
    "tags": [],
    "first_seen": "2026-12-17",
    "japan": true,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:agingandsavinginjapananalysisusingacontinuoustimeheterogeneousagentoverlappinggenerationsmodel": {
+   "title": "Aging and Saving in Japan: Analysis Using a Continuous-time Heterogeneous-Agent Overlapping Generations Model",
+   "url": "http://www.rieti.go.jp/jp/publications/summary/26120010.html",
+   "authors": [
+    "楡井 誠（ファカルティフェロー）",
+    "丹後 咲杜（マサチューセッツ工科大学）"
+   ],
+   "date": "2026-12-18",
+   "abstract": "",
+   "doi": "",
+   "venue": "RIETI ディスカッション・ペーパー",
+   "sources": [
+    "RIETI ディスカッション・ペーパー"
+   ],
+   "groups": [
+    "jp"
+   ],
+   "countries": [],
+   "tags": [
+    "ディスカッション・ペーパー（英語）"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": true,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:dotheperceptionsofexchangeratesmatterexchangerateimpactonimportandconsumerpricesinjapan": {
+   "title": "Do the Perceptions of Exchange Rates Matter? Exchange rate impact on import and consumer prices in Japan",
+   "url": "http://www.rieti.go.jp/jp/publications/summary/26120009.html",
+   "authors": [
+    "章 琴（滋賀大学）",
+    "劉 楠（横浜国立大学）",
+    "佐藤 清隆（横浜国立大学）",
+    "吉田 裕司（滋賀大学）"
+   ],
+   "date": "2026-12-17",
+   "abstract": "",
+   "doi": "",
+   "venue": "RIETI ディスカッション・ペーパー",
+   "sources": [
+    "RIETI ディスカッション・ペーパー"
+   ],
+   "groups": [
+    "jp"
+   ],
+   "countries": [],
+   "tags": [
+    "ディスカッション・ペーパー（英語）"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": true,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "arxiv:2612.29377": {
+   "title": "The Discrete-Continuous Choice Neural Network (DCC-NN): A Neural Network-Assisted Kuhn-Tucker Demand Model",
+   "url": "https://arxiv.org/abs/2612.29377",
+   "authors": [
+    "José Ignacio Hernández"
+   ],
+   "date": "2026-12-17",
+   "abstract": "Kuhn-Tucker demand models, such as the multiple discrete-continuous extreme value (MDCEV) model, require the analyst to fix the baseline utility a priori, and a misspecification carries over to predicted demand, corners, elasticities and welfare. This paper proposes the discrete-continuous choice neural network (DCC-NN), which adds a neural network shared across goods to the baseline utility of the MDCEV and keeps its likelihood, error term and budget constraint, hence its corner probabilities and compensating variation, so that it nests the MDCEV. It is compared with the MDCEV on eight synthetic datasets and three observed datasets (UK time use, Canadian recreation and Chilean food expendit",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.ML"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.29139": {
+   "title": "The size of permutation-calibrated specification tests under heteroscedasticity, and a sign-flip remedy",
+   "url": "https://arxiv.org/abs/2612.29139",
+   "authors": [
+    "Marcell Molnár",
+    "Zoltán Madari"
+   ],
+   "date": "2026-12-17",
+   "abstract": "Residual-based specification tests are often calibrated by permuting residuals, which is exact when the residuals are exchangeable. For tests that project held-out residuals onto a direction learned from the other half of the sample, and for fixed-dimensional quadratic statistics such as spline sieves, we give the limiting size of this calibration under heteroscedasticity in closed form. The size exceeds the nominal level by an amount determined by how the test direction, or the test features, covary with the conditional variance. The amount can be estimated, with a standard error, from the data at hand, and a local-power expansion shows that the same factor distorts the power of the permuta",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.ME",
+    "econ.EM",
+    "math.ST"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.28905": {
+   "title": "Variance estimation with multi-way clustering and many regressors",
+   "url": "https://arxiv.org/abs/2612.28905",
+   "authors": [
+    "Baiyun Jing",
+    "Anna Mikusheva"
+   ],
+   "date": "2026-12-17",
+   "abstract": "We propose a variance estimator for linear regressions with many controls and general multi-way clustered dependence. The estimator is unbiased for arbitrary sets of controls and cluster structures and remains applicable in highly unbalanced panels. Our approach builds on Rao's minimum norm quadratic unbiased estimation (MINQUE). We derive an explicit characterization of the MINQUE solution, show that it can be computed efficiently without inverting prohibitively large matrices, and provide sufficient conditions for consistency. For regressions with two-way fixed effects, we obtain primitive consistency conditions under independent errors, one-way clustering, and two-way clustering, expresse",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.28585": {
+   "title": "Correlated Factor Loadings in Short Panels: A Nonparametric Mundlak Approach",
+   "url": "https://arxiv.org/abs/2612.28585",
+   "authors": [
+    "Georg Keilbar",
+    "Juan M. Rodriguez-Poo",
+    "Alexandra Soberon",
+    "Weining Wang"
+   ],
+   "date": "2026-12-17",
+   "abstract": "Energy-intensive industries in European manufacturing are the most heavily taxed on environmental grounds and most exposed to common energy shocks. Motivated by this, we study interactive fixed effects panel models with a fixed number of periods in which the factor loadings are correlated with the regressors. Extending the Mundlak-Chamberlain correlated random effects approach from additive effects to factor loadings, we model the loadings as an unknown smooth function of the time averages of the regressors plus an idiosyncratic component. Projecting out a sieve basis in these averages removes the factors and the correlated part of the loadings and yields a closed-form least squares estimato",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.28562": {
+   "title": "Post-Clustering Heterogeneity Pursuit in Panel Data: A Projection Approach",
+   "url": "https://arxiv.org/abs/2612.28562",
+   "authors": [
+    "Mikihito Nishi"
+   ],
+   "date": "2026-12-17",
+   "abstract": "In panel data with slope heterogeneity, clustering is useful to summarize common features among cross-sections but does not necessarily fully capture individual heterogeneity. We model this situation by assuming some units share common baseline slopes while others deviate from them. We establish conditions under which K-means recovers these baselines. We also approximate individual slopes via projection onto the convex hull of the baselines. This approximation can be motivated by finite-mixture, regime-switching, and threshold models. We establish consistency for the projected slopes and show that sufficiently accurate baseline estimates allow weighted-average estimation to improve upon indi",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.28545": {
+   "title": "Deep Debiased Machine Learning: Practical Guide and Empirical Applications",
+   "url": "https://arxiv.org/abs/2612.28545",
+   "authors": [
+    "Victor Chernozhukov",
+    "Chengchun Shi"
+   ],
+   "date": "2026-12-17",
+   "abstract": "Smooth nonlinear functionals of conditional expectations arise throughout empirical economics, including treatment-effect dispersion, proxy-means poverty targeting, consumer welfare, and equilibrium markups. First-order debiased machine learning (see, e.g., Chernozhukov et al., 2018, and prior references discussed therein) removes linear regularization bias but leaves quadratic and higher-order curvature bias unaddressed when first-stage regressions converge slowly. This companion guide translates the higher-order deep debiasing methods of Chernozhukov and Shi (2026) into fast algorithms that scale linearly in sample size and evaluates them across four microeconometric datasets and data-cali",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.28523": {
+   "title": "Higher-Order Deep Debiasing for Nonlinear Functionals of Regression",
+   "url": "https://arxiv.org/abs/2612.28523",
+   "authors": [
+    "Victor Chernozhukov",
+    "Chengchun Shi"
+   ],
+   "date": "2026-12-17",
+   "abstract": "Smooth nonlinear functionals of conditional expectations arise in many statistical and econometric problems, including treatment-effect heterogeneity, McFadden consumer welfare, Shannon entropy, and smoothed optimal policy values. First-order Neyman-orthogonal scores remove first-order regularization bias in semiparametric two-step estimation using machine learning, but generally leave a quadratic remainder that can dominate sampling variation when the first-stage regression converges more slowly than n^{-1/4}. This paper develops general m-th order deep debiasing U-statistic estimators (DDML-U) for smooth nonlinear functionals, with particular emphasis on a third-order construction (DDML-U3",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.28124": {
+   "title": "Markov Perturbed Utility Route Choice",
+   "url": "https://arxiv.org/abs/2612.28124",
+   "authors": [
+    "Sam Dulin",
+    "Mogens Fosgerau",
+    "Marco Nie",
+    "Thomas Kjær Rasmussen",
+    "Lok Hang",
+    "Wong",
+    "Rui Yao"
+   ],
+   "date": "2026-12-17",
+   "abstract": "The paper formulates a traveler's choice of network flow as a perturbed utility maximization problem. The problem has a Markovian representation that includes the recursive logit and the NGEV models as special cases. Other variants of the model accommodate endogenous sparsity, whereby less attractive links receive exactly zero flow, with no choice set specification required. Estimation minimizing a Fenchel--Young loss, available under sparsity, yields consistent and asymptotically normal estimates. The Markov structure makes both solution and estimation scalable to large networks. We demonstrate the model in examples and an empirical application.",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.27973": {
+   "title": "Designing Encouragement Experiments under Partial Identification",
+   "url": "https://arxiv.org/abs/2612.27973",
+   "authors": [
+    "Carlos Chavez"
+   ],
+   "date": "2026-12-17",
+   "abstract": "Many experiments randomize an incentive, such as a price, and let people decide whether to take the treatment. When the policy of interest reaches people whom no incentive moves, its effect is only partially identified, and more participants do not remove this uncertainty. I show how to choose the incentives, the number of participants at each one and the estimator to make the worst-case confidence interval as short as possible within a budget. The best design is often unusual, because equally spaced take-up rates need not be optimal, comparing the two policies directly can be worse than accepting some bias, and an expensive arm with universal take-up may be better left out. With a large bud",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.27832": {
+   "title": "Laplace Approximation for Sparse Network Formation with Correlated Random Effects",
+   "url": "https://arxiv.org/abs/2612.27832",
+   "authors": [
+    "Wayne Yuan Gao",
+    "Ming Li",
+    "Yapeng Zheng"
+   ],
+   "date": "2026-12-17",
+   "abstract": "This paper proposes a Laplace maximum integrated likelihood estimator (LMILE) for a network formation model with correlated random effects, in which homophily effects as well as the conditional mean and scale of node heterogeneity are jointly identified. We establish consistency, asymptotic normality, and efficiency of the exact maximum integrated likelihood estimator (MILE) under network density of order $n^{-α}$ with $0\\leqα<1$, obtaining distinct rates for dyadic and node-level parameters. We then show that the LMILE is asymptotically equivalent to the MILE for homophily when $α<4/5$ and jointly when $α<3/4$, with both conditions being sharp. We also provide consistent standard error esti",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "math.ST"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.27788": {
+   "title": "Diagnosing Included Variable Bias from Mismeasured Confounders",
+   "url": "https://arxiv.org/abs/2612.27788",
+   "authors": [
+    "Yingyao Hu",
+    "Matthew Shum"
+   ],
+   "date": "2026-12-17",
+   "abstract": "We study regressions with a binary confounder proxied by a binary classifier prediction. Omitting the proxy leaves omitted variable bias; including it can introduce included variable bias. If the proxy error is uncorrelated with treatment and the proxy is informative, inclusion does not increase bias or change its sign. If the error is correlated with treatment, inclusion bias can have the opposite sign and be larger. We propose a test of this correlation that requires no validation data. With binary treatment and three proxies, eigendecomposition within treatment cells identifies error rates. Simulations show good size and power.",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.ME",
+    "stat.ML"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.27537": {
+   "title": "Identification and maximum likelihood estimation of sequential multivariate probit models and their extensions",
+   "url": "https://arxiv.org/abs/2612.27537",
+   "authors": [
+    "Sofiia Dolgikh",
+    "Bogdan Potanin"
+   ],
+   "date": "2026-12-16",
+   "abstract": "We develop identification and maximum likelihood estimation theory for sequential multivariate probit models with an arbitrary number of selection criteria and extend the analysis to more general observation mechanisms. Combining real analyticity of the multivariate normal CDF with limiting-probability arguments, we derive geometric identification conditions on regression coefficients and extend these arguments to directional derivatives of sequential probabilities. The proposed conditions, imposed only at the true parameter vector, ensure global identification without requiring exclusion restrictions, independent variation of all indices or unbounded regressor support. Four is the smallest ",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.27481": {
+   "title": "Permutation Tests for Compatibility",
+   "url": "https://arxiv.org/abs/2612.27481",
+   "authors": [
+    "Federico A. Bugni",
+    "Ivan A. Canay",
+    "Deborah Kim"
+   ],
+   "date": "2026-12-16",
+   "abstract": "This paper establishes the finite-sample validity of the standard permutation test for a general class of problems in which the null hypothesis need not imply the randomization hypothesis on which the usual justification rests. We consider a setting in which a researcher observes two independent random samples from possibly different distributions and wishes to test whether these distributions are compatible with a given restriction. By compatibility, we mean that there exists a joint distribution with the two distributions as marginals under which the restriction holds with probability one. We refer to this null hypothesis as a \\emph{compatibility hypothesis}. Under a suitable condition on ",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.26423": {
+   "title": "Hyperbolic-Type Transformations: Superpositions of Exponential Functions",
+   "url": "https://arxiv.org/abs/2612.26423",
+   "authors": [
+    "Esben Høg"
+   ],
+   "date": "2026-12-16",
+   "abstract": "The hyperbolic sine is an equal-weight, $\\frac{1}{2}$ and $\\frac{1}{2}$, superposition of the exponential functions $\\mathrm{e}^{x}$ and $-\\mathrm{e}^{-x}$. We study the family obtained by letting the weights be free, $x\\mapstoα\\mathrm{e}^{x}-β\\mathrm{e}^{-x}$ with $α,β>0$, and its inverse, a transformation of the whole real line that behaves like the logarithm in both tails. The family is the orbit of $\\sinh$ under translations of the argument and scalings of the value, and its inverse interpolates between the logarithm ($β\\to0$) and the identity ($β\\to\\infty$), with explicit error bounds. The construction extends to superpositions with different rates, $α\\mathrm{e}^{px}-β\\mathrm{e}^{-qx}$.",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.ME",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.25877": {
+   "title": "Generalized Regression Discontinuity Extrapolation",
+   "url": "https://arxiv.org/abs/2612.25877",
+   "authors": [
+    "Yu-Chin Hsu",
+    "Ying-Ying Lee",
+    "Shu Shen",
+    "Takuya Ura"
+   ],
+   "date": "2026-12-16",
+   "abstract": "This paper studies the identification and estimation of regression discontinuity (RD) extrapolation processes that measure policy effects away from the running variable cutoff. Our proposed semi-parametric identification strategy uses weaker assumptions than those previously adopted in the literature and, at the same time, enjoys a new robustness property of reducing to classic nonparametric RD identification when the magnitude of extrapolation goes to zero. We apply our proposed method to extend the empirical analysis in Lindo, Sanders, and Oreopoulos (2010) on college academic probation to students who are not exactly at the probation GPA cutoff. We find that probation increases the probab",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.25815": {
+   "title": "Formalizing fundamentals of econometrics in Lean",
+   "url": "https://arxiv.org/abs/2612.25815",
+   "authors": [
+    "James Brand",
+    "Paul Goldsmith-Pinkham",
+    "Apoorva Lal"
+   ],
+   "date": "2026-12-16",
+   "abstract": "MetricsLib is a Lean 4 library of econometric results, developed while formalizing results from Chapters 2-13 of Bruce Hansen's Econometrics. It includes the Frisch-Waugh-Lovell theorem, central limit theorems, and consistency and inference results for generalized method of moments estimators. Research applications formalize the contamination-bias decomposition of Goldsmith-Pinkham et al. (2024), the ranking reversal condition of Lal (2024), and the identification characterization of Navjeevan et al. (2026). The development also records cases where printed theorems require additional assumptions or corrected conclusions.",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.25730": {
+   "title": "Network Causal Trees with Augmented Inverse Probability Weighting under Interference across Clusters",
+   "url": "https://arxiv.org/abs/2612.25730",
+   "authors": [
+    "Keying Dai",
+    "Lianyan Fu",
+    "Zihan Zhang"
+   ],
+   "date": "2026-12-16",
+   "abstract": "This paper develops a network causal tree estimator for observational networks subject to interference within and across clusters. The estimator uses joint treatment and exposure probabilities for augmented inverse probability weighting. Coarse exposure contrasts guide how the tree partitions units by pretreatment characteristics, and refined exposures are used to estimate direct effects as well as within- and cross-cluster spillover effects in each leaf. Under cluster-level approximate neighborhood interference, conditional expected absolute errors in local approximations to outcomes and treatment assignments vanish as the neighborhood radius grows. Theoretical analysis establishes the cons",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.25527": {
+   "title": "Local Average Causal Effects with Continuous Treatment and Instrument",
+   "url": "https://arxiv.org/abs/2612.25527",
+   "authors": [
+    "Victor Chernozhukov",
+    "Iván Fernández-Val",
+    "Whitney K. Newey",
+    "Victor Quintas-Martinez"
+   ],
+   "date": "2026-12-15",
+   "abstract": "In non-additive structural causal models with unobserved confounding, unweighted average causal effects are generally not nonparametrically identified even with valid instruments (Pearl, 2009). We show that when a continuous instrument $Z$ has a monotonic effect on a continuous treatment $D$, ratios of instrument derivatives of the reduced-form and first-stage regressions identify compliance-weighted average marginal causal effects---Local Average Causal Effects (LACE1 and LACE2)---providing a continuous analogue of Imbens and Angrist (1994) and Heckman and Vytlacil (1999) without additive outcome separability or scalar first-stage unobservables. LACE1 normalizes compliance by the population",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.25411": {
+   "title": "Treatment Effect Identification When the Transformation Is Unknown: Generalized Difference-in-Differences over the Box-Cox Family",
+   "url": "https://arxiv.org/abs/2612.25411",
+   "authors": [
+    "Keunkwan Ryu"
+   ],
+   "date": "2026-12-15",
+   "abstract": "Difference-in-differences rests on parallel trends, an assumption under a particular transformation of the outcome, and which transformation is right is rarely known. Applied work nonetheless fixes one, assumes parallel trends and measures the effect under the chosen transformation. A wrong choice of transformation can itself make parallel trends fail. This paper identifies the treatment effect without fixing a transformation, while allowing parallel trends to fail. It builds on Generalized Difference-in-Differences (GDD), which extends Honest DiD: the hidden bias, the interaction the treated cell would show without treatment, is assumed to be at most a multiple of the largest placebo, the l",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.25389": {
+   "title": "Generalized Difference-in-Differences: Honest DiD on Two Axes, and Its Regularization Counterpart",
+   "url": "https://arxiv.org/abs/2612.25389",
+   "authors": [
+    "Keunkwan Ryu"
+   ],
+   "date": "2026-12-15",
+   "abstract": "Difference-in-differences rests on parallel trends, which the data cannot confirm. Honest DiD relaxes the assumption rather than imposing it exactly: it allows parallel trends to fail by up to a bounded multiple of the pre-treatment deviation the design displays, and reports the largest multiple that can be allowed without overturning a conclusion, its breakdown value. This paper develops Generalized Difference-in-Differences (GDD), which poses the same question as a regularization problem. The breakdown value, an identification concept, turns out to be derivable from a seemingly unrelated regularization problem, and the answer to that problem in turn takes the form of a breakdown value. The",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2776105": {
+   "title": "Inference with high-dimensional weak instruments beyond inverse-Gram weighting",
+   "url": "https://doi.org/10.1080/07350015.2026.2776105",
+   "authors": [
+    "Jiarong Ding",
+    "Xu Guo",
+    "Yanmei Shi",
+    "Yuxin Wang"
+   ],
+   "date": "2026-12-18",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2776105",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2777899": {
+   "title": "Forecast Relative Error Decompositions with an Application to Cyber Risk",
+   "url": "https://doi.org/10.1080/07350015.2026.2777899",
+   "authors": [
+    "Christian Gouriéroux",
+    "Quinlan Lee"
+   ],
+   "date": "2026-12-17",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2777899",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2724956": {
+   "title": "Winsorized Mean Matrix Factor Model",
+   "url": "https://doi.org/10.1080/07350015.2026.2724956",
+   "authors": [
+    "Yong He",
+    "Xinbing Kong",
+    "Dong Liu",
+    "Ran Zhao"
+   ],
+   "date": "2026-12-17",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2724956",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1016/j.jfineco.2026.104425": {
+   "title": "Majority voting in sovereign restructurings: The aggregation dilemma",
+   "url": "https://doi.org/10.1016/j.jfineco.2026.104425",
+   "authors": [
+    "Carlo Galli",
+    "Stéphane Guibaud"
+   ],
+   "date": "2027-01-01",
+   "abstract": "",
+   "doi": "10.1016/j.jfineco.2026.104425",
+   "venue": "Journal of Financial Economics",
+   "sources": [
+    "Journal of Financial Economics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-21",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1093/rfs/hhag105": {
+   "title": "What Do Questions Reveal? The Detection, Recognition, and Implications of Topic-Specific Expertise in Capital Markets",
+   "url": "https://doi.org/10.1093/rfs/hhag105",
+   "authors": [
+    "Ling Cen",
+    "Yanru Han",
+    "Jarrad Harford"
+   ],
+   "date": "2026-12-16",
+   "abstract": "Abstract We provide a generalizable methodology to identify analysts’ topic-specific expertise based on their past earnings conference call questions. When their topic-specific expertise aligns with the content of new information, such expertise leads to more accurate forecasts, more influential stock recommendations, and better career prospects. While analyst expertise diversity improves the ability of prices to reflect future earnings, it discourages buy-side information production and weakens managerial learning from prices.",
+   "doi": "10.1093/rfs/hhag105",
+   "venue": "The Review of Financial Studies",
+   "sources": [
+    "Review of Financial Studies"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-21",
+   "japan": false,
    "econometrics": false,
    "lang": "en"
   }
@@ -51025,6 +51744,41 @@
     "CiNii:ファイナンス 実証": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)"
    },
    "new": 68
+  },
+  {
+   "date": "2026-12-21 09:44",
+   "counts": {
+    "日本銀行(WP・日銀レビュー等)": 2,
+    "RIETI ディスカッション・ペーパー": 174,
+    "内閣府 経済社会総合研究所(ESRI)": 1,
+    "金融庁(金融研究センター等)": 0,
+    "NEP 計量経済学 (nep-ecm)": 28,
+    "NEP 計量時系列 (nep-ets)": 10,
+    "NEP 東南・東アジア (nep-sea)": 10,
+    "NEP 金融市場 (nep-fmk)": 3,
+    "NEP 金融政策 (nep-mon)": 28,
+    "NEP 銀行 (nep-ban)": 20,
+    "NEP コーポレートファイナンス (nep-cfn)": 2,
+    "NBER 新着ワーキングペーパー": 37,
+    "arXiv econ.EM(計量経済学)": 89,
+    "Econometrica": 0,
+    "Journal of Econometrics": 7,
+    "Journal of Business & Economic Statistics": 18,
+    "Journal of Financial Economics": 7,
+    "Journal of Finance": 11,
+    "Review of Financial Studies": 7,
+    "Japan and the World Economy": 3,
+    "Journal of the Japanese and International Economies": 1
+   },
+   "errors": {
+    "OpenAlex:日本の研究機関の著者を含む論文": "HTTPError: HTTP Error 401: Unauthorized",
+    "OpenAlex:タイトル・抄録に Japan を含む論文": "HTTPError: HTTP Error 401: Unauthorized",
+    "CiNii:計量経済": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)",
+    "CiNii:実証分析 経済": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)",
+    "CiNii:実証分析 金融": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)",
+    "CiNii:ファイナンス 実証": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)"
+   },
+   "new": 27
   }
  ]
 }
