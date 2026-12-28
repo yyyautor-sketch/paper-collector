@@ -52551,7 +52551,8 @@
    "doi": "",
    "venue": "NEP コーポレートファイナンス (nep-cfn)",
    "sources": [
-    "NEP コーポレートファイナンス (nep-cfn)"
+    "NEP コーポレートファイナンス (nep-cfn)",
+    "NEP 金融市場 (nep-fmk)"
    ],
    "groups": [
     "global"
@@ -52577,7 +52578,8 @@
    "doi": "",
    "venue": "NEP コーポレートファイナンス (nep-cfn)",
    "sources": [
-    "NEP コーポレートファイナンス (nep-cfn)"
+    "NEP コーポレートファイナンス (nep-cfn)",
+    "NEP 金融市場 (nep-fmk)"
    ],
    "groups": [
     "global"
@@ -53270,8 +53272,8 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
-    "econ.EM"
+    "econ.EM",
+    "stat.ME"
    ],
    "first_seen": "2026-12-24",
    "japan": false,
@@ -53298,8 +53300,8 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
-    "econ.EM"
+    "econ.EM",
+    "stat.ME"
    ],
    "first_seen": "2026-12-24",
    "japan": false,
@@ -53353,10 +53355,10 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ML",
     "cs.LG",
     "econ.EM",
-    "q-fin.PR"
+    "q-fin.PR",
+    "stat.ML"
    ],
    "first_seen": "2026-12-24",
    "japan": false,
@@ -53434,8 +53436,8 @@
    ],
    "countries": [],
    "tags": [
-    "econ.TH",
-    "econ.EM"
+    "econ.EM",
+    "econ.TH"
    ],
    "first_seen": "2026-12-24",
    "japan": false,
@@ -53562,10 +53564,10 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ML",
     "cs.LG",
     "econ.EM",
-    "math.OC"
+    "math.OC",
+    "stat.ML"
    ],
    "first_seen": "2026-12-24",
    "japan": false,
@@ -53699,8 +53701,8 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
-    "econ.EM"
+    "econ.EM",
+    "stat.ME"
    ],
    "first_seen": "2026-12-24",
    "japan": false,
@@ -53725,8 +53727,8 @@
    ],
    "countries": [],
    "tags": [
-    "econ.EM",
     "cs.GT",
+    "econ.EM",
     "eess.SY",
     "q-fin.PM"
    ],
@@ -53834,8 +53836,8 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
-    "econ.EM"
+    "econ.EM",
+    "stat.ME"
    ],
    "first_seen": "2026-12-24",
    "japan": false,
@@ -54057,6 +54059,648 @@
    "countries": [],
    "tags": [],
    "first_seen": "2026-12-24",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:日銀レビュー進化する決済システムと中央銀行の役割": {
+   "title": "（日銀レビュー）進化する決済システムと中央銀行の役割",
+   "url": "http://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm",
+   "authors": [],
+   "date": "2026-12-24",
+   "abstract": "",
+   "doi": "",
+   "venue": "日本銀行(WP・日銀レビュー等)",
+   "sources": [
+    "日本銀行(WP・日銀レビュー等)"
+   ],
+   "groups": [
+    "jp"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-28",
+   "japan": true,
+   "econometrics": false,
+   "lang": "ja"
+  },
+  "t:21世紀日本社会のウェルビーイング幸福に関する研究会報告書": {
+   "title": "「「21世紀日本社会のウェルビーイング・幸福」に関する研究会」報告書",
+   "url": "https://www.esri.cao.go.jp/jp/esri/prj/hou/houkoku_91-100.html",
+   "authors": [
+    "内閣府 経済社会総合研究所"
+   ],
+   "date": "2026-12-25",
+   "abstract": "",
+   "doi": "",
+   "venue": "内閣府 経済社会総合研究所(ESRI)",
+   "sources": [
+    "内閣府 経済社会総合研究所(ESRI)"
+   ],
+   "groups": [
+    "jp"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-28",
+   "japan": true,
+   "econometrics": false,
+   "lang": "ja"
+  },
+  "t:theabilityofmutualfundmanagerstoidentifyunderpricedsecuritiesandtherelationbetweenfundturnoverandperformance": {
+   "title": "The ability of mutual fund managers to identify underpriced securities and the relation between fund turnover and performance",
+   "url": "https://d.repec.org/n?u=RePEc:zbw:cfrwps:345297&r=&r=fmk",
+   "authors": [
+    "Cici, Gjergji",
+    "Ge, Danyang",
+    "Hu, Zongrui",
+    "Koch, Paul"
+   ],
+   "date": "2026-01-01",
+   "abstract": "We construct a fund-level measure of managers' ability to identify underpriced securities, and show that the relation between fund turnover and future performance depends on this ability. Higher turnover predicts higher returns for the tercile of funds that hold more underpriced stocks, but lower returns for the tercile of funds that hold more overpriced stocks, when each group is compared to all the other funds. This interactive mechanism is driven by fund purchases, consistent with long-only constraints. It is magnified during periods of high investor sentiment or market volatility, it cannot be explained by fund flows or luck in selecting stocks, and it persists after controlling for esta",
+   "doi": "",
+   "venue": "NEP 金融市場 (nep-fmk)",
+   "sources": [
+    "NEP 金融市場 (nep-fmk)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "mutual fund performance, active fund management, turnover, stock mispricing, ability toidentify mispriced opportunities"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:forecastingindexrebalancingwithprivateinventories": {
+   "title": "Forecasting Index Rebalancing with Private Inventories",
+   "url": "https://d.repec.org/n?u=RePEc:arx:papers:2612.11507&r=&r=fmk",
+   "authors": [
+    "Khizar Qureshi",
+    "Jose Blanchet"
+   ],
+   "date": "2026-12-01",
+   "abstract": "Index rebalancing changes the stocks in an index or their weights. In turn, funds that track it trade after the change announcement. These changes give traders a chance to profit by getting ahead of the funds. Consider two traders who trade twice and then must close their positions. Each knows its own initial holdings but learns about its rival's from observed orders. Public forecasts of index membership guide their views of future returns. We construct two perfect Bayesian equilibria. We measure forecast loss by the reduction in expected net cost when one trader corrects orders based on a wrong forecast. The rival keeps its rules for trades and for inferring holdings. As the share of price ",
+   "doi": "",
+   "venue": "NEP 金融市場 (nep-fmk)",
+   "sources": [
+    "NEP 金融市場 (nep-fmk)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:crossmarkethedginginhighfrequencylessonsfromthegreeks": {
+   "title": "Cross-Market Hedging in High Frequency: Lessons from the Greeks",
+   "url": "https://d.repec.org/n?u=RePEc:dnb:dnbwpp:878&r=&r=fmk",
+   "authors": [
+    "Lennart Dekker",
+    "Daniel Dimitrov",
+    "Okke Labout"
+   ],
+   "date": "2026-12-01",
+   "abstract": "We study how proprietary trading firms designated as option market makers manage inventory risk across linked derivatives markets. Using granular regulatory transaction data, we reconstruct minute-level Euro STOXX 50 options and futures portfolios. In normal times, market makers closely offset their options-induced directional exposure through the futures market with adjustments for gamma and volatility-related exposures to account for delta slippage. During the tariff-induced market turmoil of April 2025, the hedging relationships shift and market makers retain positive net delta. This occurs even in the absence of trading frictions, and despite the loss of portfolio-margin benefits from of",
+   "doi": "",
+   "venue": "NEP 金融市場 (nep-fmk)",
+   "sources": [
+    "NEP 金融市場 (nep-fmk)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "Options; Market Making; Inventory Management; High-Frequency Trading; Delta Hedging; EMIR"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:dogreenbondschangehowbankslendevidencefrompostissuancecreditallocation": {
+   "title": "Do Green Bonds Change How Banks Lend? Evidence from Post-Issuance Credit Allocation",
+   "url": "https://d.repec.org/n?u=RePEc:bon:boncrc:crctr224_2025_809&r=&r=fmk",
+   "authors": [
+    "Frank Brückbauer",
+    "Karolin Kirschenmann",
+    "Steven Ongena",
+    "Carola Theunisz"
+   ],
+   "date": "2026-12-01",
+   "abstract": "Green bonds are an increasingly important source of sustainable bank funding, yet little is known about how their issuance affects banks’ subsequent lending. Us ing green bond issuance by European banks matched with syndicated loans and borrowers’ environmental performance, we trace the pass-through from sustainable funding to corporate lending and borrower emissions. Following green bond is suance, banks become more likely to provide sustainability-related loans to firms that are already relatively green, both within existing relationships and when form ing new ones. However, issuing banks take smaller shares in these loans. At the portfolio level, the increase in sustainability-related len",
+   "doi": "",
+   "venue": "NEP 金融市場 (nep-fmk)",
+   "sources": [
+    "NEP 金融市場 (nep-fmk)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "green bonds; bank lending; sustainability-linked loans; green loans"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:assetpricingwhentradersproducepayoffthroughhardcomputationalsearch": {
+   "title": "Asset Pricing when Traders Produce Payoff through Hard Computational Search",
+   "url": "https://d.repec.org/n?u=RePEc:cam:camdae:26103&r=&r=fmk",
+   "authors": [
+    "Andrabi, H.",
+    "Bossaerts, P.",
+    "Ioannidis, K.",
+    "Woods, R.",
+    "Yadav, N."
+   ],
+   "date": "2026-12-03",
+   "abstract": "We study asset markets in which traders produce the payoff themselves. Each trader privately searches for solutions to a computationally hard problem, the 0â€“1 knapsack problem, and the asset pays the value of the best solution anyone finds during trading. Solutions are never disclosed, so prices are the only channel through which discoveries can spread, and no trader can verify that the optimum has been found. We ask whether the payoff reaches the optimum and whether prices converge to it. In 28 experimental markets, at least one participant always found the optimum. Prices converged to the resulting payoff: pooled across markets, the long-run price lies within 0.01% of the optimum, and in",
+   "doi": "",
+   "venue": "NEP 金融市場 (nep-fmk)",
+   "sources": [
+    "NEP 金融市場 (nep-fmk)"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [
+    "Asset Pricing, Information Aggregation, Endogenous Payoffs, Computational Complexity, Experimental Markets, Knapsack Problem"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "arxiv:2612.41248": {
+   "title": "Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch",
+   "url": "https://arxiv.org/abs/2612.41248",
+   "authors": [
+    "Serik Iskakov"
+   ],
+   "date": "2026-12-24",
+   "abstract": "Satellite images of nighttime lights are widely used to measure regional economic activity. NASA's Black Marble products, the main source of calibrated nighttime lights since 2012, were built from the VIIRS instrument on the Suomi NPP satellite, whose data delivery ended in November 2026; the series now continues from NOAA-20. I compare the two satellites' annual composites over 2018-2025, the years both observed, in 185 first-level regions of six countries that differ in latitude, climate, gas flaring and lighting: Kazakhstan, Uzbekistan, Italy, Egypt, Vietnam and Kenya. The two series drift apart in all of them. Outside gas flares, the ratio of NOAA-20 to Suomi NPP light fell by 7 to 17% b",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.AP"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.41048": {
+   "title": "Comparing effects in additive models with applications to electricity prices",
+   "url": "https://arxiv.org/abs/2612.41048",
+   "authors": [
+    "Lujia Bai",
+    "Monika Zimmermann",
+    "Antonia Arsova",
+    "Holger Dette",
+    "Florian Ziel"
+   ],
+   "date": "2026-12-24",
+   "abstract": "Wind and solar power generation tend to reduce electricity prices through the merit-order effect. We investigate whether the price effects of wind and solar generation forecasts coincide in the German day-ahead market after adjusting both forecasts for trend and seasonality. This question motivates simultaneous inference for the difference $d=f_1-f_2$ between two centered smooth components of an additive regression model. A key distinction from classical two-sample curve comparisons is that the two functions $f_1$ and $f_2$ are estimated jointly from the same responses, and the covariates may exhibit contemporaneous and serial dependence. We propose a wild block multiplier bootstrap to appro",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.ME",
+    "econ.EM",
+    "math.ST",
+    "stat.AP"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.40644": {
+   "title": "Sequential ABCs to Estimate Nonlinear DSGEs",
+   "url": "https://arxiv.org/abs/2612.40644",
+   "authors": [
+    "Marko Mlikota",
+    "Simon Scheidegger",
+    "Frank Schorfheide"
+   ],
+   "date": "2026-12-24",
+   "abstract": "The estimation of nonlinear dynamic stochastic general equilibrium (DSGE) models poses two computational challenges: the model has to be solved for many parameter values, and the likelihood function has to be approximated with a nonlinear filter. Each challenge has been circumvented individually, and we combine the two ideas in a Bayesian procedure. We embed approximate Bayesian computation (ABC), which only requires simulating the model and comparing simulated to observed sample statistics, into a sequential Monte Carlo algorithm that lowers the kernel bandwidth adaptively and stops before the approximation of the ABC likelihood becomes unstable. The model is solved once with a neural netwo",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.40219": {
+   "title": "Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices",
+   "url": "https://arxiv.org/abs/2612.40219",
+   "authors": [
+    "Tomonori Kanno"
+   ],
+   "date": "2026-12-24",
+   "abstract": "We propose a neutral measure of value derived from market prices as a candidate financial anchor for international valuation. Market prices reveal exchange ratios but leave open how to compare values across dates. We model changes in exchange value and select the most likely changes consistent with observed prices. Starting from geometric normalization, we derive Maximum-Likelihood Value (MLV) by successively incorporating differences in scale and dependence across assets. For a fixed asset selection and estimation procedure, the estimated value changes are invariant to the currency of quotation. We illustrate the calculation using currencies and global equities. While practical validation a",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "q-fin.ST",
+    "econ.EM",
+    "q-fin.MF"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.40205": {
+   "title": "On Nonlinear Eigenvalue Methods for Estimation and Identification-Robust Inference in Moment Restriction Models",
+   "url": "https://arxiv.org/abs/2612.40205",
+   "authors": [
+    "Luan Borelli",
+    "Guilherme Exel",
+    "Marcelo J. Moreira",
+    "Mahrad Sharifvaghefi"
+   ],
+   "date": "2026-12-24",
+   "abstract": "Despite its attractive theoretical properties, the continuously updating estimator (CUE) of Hansen et al. (1996) has seen limited use in applications of the generalized method of moments. One potential reason is that, even under simple linear moment restrictions, its nonconvex criterion can exhibit highly irregular behavior and multiple local extrema that make conventional optimization methods unreliable. These difficulties are particularly consequential in settings with many weakly identifying moment conditions and heteroskedasticity, precisely where this estimator is most attractive. Building on a generalized empirical likelihood representation, we obtain a nonlinear eigenvalue characteriz",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "math.ST",
+    "stat.CO"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.40192": {
+   "title": "Gradient descent updates for a projection-based test of regression specification",
+   "url": "https://arxiv.org/abs/2612.40192",
+   "authors": [
+    "Shota Takeishi"
+   ],
+   "date": "2026-12-24",
+   "abstract": "Tests of regression specification assess whether the residual from a prespecified model has mean zero conditional on the regressors. Conditioning on a single index in place of the full regressor vector can mitigate the curse of dimensionality. Under the null, however, the projection direction for the single index is not uniquely determined. This ``lack of identification'' can complicate inference when the direction is chosen adaptively, and a global search over directions can be computationally demanding. To address these difficulties, we propose a computationally simple test that updates the direction using a fixed number of gradient descent steps. Under the null, the updated direction rema",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.ME",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.39980": {
+   "title": "AKM When Mobility May Be Endogenous",
+   "url": "https://arxiv.org/abs/2612.39980",
+   "authors": [
+    "Soonwoo Kwon",
+    "Matthew Pecenco"
+   ],
+   "date": "2026-12-23",
+   "abstract": "A common concern in AKM models is that mobility may not be exogenous. Researchers often use mover event studies and related diagnostics to assess this concern. Without restrictions on selection, however, no test of AKM's fit to movers' mean wage changes can establish whether the estimates are biased. We show how a shared-sign assumption on selection, which nests both exogenous mobility and common alternatives such as sorting on match gains, can be used to bound firm and other unit effects. We extend these bounds to many parameters of interest in the literature and develop procedures for inference. In an empirical application, we obtain informative bounds on all of the parameters we consider.",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.39330": {
+   "title": "Mobility indices for Markov processes with continuous state space",
+   "url": "https://arxiv.org/abs/2612.39330",
+   "authors": [
+    "Davide Fiaschi",
+    "Paul A. Johnson"
+   ],
+   "date": "2026-12-23",
+   "abstract": "We propose mobility indices for data observed in discrete time and generated by a Markov transition operator on a continuous state space, such as the cross-country distribution of GDP per worker. The indices are related through their spectral representations. While estimation of the transition operator is required to compute one of the indices, the others can be calculated directly from observed transition pairs. Large sample estimation results are stated, and small sample properties are studied using a Monte Carlo approach. The indices are used to study the mobility of the evolution of the cross-country distribution of GDP per worker in the 1970-2019 period. We find evidence of relatively h",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.39251": {
+   "title": "Weak Identification in Nonparametric Instrumental Variables Models",
+   "url": "https://arxiv.org/abs/2612.39251",
+   "authors": [
+    "Sukjin Han",
+    "Stuart Lane",
+    "Senay Sokullu"
+   ],
+   "date": "2026-12-23",
+   "abstract": "We characterize weak instruments in nonparametric instrumental variables (NPIV) models as a drifting sequence of operators with local-to-zero eigenvalues, and show the difference between this and the ill-posed inverse problem. Using this sequence, we derive the convergence rate of the Tikhonov-regularized and truncated series estimators. Importantly, we show that the truncated estimator attains the minimax optimal convergence rate over a class of distributions, and the Tikhonov estimator attains the rate only when unsaturated. When eigenvalues share the localization factor $n^{-2δ}$, both estimators are consistent for each fixed $δ<1/2$. At $δ= 1/2$, no estimator is uniformly consistent over",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.38682": {
+   "title": "Regret Lower Bounds for Best-of-Both-Worlds Bandits under Self-Bounding Constraints",
+   "url": "https://arxiv.org/abs/2612.38682",
+   "authors": [
+    "Masahiro Kato",
+    "Kei Nakagawa"
+   ],
+   "date": "2026-12-23",
+   "abstract": "We study regret lower bounds for best-of-both-worlds bandits under a self-bounding constraint. For $K$ arms and $T$ rounds, the constraint requires regret to be at least the gap parameter $Δ$ times the expected number of selections of arms other than a fixed arm $i^*$ minus the corruption level $C$. When losses may depend on past actions, we prove a minimax lower bound of order $\\sqrt{CS\\log(TΔ/C)}$ over all policies for an intermediate range of $C$, where $S=(K-1)/Δ$. Our bound matches the leading term of the upper bound of \\citet{Masoudian2021} for Tsallis-INF up to a constant factor and improves on the $\\sqrt{CK/Δ}$ term in the lower bound of \\citet{Ito2021onoptimal} by a factor of order ",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "cs.LG",
+    "cs.AI",
+    "econ.EM",
+    "math.ST",
+    "stat.ML"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.38496": {
+   "title": "Point Estimation for Sensitivity Families",
+   "url": "https://arxiv.org/abs/2612.38496",
+   "authors": [
+    "Vira Semenova"
+   ],
+   "date": "2026-12-23",
+   "abstract": "A sensitivity family records the identified interval for a scalar parameter at each permitted departure from an identifying assumption. We study point reports from such families, allowing the benchmark to be point-identified or partially identified. For squared-error point reporting, we propose population minimax regret relative to an oracle who knows the sensitivity budget but still faces the uncertainty within its interval. The resulting point report uses both the midpoint and the width of each interval. When midpoints vary, it is a weighted average of two binding midpoints; the same budgets support a least-favorable prior. A one-sided linear family starting from a point-identified benchma",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.38350": {
+   "title": "Efficient Estimation of Sharp Bounds in a Class of Potential Outcomes Models",
+   "url": "https://arxiv.org/abs/2612.38350",
+   "authors": [
+    "Vira Semenova",
+    "Gevorg Khandamiryan",
+    "Yaroslav Korobka"
+   ],
+   "date": "2026-12-23",
+   "abstract": "We study average potential outcomes and average treatment effects within principal strata whose population shares are partially identified. In the sample selection model without monotonicity, the unknown conditional shares determine both the amount of trimming and the aggregation weights. We characterize the sharp lower bound as the unique fixed point of the map from a candidate treatment effect to the average treatment effect implied by the resulting allocation. A single price determines the optimal share at every covariate value. We derive an explicit scalar moment equation for this fixed point and characterize how many Newton--bisection iterations suffice to make computational error negli",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.38230": {
+   "title": "Testing High-Dimensional Forecasts against Autoregressive Benchmarks",
+   "url": "https://arxiv.org/abs/2612.38230",
+   "authors": [
+    "Hasan Fallahgoul"
+   ],
+   "date": "2026-12-23",
+   "abstract": "Out-of-sample tests of whether many predictors improve on an autoregressive benchmark credit the larger model with the variance of its estimation noise. When the benchmark regresses on lags of the target, as the HAR does in volatility forecasting, the forecast weights depend on the innovations they multiply and the credit is miscentred. I integrate by parts in the standardised shocks of a GARCH recursion with Student-$t$ shocks and obtain a corrected forecast-encompassing statistic that has conditional mean zero at every origin under the null of no incremental signal. With nuisance parameters estimated on an expanding pre-window sample, the studentised statistic is asymptotically normal unif",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "math.ST",
+    "stat.ME",
+    "stat.ML"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.38142": {
+   "title": "Price Elasticities in Mixed Logit Demand Models",
+   "url": "https://arxiv.org/abs/2612.38142",
+   "authors": [
+    "Ariel Goldszmidt",
+    "Lancelot Henry de Frahan",
+    "John A. List",
+    "Magne Mogstad",
+    "Ian Muir",
+    "Alexander Torgovitsky"
+   ],
+   "date": "2026-12-23",
+   "abstract": "Logit demand models with constant coefficients are known to produce stylized own-price elasticities. We show that commonly used random coefficient (mixed) logit models often inherit a version of this property. This implies that the marginal costs, markups, and merger effects produced by these models can be largely driven by functional form, rather than data. We apply our results to estimate the demand for toothpaste using a large-scale natural field experiment and find that commonly used mixed logit models are difficult to reconcile with nonparametric estimates. We discuss the consequences of our findings for empirical research.",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "doi:10.1016/j.jeconom.2026.106371": {
+   "title": "Corrigendum to “Fast and accurate variational inference for models with many latent variables” [Journal of Econometrics,Volume 230, Issue 2, 339-362]",
+   "url": "https://doi.org/10.1016/j.jeconom.2026.106371",
+   "authors": [
+    "Rubén Loaiza-Maya",
+    "Michael Stanley Smith",
+    "David J. Nott",
+    "Peter J. Danaher"
+   ],
+   "date": "2027-02-01",
+   "abstract": "",
+   "doi": "10.1016/j.jeconom.2026.106371",
+   "venue": "Journal of Econometrics",
+   "sources": [
+    "Journal of Econometrics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "doi:10.1111/jofi.70112": {
+   "title": "0DTE Option Pricing",
+   "url": "https://doi.org/10.1111/jofi.70112",
+   "authors": [
+    "FEDERICO M. BANDI",
+    "NICOLA FUSARI",
+    "ROBERTO RENÒ"
+   ],
+   "date": "2026-12-23",
+   "abstract": "ABSTRACT We provide a local‐in‐time pricing approach, relying on Edgeworth‐like expansions of the return characteristic function, explicitly suited to value ultra‐short‐tenor options. The expansions yield skewness and kurtosis adjustments that depend on the underlying nonaffine return characteristics in closed form. We document significant improvements in the pricing and hedging of zero‐days‐to‐expiry (0DTE) options as compared to state‐of‐the‐art models. By estimating structurally 0DTE‐based return and variance risk premia, we also offer suggestive evidence of nearly instantaneous predictability.",
+   "doi": "10.1111/jofi.70112",
+   "venue": "The Journal of Finance",
+   "sources": [
+    "Journal of Finance"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-28",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1016/j.japwor.2026.101395": {
+   "title": "Data-driven technologies and firm boundaries: Insourcing without reshoring",
+   "url": "https://doi.org/10.1016/j.japwor.2026.101395",
+   "authors": [
+    "JunYun Kim"
+   ],
+   "date": "2027-03-01",
+   "abstract": "",
+   "doi": "10.1016/j.japwor.2026.101395",
+   "venue": "Japan and the World Economy",
+   "sources": [
+    "Japan and the World Economy"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-28",
    "japan": false,
    "econometrics": false,
    "lang": "en"
@@ -54832,6 +55476,41 @@
     "CiNii:ファイナンス 実証": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)"
    },
    "new": 118
+  },
+  {
+   "date": "2026-12-28 10:43",
+   "counts": {
+    "日本銀行(WP・日銀レビュー等)": 4,
+    "RIETI ディスカッション・ペーパー": 169,
+    "内閣府 経済社会総合研究所(ESRI)": 1,
+    "金融庁(金融研究センター等)": 0,
+    "NEP 計量経済学 (nep-ecm)": 32,
+    "NEP 計量時系列 (nep-ets)": 14,
+    "NEP 東南・東アジア (nep-sea)": 6,
+    "NEP 金融市場 (nep-fmk)": 7,
+    "NEP 金融政策 (nep-mon)": 29,
+    "NEP 銀行 (nep-ban)": 20,
+    "NEP コーポレートファイナンス (nep-cfn)": 6,
+    "NBER 新着ワーキングペーパー": 20,
+    "arXiv econ.EM(計量経済学)": 100,
+    "Econometrica": 0,
+    "Journal of Econometrics": 4,
+    "Journal of Business & Economic Statistics": 20,
+    "Journal of Financial Economics": 5,
+    "Journal of Finance": 6,
+    "Review of Financial Studies": 7,
+    "Japan and the World Economy": 3,
+    "Journal of the Japanese and International Economies": 1
+   },
+   "errors": {
+    "OpenAlex:日本の研究機関の著者を含む論文": "HTTPError: HTTP Error 401: Unauthorized",
+    "OpenAlex:タイトル・抄録に Japan を含む論文": "HTTPError: HTTP Error 401: Unauthorized",
+    "CiNii:計量経済": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)",
+    "CiNii:実証分析 経済": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)",
+    "CiNii:実証分析 金融": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)",
+    "CiNii:ファイナンス 実証": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)"
+   },
+   "new": 24
   }
  ]
 }
