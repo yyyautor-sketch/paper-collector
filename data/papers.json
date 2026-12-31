@@ -34873,6 +34873,7 @@
    ],
    "countries": [],
    "tags": [
+    "Peer Effects, Social Norms, Misspecification, Discrete Choice",
     "econ.EM"
    ],
    "first_seen": "2026-11-12",
@@ -40848,6 +40849,7 @@
    "doi": "",
    "venue": "arXiv econ.EM",
    "sources": [
+    "NEP 計量経済学 (nep-ecm)",
     "arXiv econ.EM(計量経済学)"
    ],
    "groups": [
@@ -40855,6 +40857,7 @@
    ],
    "countries": [],
    "tags": [
+    "Sharpe ratio; machine learning; portfolio performance; estimation error; semiparametric inference; double/debiased inference; Neyman orthogonality",
     "econ.EM",
     "stat.ME"
    ],
@@ -41337,6 +41340,7 @@
    "doi": "",
    "venue": "arXiv econ.EM",
    "sources": [
+    "NEP 計量経済学 (nep-ecm)",
     "arXiv econ.EM(計量経済学)"
    ],
    "groups": [
@@ -41363,6 +41367,7 @@
    "doi": "",
    "venue": "arXiv econ.EM",
    "sources": [
+    "NEP 計量経済学 (nep-ecm)",
     "arXiv econ.EM(計量経済学)"
    ],
    "groups": [
@@ -41388,6 +41393,7 @@
    "doi": "",
    "venue": "arXiv econ.EM",
    "sources": [
+    "NEP 計量経済学 (nep-ecm)",
     "arXiv econ.EM(計量経済学)"
    ],
    "groups": [
@@ -41447,6 +41453,7 @@
    "doi": "",
    "venue": "arXiv econ.EM",
    "sources": [
+    "NEP 計量経済学 (nep-ecm)",
     "arXiv econ.EM(計量経済学)"
    ],
    "groups": [
@@ -44067,6 +44074,7 @@
    "doi": "",
    "venue": "arXiv econ.EM",
    "sources": [
+    "NEP 計量経済学 (nep-ecm)",
     "arXiv econ.EM(計量経済学)"
    ],
    "groups": [
@@ -44095,6 +44103,7 @@
    "venue": "arXiv econ.EM",
    "sources": [
     "NEP 計量時系列 (nep-ets)",
+    "NEP 計量経済学 (nep-ecm)",
     "arXiv econ.EM(計量経済学)"
    ],
    "groups": [
@@ -44214,6 +44223,7 @@
    "doi": "",
    "venue": "arXiv econ.EM",
    "sources": [
+    "NEP 計量経済学 (nep-ecm)",
     "arXiv econ.EM(計量経済学)"
    ],
    "groups": [
@@ -44350,6 +44360,7 @@
    "doi": "",
    "venue": "arXiv econ.EM",
    "sources": [
+    "NEP 計量経済学 (nep-ecm)",
     "arXiv econ.EM(計量経済学)"
    ],
    "groups": [
@@ -44377,6 +44388,7 @@
    "doi": "",
    "venue": "arXiv econ.EM",
    "sources": [
+    "NEP 計量経済学 (nep-ecm)",
     "arXiv econ.EM(計量経済学)"
    ],
    "groups": [
@@ -44407,6 +44419,7 @@
    "doi": "",
    "venue": "arXiv econ.EM",
    "sources": [
+    "NEP 計量経済学 (nep-ecm)",
     "arXiv econ.EM(計量経済学)"
    ],
    "groups": [
@@ -44859,6 +44872,7 @@
    "doi": "",
    "venue": "arXiv econ.EM",
    "sources": [
+    "NEP 計量経済学 (nep-ecm)",
     "arXiv econ.EM(計量経済学)"
    ],
    "groups": [
@@ -44888,6 +44902,7 @@
    "doi": "",
    "venue": "arXiv econ.EM",
    "sources": [
+    "NEP 計量経済学 (nep-ecm)",
     "arXiv econ.EM(計量経済学)"
    ],
    "groups": [
@@ -44941,6 +44956,7 @@
    "doi": "",
    "venue": "arXiv econ.EM",
    "sources": [
+    "NEP 計量経済学 (nep-ecm)",
     "arXiv econ.EM(計量経済学)"
    ],
    "groups": [
@@ -45117,7 +45133,8 @@
    "doi": "",
    "venue": "NEP 計量時系列 (nep-ets)",
    "sources": [
-    "NEP 計量時系列 (nep-ets)"
+    "NEP 計量時系列 (nep-ets)",
+    "NEP 計量経済学 (nep-ecm)"
    ],
    "groups": [
     "ecm"
@@ -45144,7 +45161,8 @@
    "doi": "",
    "venue": "NEP 計量時系列 (nep-ets)",
    "sources": [
-    "NEP 計量時系列 (nep-ets)"
+    "NEP 計量時系列 (nep-ets)",
+    "NEP 計量経済学 (nep-ecm)"
    ],
    "groups": [
     "ecm"
@@ -45171,7 +45189,8 @@
    "doi": "",
    "venue": "NEP 計量時系列 (nep-ets)",
    "sources": [
-    "NEP 計量時系列 (nep-ets)"
+    "NEP 計量時系列 (nep-ets)",
+    "NEP 計量経済学 (nep-ecm)"
    ],
    "groups": [
     "ecm"
@@ -45198,7 +45217,8 @@
    "doi": "",
    "venue": "NEP 計量時系列 (nep-ets)",
    "sources": [
-    "NEP 計量時系列 (nep-ets)"
+    "NEP 計量時系列 (nep-ets)",
+    "NEP 計量経済学 (nep-ecm)"
    ],
    "groups": [
     "ecm"
@@ -45321,7 +45341,8 @@
    "doi": "",
    "venue": "NEP 計量時系列 (nep-ets)",
    "sources": [
-    "NEP 計量時系列 (nep-ets)"
+    "NEP 計量時系列 (nep-ets)",
+    "NEP 計量経済学 (nep-ecm)"
    ],
    "groups": [
     "ecm"
@@ -45371,7 +45392,8 @@
    "doi": "",
    "venue": "NEP 計量時系列 (nep-ets)",
    "sources": [
-    "NEP 計量時系列 (nep-ets)"
+    "NEP 計量時系列 (nep-ets)",
+    "NEP 計量経済学 (nep-ecm)"
    ],
    "groups": [
     "ecm"
@@ -54291,10 +54313,10 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
     "econ.EM",
     "math.ST",
-    "stat.AP"
+    "stat.AP",
+    "stat.ME"
    ],
    "first_seen": "2026-12-28",
    "japan": false,
@@ -54346,9 +54368,9 @@
    ],
    "countries": [],
    "tags": [
-    "q-fin.ST",
     "econ.EM",
-    "q-fin.MF"
+    "q-fin.MF",
+    "q-fin.ST"
    ],
    "first_seen": "2026-12-28",
    "japan": false,
@@ -54403,8 +54425,8 @@
    ],
    "countries": [],
    "tags": [
-    "stat.ME",
-    "econ.EM"
+    "econ.EM",
+    "stat.ME"
    ],
    "first_seen": "2026-12-28",
    "japan": false,
@@ -54509,8 +54531,8 @@
    ],
    "countries": [],
    "tags": [
-    "cs.LG",
     "cs.AI",
+    "cs.LG",
     "econ.EM",
     "math.ST",
     "stat.ML"
@@ -54702,6 +54724,1849 @@
    "tags": [],
    "first_seen": "2026-12-28",
    "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:syntheticcontrolsmeetlucasunifyingcausaleffectsandstructuraldecompositions": {
+   "title": "Synthetic controls meet Lucas! Unifying causal effects and structural decompositions",
+   "url": "https://d.repec.org/n?u=RePEc:ecb:ecbwps:20263313&r=&r=ecm",
+   "authors": [
+    "Herrera, Luis",
+    "Mistak, Jakub",
+    "Toni, Emiliano"
+   ],
+   "date": "2026-11-01",
+   "abstract": "This paper merges two large literatures in macroeconomics, Synthetic Control Method (SCM) and Dynamic Stochastic General Equilibrium (DSGE) models, into a single framework. SCM effectively estimates causal treatment effects but lacks insights into underlying economic mechanisms, and it does not offer a framework for policy analysis: its estimated effect is a reduced-form object that shifts with the policy regime, leaving it exposed to the Lucas critique. By integrating SCM outcomes into a micro-founded DSGE framework, representing the treatment as an observable event that loads on the model’s structural shocks, we identify the transmission channels underlying the SCM-estimated treatment effe",
+   "doi": "",
+   "venue": "NEP 計量経済学 (nep-ecm)",
+   "sources": [
+    "NEP 計量経済学 (nep-ecm)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "Brexit, counterfactual policy analysis, DSGE, Lucas critique, structural decomposition, synthetic control method"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:hereâsthelodownalomaxlognormalmixturemodelformedicalexpendituredata": {
+   "title": "Hereâ€™s the Lo-Down: A Lomax / Lognormal Mixture Model for Medical Expenditure Data",
+   "url": "https://d.repec.org/n?u=RePEc:hai:wpaper:202606&r=&r=ecm",
+   "authors": [
+    "Timothy J. Halliday",
+    "Justin L. Tobias"
+   ],
+   "date": "2026-11-01",
+   "abstract": "We develop a flexible mixture model of medical expenditures that accommodates both the substantial mass at zero and the heavy right tail of the expenditure distribution. Conditional on positive expenditures, our model combines lognormal and Lomax distributions, the latter being a form of the Pareto distribution. We allow mixture probabilities to depend flexibly on observable individual characteristics rather than deterministically assigning observations to prespecified regimes. Using data from the Medical Expenditure Panel Survey, we show that the dependent mixture model provides a substantially better fit to the expenditure distribution than models employing either component alone. Surprisi",
+   "doi": "",
+   "venue": "NEP 計量経済学 (nep-ecm)",
+   "sources": [
+    "NEP 計量経済学 (nep-ecm)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "Medical expenditures, Finite mixture models, Bayesian estimation, Heavy-tailed distributions, Heterogeneous marginal effects."
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:modelingspatialpollutiondynamicsunderirregularsamplingmissingvaluesandoutliers": {
+   "title": "Modeling Spatial Pollution Dynamics under Irregular Sampling, Missing Values, and Outliers",
+   "url": "https://d.repec.org/n?u=RePEc:tin:wpaper:20260093&r=&r=ecm",
+   "authors": [
+    "Henry de Vries",
+    "Yicong Lin",
+    "Andre Lucas"
+   ],
+   "date": "2026-11-25",
+   "abstract": "Low-cost air-quality sensor networks enable spatially extensive monitoring of air pollution, but pose substantial challenges for forecasting due to irregular sensor placement, missing observations, and outliers. We propose a functional framework for spatio-temporal modelling of air pollution data collected from low-cost sensor networks. The framework allows for alternative dynamic specifications as well as dimensionality reduction via functional principal component analysis (FPCA). Extensive simulations demonstrate that the new framework is robust against the commonly encountered challenges in low-cost sensor network data. We find that a simple functional autoregressive and a parameter-drive",
+   "doi": "",
+   "venue": "NEP 計量経済学 (nep-ecm)",
+   "sources": [
+    "NEP 計量経済学 (nep-ecm)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:beyondconstantmarkupsidentifyingtheexportelasticityunderstrategicpricing": {
+   "title": "Beyond Constant Markups. Identifying the Export Elasticity under Strategic Pricing",
+   "url": "https://d.repec.org/n?u=RePEc:ssb:dispap:1041&r=&r=ecm",
+   "authors": [
+    "Thomas von Brasch",
+    "Arvid Raknerud",
+    "Trond Christian Vigtel"
+   ],
+   "date": "2026-10-01",
+   "abstract": "Standard estimators of the export price elasticity assume firms set prices independently of competitors, which yields inconsistent estimates under strategic interaction. We propose a heteroskedasticity based estimator that relaxes this restriction by applying the Frisch-Waugh-Lovell theorem to partial out rival price and quantity aggregates, jointly identifying the export price elasticity and the strategic complementarity elasticity within a GMM estimation framework. The estimator requires no quasi experimental variation and no data beyond standard bilateral trade flows and exchange rates. Applying the method to Norwegian manufacturing exports over 1999–2024, we estimate an export price elas",
+   "doi": "",
+   "venue": "NEP 計量経済学 (nep-ecm)",
+   "sources": [
+    "NEP 計量経済学 (nep-ecm)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "Export Elasticity; Panel Data; Two-Stage Estimator; GMM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:somethoughtsonmodifiedx11seasonaladjustmentsfortimeserieswithcomplexseasonality": {
+   "title": "Some thoughts on modified X-11 seasonal adjustments for time series with complex seasonality",
+   "url": "https://d.repec.org/n?u=RePEc:zbw:bubdps:344817&r=&r=ecm",
+   "authors": [
+    "Webel, Karsten"
+   ],
+   "date": "2026-01-01",
+   "abstract": "A recent release of the JDemetra+ time series software for official statistics imple- ments a modification of the classical X-11 seasonal adjustment approach for monthly and quarterly data. Although this modified method can handle seasonal data with any periodicity, it has been specifically designed to accommodate peculiarities typ- ically seen in time series recorded at sub-monthly intervals. The main novelty is the implementation of rich families of kernel-based trend-cycle extraction filters that encompass the traditional Henderson and Musgrave filters, so that the mod- ified X-11 method is essentially a hybrid switching iteratively between parametric trend-cycle estimation and nonparamet",
+   "doi": "",
+   "venue": "NEP 計量経済学 (nep-ecm)",
+   "sources": [
+    "NEP 計量経済学 (nep-ecm)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "JDemetra+, kernel-based trend-cycle estimation, local polynomial regression filters, reproducing kernel Hilbert spaces, real-time data, revision analysis"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:validinferencewithaigeneratedcovariatesinclusteredbusinesspanelsinformativevalidationtemporalcontaminationandstabilization": {
+   "title": "Valid Inference with AI-Generated Covariates in Clustered Business Panels: Informative Validation, Temporal Contamination and Stabilization",
+   "url": "https://d.repec.org/n?u=RePEc:arx:papers:2612.02996&r=&r=ecm",
+   "authors": [
+    "Yousef Nejatbakhsh",
+    "Malihe Aliasgari",
+    "Sina Shokoohyar",
+    "Reza Kia",
+    "Mahshid Fahanzadesaadi"
+   ],
+   "date": "2026-12-01",
+   "abstract": "Language models turn corporate filings, earnings-call transcripts and news into covariates for firm-level regressions, but predictive accuracy does not justify inference. We study when estimators that correct an AI-generated covariate with human labels remain valid in short firm panels where whole firms are validated with probabilities that depend on firm characteristics, machine error is non-classical, and historical measurements may encode later information. A prospectively frozen simulation study compares sixteen implementations across 149 configurations (567, 000 panel replications). Under informative validation, a uniformly weighted rectifier targets the labeled firms' mixture of strata",
+   "doi": "",
+   "venue": "NEP 計量経済学 (nep-ecm)",
+   "sources": [
+    "NEP 計量経済学 (nep-ecm)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:differenceindifferenceswithfractionalfiltering": {
+   "title": "Difference-in-differences with fractional filtering",
+   "url": "https://d.repec.org/n?u=RePEc:cpl:wpaper:2603&r=&r=ecm",
+   "authors": [
+    "Eduardo Zambrano"
+   ],
+   "date": "2026-01-01",
+   "abstract": "When programs select units after setbacks that fade gradually, differential untreated recovery can violate ordinary parallel trends. This note replaces first differencing with fractional filtering under a filtered mean balance assumption. Explicit autoregressive models show when this restriction holds while parallel trends fails; assistance after local labor-market downturns illustrates its potential. The filtered group difference identifies the first-period average treatment effect on the treated and a distributed-lag effect subsequently. Untreated pretreatment data can help choose the filter, supporting sensitivity analysis.",
+   "doi": "",
+   "venue": "NEP 計量経済学 (nep-ecm)",
+   "sources": [
+    "NEP 計量経済学 (nep-ecm)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:sparselatentclassanalysisfordichotomousresponsespostestimationrefinementviaitemlevelpseudolikelihood": {
+   "title": "Sparse latent class analysis for dichotomous responses: post-estimation refinement via item-level pseudo-likelihood",
+   "url": "https://d.repec.org/n?u=RePEc:ehl:lserod:140945&r=&r=ecm",
+   "authors": [
+    "Xu, Yuxuan",
+    "Kaufmann, Lea",
+    "Chen, Yunxiao",
+    "Kateri, Maria",
+    "Moustaki, Irini"
+   ],
+   "date": "2026-10-21",
+   "abstract": "Latent class analysis (LCA) is widely used to identify unobserved subgroups in social and behavioral sciences. A long-standing challenge for LCA is the interpretability of the latent classes, due to the high complexity of the estimated item-response probability matrix. To address this, we propose a computationally efficient post-estimation refinement procedure that enhances model interpretability by a sparse model estimate. The method begins by estimating a classical, unrestricted, latent class model and determining the number of classes using the Bayesian information criterion. It is followed by a refinement step that further performs model selection on the item-specific response probabilit",
+   "doi": "",
+   "venue": "NEP 計量経済学 (nep-ecm)",
+   "sources": [
+    "NEP 計量経済学 (nep-ecm)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "ARRAY(0x5e38179bc348)"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:doingaggregativeeconomicswithdisaggregatedata": {
+   "title": "Doing Aggregative Economics with Disaggregate Data",
+   "url": "https://d.repec.org/n?u=RePEc:fip:fedlwp:104158&r=&r=ecm",
+   "authors": [
+    "Bill Dupor",
+    "Melanie LeTourneau",
+    "Jingchao Li"
+   ],
+   "date": "2026-11-24",
+   "abstract": "Applied economists use subaggregate variation to estimate macroeconomic effects without establishing whether relationships aggregate consistently. We develop an aggregation-consistent exposure framework. For linear models, two requirements uniquely yield a two-slope exposure specification: coalition responses must be in variant to within-coalition treatment allocation, and the response to a unit increase in a coalition’s average treatment must vary linearly with coalition size. Conventional time fixed-effects regressions identify the relative-exposure slope; the aggregate-exposure slope captures responses to a common exposure increase. Applications to carbon taxes, state exposure to oil supp",
+   "doi": "",
+   "venue": "NEP 計量経済学 (nep-ecm)",
+   "sources": [
+    "NEP 計量経済学 (nep-ecm)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "aggregate versus relative effects; exposure design"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:refiningdisasterriskassessmentthroughheterogeneityinference": {
+   "title": "Refining disaster risk assessment through heterogeneity inference",
+   "url": "https://d.repec.org/n?u=RePEc:tse:wpaper:132377&r=&r=ecm",
+   "authors": [
+    "Daouia, Abdelaati",
+    "Einmahl, John",
+    "Stupfler, Gilles"
+   ],
+   "date": "2026-11-24",
+   "abstract": "We consider univariate heterogeneous data in a heavy-tailed setting. The asymp-totic variance of the Hill estimator and of extreme quantile estimators is known to be equal to that in the i.i.d. case times a variance reduction factor that depends on the degree of heterogeneity. For statistical inference this factor has to be estimated, but a feasible consistent estimator is not known yet. We first provide two estimators of the reduction factor, show their consistency, and assess by simulations how the resulting variance estimators affect finite-sample inference for the extreme value index and for extreme quantiles. Second, our novel procedures are particularly relevant for disaster risk asses",
+   "doi": "",
+   "venue": "NEP 計量経済学 (nep-ecm)",
+   "sources": [
+    "NEP 計量経済学 (nep-ecm)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "Catastrophes; Economic losses; Empirical-process variance estimator; Extreme value statistics; Heavy tails; Variance reduction"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:themacroeconomiceffectsofacryptowinterbyfrancescobianchiguillermoordoñezdaviderappoport": {
+   "title": "The Macroeconomic Effects of a Crypto Winter -- by Francesco Bianchi, Guillermo Ordoñez, David E. Rappoport",
+   "url": "https://www.nber.org/papers/w36167#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "The cryptocurrency market reached $4.31 trillion in total market capitalization in October 2025, about 14 percent of US GDP, and by December 2026 Bitcoin had lost almost 70 percent of its peak value. We quantify the macroeconomic impact of a 70 percent decline in the price of Bitcoin and the accompanying crypto winter through three channels: direct wealth effects on household consumption and firms’ capital expenditures; financial spillovers that tighten credit supply and depress consumption and investment further; and a macroeconomic multiplier that amplifies the aggregate demand shortfall. Our baseline estimate is a GDP decline of $76 billion per year (0.25 percent of GDP). A two-tier rever",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:insearchofgeoeconomicpayoffsbyandreialevchenkonityapandalainayarhenryyoung": {
+   "title": "In Search of Geoeconomic Payoffs -- by Andrei A. Levchenko, Nitya Pandalai-Nayar, Henry Young",
+   "url": "https://www.nber.org/papers/w36168#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We estimate and quantify the geoeconomic payoffs of foreign aid during the Cold War period (1962-1989). Using aid flows from 26 donor countries including newly digitized data for the Soviet Union and China, we find that higher bilateral aid significantly raises exports from the donor to the recipient, by 0.46 dollars per dollar of aid on impact, and by 1.37 dollars after five years. Aid also reduces recipient imports from the rival Cold War bloc and moves the recipient's UN voting closer to the donor. In a quantitative trade model calibrated to the Cold War period, we find that welfare gains to the donors from improved market access amount to 30% of the direct cost of disbursement. During th",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:thelimitsofaitradingbywinstonweidouitaygoldsteinzigangliliyanyang": {
+   "title": "The Limits of AI Trading -- by Winston Wei Dou, Itay Goldstein, Zigang Li, Liyan Yang",
+   "url": "https://www.nber.org/papers/w36170#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We study competitive financial markets in which AI traders learn from realized profits through Q-learning, while human traders use level-k reasoning to infer how prices form. We establish algorithmic herding among AI traders with different learning rates and exploration intensities. Although their realized trades may differ, the average demand schedule implied by their policies converges to the rational-expectations benchmark. Yet rational price inference does not guarantee superior profits. Without private signals, AI traders underperform even naive humans when supply volatility is high or human signal precision lies outside an intermediate range. Training with less sophisticated humans red",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:whendoesaisbitterlessonholdbyjoshuasgans": {
+   "title": "When Does AI's Bitter Lesson Hold? -- by Joshua S. Gans",
+   "url": "https://www.nber.org/papers/w36172#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Sutton's bitter lesson holds that built-in knowledge helps AI at first but later hinders it. We ask when. Expert rules work in ordinary contexts but can err in rare ones; when a rare context changes which signals matter, dropping the rule and learning its decision fixes the errors. Keeping it caps performance and hides what learning would gain. Cheaper compute retires such rules, not knowledge applicable in every context. Because a firm sees what dropping a rule gains only by dropping it, its records never correct pessimism, and cheaper learning of one decision can delay the first drop.",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:humandecisionsandmachinepredictionsinmultistagesystemsbyejasonbaronwillsdobbierichardlombardoasheshrambachanjosephpryan": {
+   "title": "Human Decisions and Machine Predictions in Multistage Systems -- by E. Jason Baron, Will S. Dobbie, Richard Lombardo, Ashesh Rambachan, Joseph P. Ryan",
+   "url": "https://www.nber.org/papers/w36173#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We develop a framework to study how algorithms can improve decision-making in multistage systems, where cases pass through successive stages of human review before a final decision is made. We apply our framework to the child protective services (CPS) system, where hotline screeners decide whether an allegation warrants an investigation before investigators decide whether to open a case. We find that conventional single-stage comparisons substantially overstate the gains of deploying an algorithm trained to predict maltreatment from the information available at intake. Replacing hotline screeners with such an algorithm changes which calls reach investigators, and their response largely offse",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:intergenerationalcorrelationinmortalitytheroleofchronicconditionsbydanzeltzerliraneinavjosephrashbanicholasscotthearnrandbalicer": {
+   "title": "Intergenerational Correlation in Mortality: The Role of Chronic Conditions -- by Dan Zeltzer, Liran Einav, Joseph Rashba, Nicholas Scott-Hearn, Ran D. Balicer",
+   "url": "https://www.nber.org/papers/w36174#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We study how the intergenerational transmission of chronic conditions contributes to the correlation in mortality between parents and children. Using comprehensive administrative claims data linked across generations from Israel’s largest healthcare system, we first estimate the elevation in morbidity hazard associated with family history of different chronic conditions, and the subsequent elevation in mortality hazard following the onset of each condition. We then embed these estimates into a model in order to quantify the life-expectancy reduction associated with family history of different conditions and the contribution of chronic conditions to the overall intergenerational correlation i",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:internationalcurrencycompetitionbychristopherclaytonamandadossantosmatteomaggiorijesseschreger": {
+   "title": "International Currency Competition -- by Christopher Clayton, Amanda Dos Santos, Matteo Maggiori, Jesse Schreger",
+   "url": "https://www.nber.org/papers/w36175#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We study how countries compete to become an international safe asset provider. In our model, governments borrow from a common pool of investors and can build a reputation as safe issuers by forgoing ex post expropriation. Competition lowers the exorbitant privilege that high reputation earns and so weakens incentives to build it, leaving more countries stuck at low reputation levels. An established incumbent can exploit this effect, increasing its issuance to deter the emergence of competitors at the cost of part of its own privilege. The model delivers a measure of reputation that we estimate from investor portfolio holdings. We use it to rank countries by reputation and to track the evolut",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:themissingcovarianceperceivedconsumptionriskandhouseholdportfoliochoicebyoliviercoibionyuriygorodnichenkokiyeajinmichaelweber": {
+   "title": "The Missing Covariance: Perceived Consumption Risk and Household Portfolio Choice -- by Olivier Coibion, Yuriy Gorodnichenko, Kiyea Jin, Michael Weber",
+   "url": "https://www.nber.org/papers/w36176#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "In standard portfolio-choice models, the perceived covariance between asset returns and consumption growth is key to investment decisions, but this perceived covariance is typically unobservable. We elicit it directly from 10,485 U.S. respondents, who report a joint probability distribution over future deposit rates and their own spending growth, together with how they would allocate funds across assets. Households’ perceived covariance is almost unrelated to demographics, macroeconomic expectations, and other observables. Pooled across all households, deposit choices are at odds with the theory, but among the financially sophisticated respondents, deposit shares rise with the expected depos",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:whatdocertificationscertifybymarklegangregormatvosamitseruhanbinyang": {
+   "title": "What Do Certifications Certify? -- by Mark L. Egan, Gregor Matvos, Amit Seru, Hanbin Yang",
+   "url": "https://www.nber.org/papers/w36177#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Professional certifications are often viewed as a way to reduce information asymmetries without restricting entry into a profession. We study what happens when the market for certifications is itself subject to information frictions. In the U.S. financial advisory industry, more than 200 professional designations coexist. Nearly all certifications emphasize ethics and professional conduct, and many focus almost exclusively on them, making adviser misconduct one natural measure of the information these credentials convey. Consistent with classic signaling models, we find that certifications that are more costly to obtain are associated with lower rates of adviser misconduct. Yet many certific",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:lotterybasedestimatesoftheeffectsofdenverpublicschoolspreschoolbyparagapathakanandvshah": {
+   "title": "Lottery-Based Estimates of the Effects of Denver Public Schools’ Preschool -- by Parag A. Pathak, Anand V. Shah",
+   "url": "https://www.nber.org/papers/w36178#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We use admissions lotteries in Denver Public Schools’ centralized enrollment system to estimate the effects of public preschool on early skills, later achievement, and behavior. Our sample includes over 12,000 randomized applicants to Denver’s 3-K and 4-K programs from 2012 to 2020. 3-K attendance raises 4-K fall math and literacy scores, but these gains fade by spring. Neither 3-K nor 4-K attendance has detectable effects on later achievement. In contrast, preschool significantly improves summary indices of disciplinary behavior, with gains concentrated among students eligible for subsidized school lunch. Preschool’s short- and medium-term benefits for applicants appear more in behavior tha",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:doubledutyasubsidydesignforqualitypromotionandpricedisciplinebycolleencareyyingfanyiyizhou": {
+   "title": "Double Duty: A Subsidy Design for Quality Promotion and Price Discipline -- by Colleen Carey, Ying Fan, Yiyi Zhou",
+   "url": "https://www.nber.org/papers/w36179#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "This paper studies how the design of quality-linked subsidies shapes firm incentives in both quality choices and pricing decisions. We examine a major reform in Medicare Advantage that links subsidies to quality through two distinct policy parameters. We develop and estimate a structural model of demand and supply to evaluate the reform, decompose its effects, and compare alternative quality-linked subsidy designs. More generally, we show that a subsidy design that links product quality to both the subsidy level and the consumer sensitivity to firm prices can simultaneously raise quality and discipline prices.",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:datacenterbacklashandpoliticalrisktotheaibuildoutbyjunhochoiharrisonhong": {
+   "title": "Data-Center Backlash and Political Risk to the AI Build-Out -- by Junho Choi, Harrison Hong",
+   "url": "https://www.nber.org/papers/w36180#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Community opposition to data centers poses political risk to the AI build-out. Where county boards decide land use, we compare members’ electoral prospects with other county officials’, in matched counties with and without 2024–2025 data-center proposals, across two election cycles using county-by-cycle fixed effects. Members of counties entertaining data centers were 24–38 percentage points less likely to seek re-election or lost primary votes in 2026. Consistent with these consequences, boards facing voters adopted moratoria that year eleven times as often as others. As moratorium counties hold significant shares of proposed capacity and the best remaining sites, stocks of developers build",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:theeconomicsofadolescenceachangingcriticalperiodbyadrianallerasmuneytauhidurrahmancarsonzhang": {
+   "title": "The Economics of Adolescence - A Changing Critical Period -- by Adriana Lleras-Muney, Tauhidur Rahman, Carson Zhang",
+   "url": "https://www.nber.org/papers/w36181#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Adolescence is a period of rapid biological, cognitive, and social changes, with important implications for human capital formation, intergenerational inequality, and public policy. We discuss our current understanding of the changes during this critical period, and provide some novel evidence on its evolution. Around the world, the onset of puberty is occurring at earlier ages, a trend strongly correlated with GDP. At the same time, entry into adulthood is occurring later. As a result, the duration from puberty to economic independence has increased by several years. Within countries, the onset of adolescence and the duration from puberty to economic independence are strongly correlated wit",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:strategicvulnerabilityandoptimaltariffstheoryandevidenceonderiskingbyahmadlashkaripourinasimonovska": {
+   "title": "Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking -- by Ahmad Lashkaripour, Ina Simonovska",
+   "url": "https://www.nber.org/papers/w36182#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We develop a theory of optimal tariffs based on strategic risk, defined as the risk that a foreign supplier restricts exports in response to the importer’s dependence on it. Our framework rationalizes tariffs as a policy instrument for reducing excessive dependence on a single, potentially adversarial foreign supplier. Private import-sourcing decisions fail to internalize that an adversarial country’s export policy responds to aggregate import dependence. This generates a strategic-dependence externality: individual firms’ sourcing decisions collectively determine aggregate import dependence and exposure to policy-driven supply disruptions, such as export restrictions, imposing costs on othe",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:beyondstarsabayesianshapleyframeworkformodelcomparisonwithanapplicationtothephillipscurvebydavidrapachtaozha": {
+   "title": "Beyond Stars: A Bayesian Shapley Framework for Model Comparison with an Application to the Phillips Curve -- by David Rapach, Tao Zha",
+   "url": "https://www.nber.org/papers/w36183#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Within-model statistical significance marked by stars does not establish fit superiority across models. We develop a general Bayesian Shapley framework showing how models differ by evaluating utility at each posterior draw and decomposing it into a baseline and predictors' Shapley contributions. These draws quantify local uncertainty, and summing posterior mean components across observations recovers aggregate utility. Although leave-one-out comparisons of linear and kinked Phillips curves illustrate the framework, it applies across models and validation methods. In the application, a steeper slope in tight labor markets significantly improves out-of-sample fit in Sweden, while opposing cont",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:aiforscientificdiscoveryhowresearchersuseclaudebyjohanneshermlebenjaminjoneslukasalthoffryanhellerthomaslytteltoncarolynsteinnathanwilmersmaximnmassenkoffpetermccrory": {
+   "title": "AI for Scientific Discovery: How Researchers Use Claude -- by Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim N. Massenkoff, Peter McCrory",
+   "url": "https://www.nber.org/papers/w36184#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Artificial intelligence is reshaping scientific discovery. This paper studies how scientists use AI, drawing on 207,000 research sessions on Claude and Claude Code analyzed with privacy-preserving methods and supplemented with a survey of 528 scientists. We document heterogeneity in Claude usage across research fields and tasks: relative to the number of researchers, Claude is used more in the formal sciences, such as computer science, mathematics, and statistics, and less in health and lab-based physical sciences. Across tasks, scientists use Claude more for data analysis and writing, while they use it less to generate ideas and gather data. To explain the variation in usage, we build a new",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:whentoraiseandwhattosellevidenceanddisagreementinventurefinancebyjoshuasgans": {
+   "title": "When to Raise and What to Sell: Evidence and Disagreement in Venture Finance -- by Joshua S. Gans",
+   "url": "https://www.nber.org/papers/w36185#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "When should a founder stop gathering evidence and raise money, and what should they sell? I study a founder who runs a pilot in front of investors and chooses when to seek funding and what shares to offer. If both sides agree on the venture's chances, the founder finishes the pilot and is indifferent among claims. When investors know the founder's beliefs, a founder who is more confident than investors finishes the pilot and sells preferred shares, which pay investors first. A less confident founder sells ordinary shares. If doubtful enough, they raise money early at a lower price to protect what they would keep if the venture turned out badly. When investors must infer the founder's beliefs",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:productionnetworksasriskallocationtechnologiesstaticneutralityanddynamicnonneutralitybyandrevictordluduviceeugenioirojasfelipesaffie": {
+   "title": "Production Networks as Risk-Allocation Technologies: Static Neutrality and Dynamic Non-Neutrality -- by Andre Victor D. Luduvice, Eugenio I. Rojas, Felipe Saffie",
+   "url": "https://www.nber.org/papers/w36186#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Production networks determine who receives business income and bears its risk. We study how this allocation affects precautionary saving, capital, and wealth. We show analytically that greater dispersion in entrepreneurs’ exposure to sectoral shocks raises average saving even when aggregate income is identical in every state. We then develop a dynamic economy with incomplete markets in which input-output linkages determine profits and entrepreneurs save subject to borrowing constraints. With three identical sectors, concentrating intermediate purchases on a common supplier raises average individual income variance by 22 percent and increases wealth inequality, while aggregate capital changes",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:financialliberalizationsboomsandcrashesbymaximiliangrimmmoritzschularickemilverner": {
+   "title": "Financial Liberalizations, Booms, and Crashes -- by Maximilian Grimm, Moritz Schularick, Emil Verner",
+   "url": "https://www.nber.org/papers/w36187#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Financial liberalization can stimulate growth but also fuel credit booms that end in crisis. We construct a new database of banking regulation policies for 18 advanced economies since World War II and isolate liberalizations that directly relax credit-supply constraints. Credit-supply liberalizations expand private credit and real activity. These credit expansions are concentrated in non-tradable sectors and not accompanied by higher interest rates, consistent with an outward shift in credit supply. The real gains are temporary, and medium-term crisis risk rises. These boom-bust dynamics are confined to credit-supply liberalizations. We find that such liberalizations improve welfare unless r",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:pricingoffaccountingcostsbymichelgutmannkunalsangani": {
+   "title": "Pricing Off Accounting Costs -- by Michel Gutmann, Kunal Sangani",
+   "url": "https://www.nber.org/papers/w36188#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "When costs change, firms often report waiting to update prices until inventory acquired at the old cost is exhausted. This behavior is at odds with standard models, in which historical purchase costs are sunk and desired prices follow current replacement costs. We propose that this behavior arises because (i) accounting costs are backward-looking measures that reflect prices actually paid for inputs and inventories, and (ii) firms often set prices with reference to these accounting measures of cost rather than current replacement costs. We present evidence of pricing off accounting costs using airlines as a case study and in a broader survey of firms. Accounting cost pricing means that cost ",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:fertilityandgrowthpastpresentandfuturebyminkikimmichèletertilttomvogl": {
+   "title": "Fertility and Growth: Past, Present, and Future -- by Minki Kim, Michèle Tertilt, Tom Vogl",
+   "url": "https://www.nber.org/papers/w36189#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Why did economists once see high birth rates as an obstacle to development and now worry that low birth rates threaten prosperity? The reversal tracks three themes that research on fertility and economic growth has emphasized over time. Early work focused on the demographic transition, in which fewer children mean more human capital and higher income per person. Attention then turned to women, as scholars and policymakers stressed their role in development and fertility decline. Most recently, the view that people produce ideas has turned population decline into a threat to growth, suggesting a move from family planning to pronatalism. This chapter reviews the three perspectives—human capita",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:multinationalproductionandtradepolicybyagustingutierrezsebastianheisenicolorizzottifelixtintelnot": {
+   "title": "Multinational Production and Trade Policy -- by Agustin Gutierrez, Sebastian Heise, Nicolo Rizzotti, Felix Tintelnot",
+   "url": "https://www.nber.org/papers/w36190#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Multinational enterprises (MNEs) can respond to tariffs in ways standard optimal-tariff theory ignores. We find that after the 2018–2019 tariffs, MNEs cut imports from affected countries more than other firms and lowered their related-party prices more than arm’s-length prices, suggesting transfer pricing. We develop a quantitative model that incorporates MNEs and derive sufficient-statistic formulas for optimal unilateral tariffs. MNEs attenuate terms-of-trade effects through production relocation, generate profit-repatriation motives, break Lerner symmetry, and erode the tariff base through transfer pricing. The optimal unilateral U.S. tariff is 10.0 percent, far below the 16.2 percent imp",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:challengingcoreassumptionsofinternationaltrademodelingincomeandsubstitutionelasticitieschokepricesandincomesbyjamesrmarkusen": {
+   "title": "Challenging Core Assumptions of International Trade Modeling: Income and Substitution Elasticities, Choke Prices and Incomes -- by James R. Markusen",
+   "url": "https://www.nber.org/papers/w36191#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "General-equilibrium models along with their numerical simulations often make strong assumptions in order offer analytical solutions and straightforward computation. But off-the-shelf assumptions may be significantly counter-empirical. The ones attacked in this paper are (1) unitary income elasticities of demand. (2) Elasticities of substitution between sectors in upper nests of preferences that are one (Cobb-Douglas) or greater than one. (3) Preferences that tie together income and substitution elasticities. (4) Inability to endogenize zeros in the matrix of trade flows. I circumvent these restrictions by introducing virtual goods which allow models to retain constant-returns CES functions o",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:dynamicallyalignedworkforcegrantaidforpostsecondaryeducationbyrajeevdaroliachuanyiguokangwooknohemilywilcoxwallsronzimmer": {
+   "title": "Dynamically Aligned Workforce Grant Aid for Postsecondary Education -- by Rajeev Darolia, Chuanyi Guo, Kangwook Noh, Emily Wilcox Walls, Ron Zimmer",
+   "url": "https://www.nber.org/papers/w36192#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Many states have introduced workforce aligned grant aid policies with an explicit focus on providing financial aid for postsecondary programs that prepare students for employment in fields that address state workforce needs. These policies seek to create close, explicit ties to specific local industries, and a subset of them are particularly notable for the ability to evolve dynamically along with changing labor market demands. As of July 2025, 30 states have offered at least one such policy, which we term dynamically aligned workforce grant (DAWG) aid, with most introduced in the past decade. We first document the growth and unique features of these state grant aid policies. We then use sta",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:financialstatementanalysisbyitzhakbendavidalexchinco": {
+   "title": "Financial Statement Analysis -- by Itzhak Ben-David, Alex Chinco",
+   "url": "https://www.nber.org/papers/w36193#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Sell-side analysts value stocks by capitalizing a short-term forecast at a reasonable recent multiple. We write down a formal model of both inputs, which reproduces the calculations printed in individual reports to the cent. Analysts build their short-term forecast using financial statement analysis. To make an EPS forecast, analysts start with sales and work down the income statement. At a 10% operating margin, a point of margin moves the EPS forecast about 10× as much as a point of sales growth. The resulting forecast can react to a sales beat even if the analyst chooses not to update his model. Standard tests of over-and under-reaction describe the forecast and not the analyst. Sales grow",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:ademandsidetheoryofdebtintolerancebycaioodantaseugenioirojasfelipesaffiecésarsosapadilla": {
+   "title": "A Demand-side Theory of Debt Intolerance -- by Caio O. Dantas, Eugenio I. Rojas, Felipe Saffie, César Sosa-Padilla",
+   "url": "https://www.nber.org/papers/w36194#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We propose a demand-side theory of sovereign debt intolerance to explain why richer countries sustain higher debt-to-GDP ratios at lower spreads. We build a two-sector model of sovereign default in which rising income levels shift household spending towards non-tradable goods and raise their relative prices. As the default losses are incurred in tradables and scale with the size of the economy, they absorb a larger fraction of tradable income in high-income countries, strengthening their repayment incentives. We show that under homothetic preferences, proportional growth in both sectors leaves debt-to-GDP ratios and sovereign spreads unchanged, regardless of the degree of downward wage rigid",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:investmenttournamentsbyefraimbenmelechnicolascrouzetjaniceceberly": {
+   "title": "Investment Tournaments -- by Efraim Benmelech, Nicolas Crouzet, Janice C. Eberly",
+   "url": "https://www.nber.org/papers/w36195#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "The infrastructure of transformational technologies, such as fiber-optic networks and AI computing capacity, tends to be built in waves. We model this investment as a tournament. Firms build capital to raise their chance of winning and to operate if they do. Moreover, the capital can be reallocated between winners and losers. Firms systematically build too much, because they do not internalize that their investment lowers the chances of their rivals. Quantitatively, firms build almost three times the efficient stock in both the fiber optic and AI races, largely owing to this business stealing incentive. However, excess investment is a poor proxy of welfare losses. Despite being sold in a fir",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:thespatialdistributionofmarkupsbyjonathanbeckerchrisedmondvirgiliumidrigandanielxu": {
+   "title": "The Spatial Distribution of Markups -- by Jonathan Becker, Chris Edmond, Virgiliu Midrigan, Daniel Xu",
+   "url": "https://www.nber.org/papers/w36196#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "How much does the geographic segmentation of the US economy matter for competition and market power? We answer this question using a quantitative spatial model with multi-establishment firms, oligopolistic competition, and endogenously variable markups, calibrated to match US manufacturing data across 170 Economic Areas. We find that spatial frictions have large effects on competition. The reduction in effective competition they create is equivalent to removing a randomly chosen 86% of firms from each sector of an otherwise identical economy without geography. The welfare costs of markups are correspondingly large, 6.8% on average, much higher than the 4.3% implied by that economy without ge",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:justifyingpolicieswithmodelstheroleoffitbychadwkendallpascalniederjakobweber": {
+   "title": "Justifying Policies with Models: The Role of Fit -- by Chad W. Kendall, Pascal Nieder, Jakob Weber",
+   "url": "https://www.nber.org/papers/w36197#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Political candidates justify policies with different interpretations of public data (models). We generalize this setting to a game between two `advisors' with opposing interests, each of whom proposes a model and an action. When the available data cannot rule out either model, a decision-maker choosing between the advisors faces a trade-off between how well each model explains the data (fit) and each action's payoffs. In an experiment, we identify three key types of decision-makers: some weight models by fit, some neglect fit altogether, and others adopt the best-fitting model. Advisors’ models influence decision-makers even when they convey no additional information.",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:agesetsaccountabilityandthebalanceofpowerevidencefromvillagesinruralcongobysaraloweseduardomonteronathannunnjamesarobinson": {
+   "title": "Age Sets, Accountability, and the Balance of Power: Evidence from Villages in Rural Congo -- by Sara Lowes, Eduardo Montero, Nathan Nunn, James A. Robinson",
+   "url": "https://www.nber.org/papers/w36198#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Across much of Africa, political authority rests with older chiefs. Age sets – groups of young men who are initiated together and remain bound as a cohort for life – traditionally provide a counterweight to this authority. We ask whether this social structure shapes the effects of governance interventions that aim to check the power of village chiefs. We implement a randomized intervention in 102 villages in the Democratic Republic of the Congo that gives chiefs grants to purchase and distribute health products and forms committees to oversee them. We randomly vary whether each committee is composed of young men or a diverse set of villagers. We find that young male committees perform better",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:systemicriskinfinancialnetworksrevisiteddebtdilutionasabackdoorbailinbyjasonrdonaldsongiorgiapiacentinoxiaoboyu": {
+   "title": "Systemic Risk in Financial Networks Revisited: Debt Dilution as a Backdoor Bail-in -- by Jason R. Donaldson, Giorgia Piacentino, Xiaobo Yu",
+   "url": "https://www.nber.org/papers/w36199#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We develop a model of interbank networks with random liquidity shocks. Networks of dilutable debt—e.g., long-term, unsecured—facilitate efficient liquidity transfers: Shocked banks pledge interbank claims as collateral for new senior debt, diluting existing debt. Unlike with non-dilutable debt, indebtedness and connectedness are sources of stability, not fragility. Dilution is thus a “backdoor bail-in” that reallocates losses absent a resolution authority, trigger security, or ex post renegotiation. We uncover a class of networks, “exponential networks,” that implement optimal contingent transfers via plain debt. Yet exponential networks are not pairwise stable, whereas some core–periphery n",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:wealthdynamicswithoutstationarityusinequalityandtheracialgapbyjessbenhabibalbertobisinmiluo": {
+   "title": "Wealth Dynamics Without Stationarity: U.S. Inequality and the Racial Gap -- by Jess Benhabib, Alberto Bisin, Mi Luo",
+   "url": "https://www.nber.org/papers/w36200#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We estimate a macroeconomic model of wealth dynamics – driven by stochastic earnings, differential savings, and capital income risk – without imposing any stationarity assumption. Taking the 1962 U.S. wealth distribution as the initial condition, we match the model’s transitional dynamics to the observed 1962-2022 path from the SCF+. The estimated model fits the sharp rise in top wealth shares in this period. It also implies that the observed wealth distribution is far from stationary: the rise in inequality since the 1980s is the early phase of a long transition. We also estimate a substantial racial asymmetry in the return-to-wealth process, beyond differences in earnings, driving the dyna",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:whenspeedbecomesatargetdeadlinesdisclosureandoutcomesinjudicialforeclosureauctionsbyjaneyijianggingerzhejinqiyaozhou": {
+   "title": "When Speed Becomes a Target: Deadlines, Disclosure, and Outcomes in Judicial Foreclosure Auctions -- by Jane Yi Jiang, Ginger Zhe Jin, Qiyao Zhou",
+   "url": "https://www.nber.org/papers/w36201#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Performance targets can improve public-sector throughput while distorting less observable dimensions of quality. This paper studies this trade-off in China's civil and commercial judiciary, where the year-end case-closure rate creates incentives to resolve cases before December 31. Using online judicial foreclosure auctions, we examine how deadline pressure affects judicial timing, information disclosure, and market outcomes. Auction listings increase sharply in late December, consistent with evaluation-driven bunching. At the same cutoff, judges reduce disclosure of risk-related information such as occupancy, leases, and ownership certificate completeness while leaving standardized housing ",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:breakingwithshareholderprimacyvcinvestmentinpbcsbyjunchenfilippomezzanotti": {
+   "title": "Breaking with Shareholder Primacy: VC Investment in PBCs -- by Jun Chen, Filippo Mezzanotti",
+   "url": "https://www.nber.org/papers/w36202#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "This paper studies venture capital (VC) investments in public benefit corporations (PBCs), a novel Delaware corporate form that formally embeds public-benefit objectives alongside shareholders' pecuniary interests. Using newly assembled data on all Delaware PBCs, we find that PBCs raise VC funding at twice the rate of traditional corporations. This pattern partly reflects investor preferences: PBC investment rises when VCs raise impact-oriented funds and falls after anti-ESG policies constrain LPs' pursuit of non-pecuniary objectives. These findings suggest that relaxing shareholder primacy need not impede financing and that PBC status can help match mission-driven entrepreneurs with investo",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:doingregressiondiscontinuitydesignsbyalbertoabadiejoshuaangristbrighamfrandsenjörnsteffenpischke": {
+   "title": "Doing Regression Discontinuity Designs -- by Alberto Abadie, Joshua Angrist, Brigham Frandsen, Jörn-Steffen Pischke",
+   "url": "https://www.nber.org/papers/w36203#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Regression discontinuity (RD) research designs have blossomed since the turn of the century, while new methodological research answers theoretical questions raised by these designs. At their most compelling, RD designs have the awesome causality-revealing power of a randomized controlled trial. But RD is not always as simple as it looks. Pitfalls arise, for instance, when RD running variables are manipulated or discrete. Bandwidth selection remains a bugbear. And many RD designs are complicated by treatment assignment schemes that depend on multiple running variables and multiple cutoffs. This chapter discusses innovative solutions to these and other RD challenges, including estimation and i",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "t:commoditypricesandvolatilityinresponsetoanticipatedclimatechangebyrobertozunigaanamtranwolframschlenkermichaeljroberts": {
+   "title": "Commodity Prices and Volatility in Response to Anticipated Climate Change -- by Roberto Zuniga, A. Nam Tran, Wolfram Schlenker, Michael J. Roberts",
+   "url": "https://www.nber.org/papers/w36204#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Climate change is projected to make crop yields more volatile, raising concerns about food price stability. To assess how much of this increased production volatility competitive storage can absorb, we combine global yield projections for four staple crops from 29 climate models with a storage model in which the yield distribution shifts over time and land supply responds to long-run prices. By 2100, average yields fall 10%and their coefficient of variation rises 75%. Storage more than doubles in response, yet price volatility still rises 42% and large price spikes become 12% more frequent. If storage rules remained at their historical baseline and did not adjust to a changing climate, price",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:thepriceofluckculturalsuperstitionsandpricesettingbyyuriygorodnichenkooleksandrtalaverazhuangchenwu": {
+   "title": "The Price of Luck: Cultural Superstitions and Price Setting -- by Yuriy Gorodnichenko, Oleksandr Talavera, Zhuangchen Wu",
+   "url": "https://www.nber.org/papers/w36205#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Using data from online shopping platforms in China, the United States, and the United Kingdom, we explore how price digits affect price-setting behavior. The estimates for the Chinese sample reveal novel evidence of superstitious price-setting. Chinese sellers frequently use the lucky number “8” in price endings. This pricing point introduces various frictions. Prices with the lucky “8” digits are about 1–4 percentage points less likely to be adjusted. The size of negative price changes to lucky prices is larger and adjustments are more likely to include “8”, indicating lucky prices are used to gain extra demand and higher margin. Depending on the price level, lucky pricing can generate prof",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:goingforbrokerintermediationinhealthinsurancemarketsbyanranlitongliuanthonytlosassonicholastilipman": {
+   "title": "Going for Broker? Intermediation in Health Insurance Markets -- by Anran Li, Tong Liu, Anthony T. Lo Sasso, Nicholas Tilipman",
+   "url": "https://www.nber.org/papers/w36206#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We study the welfare effects of intermediation, highlighting the trade-off between agency distortions and upstream competition. We compile a novel database of contracting relationships between employers, brokers, and health insurers in the New York State employer-sponsored insurance market. Exploiting variation in commission schedules, we document two market distortions. First, brokers introduce agency frictions by steering employers towards more financially lucrative products. Second, they engage in selective contracting with insurers, which softens competitive pressure for employer demand. We develop and estimate an equilibrium model of employer demand, insurer pricing, and broker network ",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:firmsourcingafteraborderclosureevidencefromrwandaugandabyandrewbbernardarnauddyevrejohnspray": {
+   "title": "Firm Sourcing After a Border Closure: Evidence from Rwanda-Uganda -- by Andrew B. Bernard, Arnaud Dyevre, John Spray",
+   "url": "https://www.nber.org/papers/w36207#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "The 2019–2022 Rwanda–Uganda border closure cut off a major sourcing origin for Rwandan importers. Using linked customs and VAT records, we find surviving exposed Rwandan firms show fast substitution toward Tanzania. For a fully exposed firm, one that sourced all its 2013–15 imports from Uganda, the probability of importing from Tanzania almost doubles. Almost half of the firms importing from Tanzania after the border closure had no recorded Tanzanian imports in 2016-18. Product-level records show the limits of this adjustment. Only one disrupted firm–product pair in ten is re-sourced within a year, so import baskets are reallocated rather than restored. There is a large increase in firm exit",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:revisitingresultsonhistoricalimmigrantassimilationandmobilitywithnewdataandlinkingalgorithmsbyranabramitzkyleahplattboustankatherineerikssonmiliu": {
+   "title": "Revisiting Results on Historical Immigrant Assimilation and Mobility with New Data and Linking Algorithms -- by Ran Abramitzky, Leah Platt Boustan, Katherine Eriksson, Mi Liu",
+   "url": "https://www.nber.org/papers/w36208#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "We revisit two papers on immigrant assimilation and mobility (Abramitzky et al., 2014, 2021b) incorporating recently available full-count US census data, new linking algorithms, and improved income score measures. The conclusions in Abramitzky et al. (2014) hold: cross-sectional data overstate immigrant assimilation, linked panel data show less earnings catch-up between immigrant and US-born workers, later arrival cohorts hold lower-paying occupations, and return migrants appear negatively selected. Quantitatively, estimates of immigrants’ initial advantage and the degree of catch up vary with new data, income measure, and linking algorithm, although the qualitative conclusions remain unchan",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "t:designingelectricvehiclesubsidiesforequityandefficiencybyhuntallcottlevikieferhyuksookwontesssnyder": {
+   "title": "Designing Electric Vehicle Subsidies for Equity and Efficiency -- by Hunt Allcott, Levi Kiefer, Hyuk-Soo Kwon, Tess Snyder",
+   "url": "https://www.nber.org/papers/w36209#fromrss",
+   "authors": [],
+   "date": "",
+   "abstract": "Electric vehicle (EV) subsidies have been a central part of global clean energy policy but have raised concerns about regressivity. We evaluate equity-focused EV subsidy designs—buyer income limits, price limits, and used EV subsidies—as implemented in many countries, including through the U.S. Inflation Reduction Act (IRA). We show that in a simple theoretical model, resale price changes can make new and used EV subsidies economically equivalent. Moreover, income-limited new EV subsidies have a higher welfare-weighted marginal value of public funds (MVPF) than used EV subsidies, because the latter benefit higher-income new EV buyers through resale price increases. Using a novel bunching est",
+   "doi": "",
+   "venue": "NBER 新着ワーキングペーパー",
+   "sources": [
+    "NBER 新着ワーキングペーパー"
+   ],
+   "groups": [
+    "global"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "arxiv:2612.47131": {
+   "title": "Nonlinear and State-Dependent Impulse Responses in Structural VARs: A Neural Network Approach",
+   "url": "https://arxiv.org/abs/2612.47131",
+   "authors": [
+    "Carlos Montes-Galdon"
+   ],
+   "date": "2026-12-29",
+   "abstract": "Linear structural VARs assume that the effects of a shock are proportional to its size and the same in every state of the economy, and most nonlinear alternatives specify the form of the nonlinearity in advance. We propose a Structural Monotonic Flow, a structural VAR in which neural networks learn this form and sign restrictions are the source of economic identification. Each variable is an increasing, state-dependent function of one linear combination of the shocks, so the sign restrictions hold for any shock size and in every state. In simulated economies, the method recovers the impulse responses well. In a panel of nine advanced economies, the responses show nonlinearities in the size a",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.46447": {
+   "title": "Dynamic Spatial Panel Structural Equation Models: Estimation, Forecasting, and Shock Propagation",
+   "url": "https://arxiv.org/abs/2612.46447",
+   "authors": [
+    "Giovanni Cerulli"
+   ],
+   "date": "2026-12-29",
+   "abstract": "This paper examines how shocks propagate in dynamic spatial panel structural equation models. We combine equation-by-equation estimation and conditional forecasting with a decomposition of responses by transmission mechanism and destination. At each horizon, we distinguish paths that use only domestic lags, only network links or both. This allows us to separate domestic persistence from effects that leave an economy and return. In a Monte Carlo experiment with 1,000 panels, the estimated impact response is nearly unbiased on average, yet the cumulative response is underestimated in short panels. We apply the model to 50 economies linked by trade in intermediate products. Over a five-year hol",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.46374": {
+   "title": "Complementarity in Program Take-Up: Marginal Treatment Effects in 2$\\times$2 Factorial Experiments with Noncompliance",
+   "url": "https://arxiv.org/abs/2612.46374",
+   "authors": [
+    "Kentaro Kawato"
+   ],
+   "date": "2026-12-29",
+   "abstract": "Policies are often carried out several at a time, and the relation between treatments then matters as well as the effect of each. We study $2\\times2$ factorial experiments in which participants are randomly offered nothing, one of two treatments, or both, and may decline what they are offered. Whether the two treatments are complements or substitutes matters for at least two decisions that a policymaker may face after the experiment. The first is whether to withdraw a treatment, which can also change the use of the one that remains. The second is whether to subsidize one treatment, the other, or their joint use. We build on the framework of marginal treatment effects, which rests on a Roy mo",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.46357": {
+   "title": "End-cut Preference in Regression Trees and Change-Point Tests: Mechanism and Correction",
+   "url": "https://arxiv.org/abs/2612.46357",
+   "authors": [
+    "Danil Fedchenko"
+   ],
+   "date": "2026-12-29",
+   "abstract": "Tests for a change point (structural break) and the regression tree algorithm (CART) divide a sample into two parts by maximizing a contrast between them over all possible divisions. Under the null of no break the maximum diverges and the maximizer concentrates near the ends of the sample, a phenomenon known as the end-cut preference. For structural break testing this means that fixed critical values cannot be used and small breaks are hard to date; for trees it produces unbalanced nodes, which slow down convergence. The cause of this behavior is correlation: the values of the statistic are nearly uncorrelated near the ends of the sample and highly correlated near the middle, so the ends off",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.46281": {
+   "title": "Empirical Processes for Two-Way Clustered Panels with Serial Dependence: A Stochastic Dominance Application",
+   "url": "https://arxiv.org/abs/2612.46281",
+   "authors": [
+    "Ulrich Hounyo",
+    "Jiahao Lin",
+    "Xiaojun Song"
+   ],
+   "date": "2026-12-29",
+   "abstract": "We study the empirical process for two-way clustered panels with serially dependent common and idiosyncratic shocks. We derive the joint limit of the unit projection, time projection and residual process at their respective rates and establish a uniform wild bootstrap approximation. Gaussian approximation holds if and only if the fourth cumulants of the scaled increments vanish uniformly. Under this condition and a variance lower bound, the coverage of a band based on a corrected covariance kernel converges uniformly to its nominal level. A second band guarantees at least nominal asymptotic coverage uniformly over the full model and is uniformly exact under nondegeneracy. For first- and seco",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.46276": {
+   "title": "Identification and Estimation of Endogenous Link Effects under Partition Design",
+   "url": "https://arxiv.org/abs/2612.46276",
+   "authors": [
+    "Lin Chen"
+   ],
+   "date": "2026-12-29",
+   "abstract": "This paper studies the effect of a link between two units on an outcome of the pair when units are randomly assigned to groups. Same-group status is a natural instrument for the link. However, an assignment to groups changes many links at the same time, and these other links may also affect the outcome. We show that same-group status then identifies the direct effect of the link plus a multiple of the spillover effect from the other links. To separate the two effects, we use the expected link and the expected exposure to the other links given the assignment, and we subtract from each its mean over the known design. These two instruments identify the two effects under a rank condition. When t",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.45694": {
+   "title": "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale",
+   "url": "https://arxiv.org/abs/2612.45694",
+   "authors": [
+    "Pedro C. Pimentel",
+    "Fernando S. de Paiva",
+    "Herlani A. B. Junior"
+   ],
+   "date": "2026-12-29",
+   "abstract": "Generative Artificial Intelligence (GenAI) is increasingly entering customer service through two organizational configurations: automation of customer-facing interactions and augmentation of frontline employees. This paper examines both configurations in production operations at a Brazilian mobility and payments platform. Study 1 analyzes daily chatbot-containment rates before and after the introduction of GenAI in a customer-facing chatbot. Mean daily containment was higher during the GenAI period across all comparison windows, although interrupted time-series estimates varied by window. Study 2 draws on an initial panel covering 5,611 operator-month observations for 1,219 operators. Using ",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "cs.HC",
+    "cs.AI",
+    "cs.CY",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.45560": {
+   "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+   "url": "https://arxiv.org/abs/2612.45560",
+   "authors": [
+    "Xuan Chen",
+    "Shuo Wang",
+    "Yi Zhang",
+    "Wendy Jung",
+    "Rui Song",
+    "Hengrui Cai",
+    "Wei Zhang",
+    "Di Zeng",
+    "Vincent Gao"
+   ],
+   "date": "2026-12-28",
+   "abstract": "Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support. Existing causal agents focus on individual stages, and they largely leave the decision of whether to estimate to the user. In this work, we introduce CAUSA, a multi-agent system that turns a natural-language question into a credibility-scored causal report and refuses to estimate when the data cannot support identification. CAUSA uses a credibility gate that aggregates continuous assumption diagnostics with a weakest-link safeguard, while deterministic code, rather than the LLM, makes",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "cs.AI",
+    "cs.CL",
+    "cs.LG",
+    "econ.EM",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.45531": {
+   "title": "Matrix Mixed-Frequency Three-Pass Regression Filter: Estimation, Inference, and Nowcasting",
+   "url": "https://arxiv.org/abs/2612.45531",
+   "authors": [
+    "Matteo Barigozzi",
+    "Davide Delfino",
+    "Massimiliano Marcellino"
+   ],
+   "date": "2026-12-28",
+   "abstract": "We develop the Matrix Mixed-Frequency Three-Pass Regression Filter (Matrix MF-TPRF) for nowcasting with high-dimensional and incomplete matrix-valued predictor panels with mixed frequencies and ragged edges. The method exploits the multidimensional structure of the data both to impute missing observations and to extract target-relevant monthly matrix factors using quarterly proxies. The estimated targeted factors enter unit-specific U-MIDAS regressions, allowing nowcasts to be updated every month as new information becomes available. We derive convergence rates and asymptotic normality for the estimated loadings, targeted factors, and regression coefficients, both for complete and imputed pa",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.45254": {
+   "title": "Synthetic Counterfactual Networks",
+   "url": "https://arxiv.org/abs/2612.45254",
+   "authors": [
+    "Chen-Wei Hsiang"
+   ],
+   "date": "2026-12-28",
+   "abstract": "We propose the Synthetic Counterfactual Network method for imputing how a network would respond to a treatment intervention observed only in other networks. Researchers observe a target network and a fixed number of donor networks before the intervention, and only the donors are observed after the intervention, with the estimand being the post-intervention counterfactual link probability of each pair in the target network. However, the challenges arise from the fact that networks differ in size, lack node correspondence, and consist of two entangled sources of heterogeneity: the difference in distributions of individual latent characteristics and the network-specific formation environments. ",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.ME",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.45246": {
+   "title": "Minimax-Optimal Estimation and Debiased Inference for Sparse Neural Network Regression",
+   "url": "https://arxiv.org/abs/2612.45246",
+   "authors": [
+    "Masahiro Kato"
+   ],
+   "date": "2026-12-28",
+   "abstract": "This study considers nonparametric regression with neural networks. We model the regression function by sparse neural networks; that is, a small number of the weights and biases are nonzero, while the number of parameters may exceed the sample size. For neural networks trained with an $\\ell_1$ penalty, we first show that the estimated regression function attains the minimax rate for the squared estimation error, up to logarithmic factors, when the regression function is a composition of functions in Besov spaces. Then, for a penalized estimator near a sparse parameter whose neural network approximates the regression function, we apply the debiased Lasso, where the derivatives of the neural n",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "stat.ML",
+    "cs.LG",
+    "econ.EM",
+    "math.ST",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.45041": {
+   "title": "A Utility-Grounded Language Model for Mode Choice Across Heterogeneous Travel Surveys",
+   "url": "https://arxiv.org/abs/2612.45041",
+   "authors": [
+    "Tareq Alsaleh",
+    "Bilal Farooq"
+   ],
+   "date": "2026-12-28",
+   "abstract": "We develop a utility-grounded language model (UtilityLM) for mode choice that learns from heterogeneous travel surveys within a single architecture while retaining survey-specific variables and explicitly accommodating missing information. A domain-specific survey language represents traveller characteristics, trip conditions and transport alternatives through a common vocabulary and grammar. The model combines two complementary learning heads through a shared decoder: an autoregressive language-modelling head that predicts successive tokens and a utility head grounded in random utility maximization theory that ensures behavioural consistency in responses to service attributes. The framework",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "cs.AI",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.44858": {
+   "title": "Inference for sparse autoregressive conditional duration models with possibly infinite mean",
+   "url": "https://arxiv.org/abs/2612.44858",
+   "authors": [
+    "Jonas Striaukas",
+    "Jan Gabriel Roth"
+   ],
+   "date": "2026-12-28",
+   "abstract": "We develop estimation and inference methods for autoregressive conditional duration models with a high-dimensional vector of covariates and sparse coefficients. Exploiting a log-linear representation of the model, we propose two estimation procedures under distinct exogeneity conditions. The first combines least-squares LASSO with quasi-maximum likelihood estimation, while the second alternates between these two steps to accommodate dependence between covariates and the latent state. We establish convergence rates for the resulting estimators in a high-dimensional setting and develop a de-biased inference procedure for individual covariate effects that accounts for estimation of the autoregr",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "math.ST",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.44373": {
+   "title": "Moment Characterizations and Nonparametric Testing for Stochastic Orders",
+   "url": "https://arxiv.org/abs/2612.44373",
+   "authors": [
+    "Lan Bu",
+    "Ning Cai"
+   ],
+   "date": "2026-12-28",
+   "abstract": "We use classical moment problems to obtain a unified characterization of stochastic orders. Under mild determinacy conditions, each order we study holds if and only if every matrix in an associated sequence of Hankel or Toeplitz matrices constructed from generalized moments is positive semidefinite. Our results cover the usual stochastic order, $s$-increasing convex orders, infinite-order stochastic dominance, uniform stochastic ordering, and Lorenz dominance, among other stochastic orders. We use these characterizations to develop two nonparametric tests, a pooled permutation procedure (PPP) and a novel cross-fitted eigen-projection (CFEP) test. CFEP offers a new testing method that does no",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "math.ST",
+    "econ.EM",
+    "q-fin.ST"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.43999": {
+   "title": "Can location data explain logistics clusters? Spatial feedback, correlated shocks and graph neural networks",
+   "url": "https://arxiv.org/abs/2612.43999",
+   "authors": [
+    "Kailai Wang"
+   ],
+   "date": "2026-12-27",
+   "abstract": "Warehouses cluster because firms benefit from each other (feedback) or because neighboring zones share advantages that the data do not record. Only feedback implies that a subsidized warehouse brings others to nearby zones. This paper examines when a spatial Durbin model (SDM) or a graph neural network can distinguish the two. On a single graph, exchanging the coefficients of feedback and correlated shocks leaves the distribution of outcomes unchanged once the covariate function absorbs a spillover term, and no third model fits if zone-level shocks are uncorrelated. A limit on how far covariates act can identify feedback, as can persistent and yearly shocks that spread differently if feedbac",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.43979": {
+   "title": "Identification Contacts: Inference on Policy Effects with Discrete Outcomes",
+   "url": "https://arxiv.org/abs/2612.43979",
+   "authors": [
+    "Ulrich Hounyo"
+   ],
+   "date": "2026-12-27",
+   "abstract": "Judge-leniency designs are often tested by sorting judges into groups by their estimated leniency and comparing outcomes across groups. When a judge's leniency is close to a group boundary, sampling error can put that judge in the wrong group, and a valid design can then fail the test. In a simulation with 20,000 cases, a recent test rejects a valid design 37 percent of the time at the five percent level, although its bootstrap re-estimates the groups. The same uncertainty limits the power of every valid test. I propose a test that compares judges in pairs and allows for pairs ranked in the wrong order. It controls size however close the judges are to the boundaries, and it detects small vio",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.43978": {
+   "title": "Testing the Judge Leniency Design: When Judges Are Hard to Rank",
+   "url": "https://arxiv.org/abs/2612.43978",
+   "authors": [
+    "Ulrich Hounyo"
+   ],
+   "date": "2026-12-27",
+   "abstract": "Judge-leniency designs are often tested by sorting judges into groups by their estimated leniency and comparing outcomes across groups. When a judge's leniency is close to a group boundary, sampling error can put that judge in the wrong group, and a valid design can then fail the test. In a simulation with 20,000 cases, a recent test rejects a valid design 37 percent of the time at the five percent level, although its bootstrap re-estimates the groups. The same uncertainty limits the power of every valid test. I propose a test that compares judges in pairs and allows for pairs ranked in the wrong order. It controls size however close the judges are to the boundaries, and it detects small vio",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.AP",
+    "stat.ME"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.43723": {
+   "title": "A Credible ATT for Staggered Difference-in-Differences",
+   "url": "https://arxiv.org/abs/2612.43723",
+   "authors": [
+    "Parush Arora"
+   ],
+   "date": "2026-12-27",
+   "abstract": "Difference-in-differences relies on parallel trends, which often fails to hold exactly. In staggered designs, where cohorts adopt treatment at different dates, the assumption is often more believable for some cohorts than for others. This difference plays no role in the average treatment effect on the treated (ATT), which weights cohorts by their size. We propose the credible ATT, which makes it part of the definition. The result is a causal effect for a population that includes every cohort but leans towards those that tend to stay closer to parallel trends. We estimate it with a Bayesian model that learns from the pre-trends of all cohorts how far each one tends to depart from parallel tre",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.42840": {
+   "title": "PolicyPFN, a Pretrained Transformer for Estimating Policy Effects from Panel Data",
+   "url": "https://arxiv.org/abs/2612.42840",
+   "authors": [
+    "Atta ul Mustafa"
+   ],
+   "date": "2026-12-26",
+   "abstract": "Estimates of policy effects often depend on the method used. This paper introduces PolicyPFN, a transformer pretrained on approximately 43 million simulated panels that estimates the effect of a policy in a new panel without further training. The model predicts the outcomes that treated units would have experienced in the absence of the policy and reports the estimated effect with a 90 percent interval. Its accuracy is evaluated by assigning placebo policies, whose true effect is zero, to 23 public panels on employment, crime, health, public finance and other topics. On twelve panels that were not used during development, PolicyPFN reduces the root mean squared error by 41 percent relative t",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM",
+    "stat.ME",
+    "stat.ML"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.42648": {
+   "title": "LASSO for Predictive Regression: Evidence from the Chinese Stock Market",
+   "url": "https://arxiv.org/abs/2612.42648",
+   "authors": [
+    "Zhan Gao",
+    "Ziwei Mei",
+    "Zhentao Shi",
+    "Wenyu Zhou"
+   ],
+   "date": "2026-12-26",
+   "abstract": "This paper reviews recent LASSO theory for predictive regressions with high dimensionality, and evaluates its practical implications. In the empirical application, we forecast the return on the Shanghai Stock Exchange Composite Index using macroeconomic predictors and signals aggregated from firm characteristics. LASSO outperforms alternative methods in various designs. Our inference procedure identifies dividend yield as a salient predictor, while other signals are informative only in some specific time periods. The results show that predictor scaling and persistence are central to regularized return prediction, and that prediction, inference, and variable selection call for different LASSO",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.42488": {
+   "title": "IV Inference Robust to Weak Identification and Treatment Effect Heterogeneity",
+   "url": "https://arxiv.org/abs/2612.42488",
+   "authors": [
+    "Runtong Ding",
+    "Luther Yap"
+   ],
+   "date": "2026-12-26",
+   "abstract": "We consider inference for the two-stage-least-squares (TSLS) estimand in the instrumental variables (IV) setting with a fixed number of random instruments that is simultaneously robust to heterogeneity in treatment effects and identification strength. We contribute two valid score tests. The first test splits the sample into two independent folds, one of which calibrates the nuisance feature in a first step, while the other constructs the score statistic in the second step. It is asymptotically equivalent to the Wald test under strong identification and a first step that vanishes sufficiently slowly relative to signal strength. The second test adapts a general-purpose Berger-Boos inference p",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.42420": {
+   "title": "Explainable Pooled Hybrid Forecasting of Unemployment with Shapley Attributions and Phase-Plane Cycles",
+   "url": "https://arxiv.org/abs/2612.42420",
+   "authors": [
+    "Diego Alejandro Manrique-Cabezas",
+    "Guberney Muñetón-Santa",
+    "Andrés Marino Álvarez-Meza"
+   ],
+   "date": "2026-12-25",
+   "abstract": "Unemployment rates underpin policymakers' decisions. Yet short seasonal series hinder joint accuracy and explanation. We introduce a pooled seasonal autoregressive-neural hybrid (PSANH) forecaster that learns each economy's seasonality for accurate, explainable forecasts. Its four components are: (i) data-driven starting levels for seasonality; (ii) a pooled hybrid forecaster; (iii) post-hoc lenses: Shapley shares per input group and Hamiltonian (rotation and damping) planes of observed cycles; and (iv) conformal intervals from past group errors. Changes in 28 economies' unemployment (ILOSTAT, Eurostat) were scored against seven statistical, machine-learning and neural baselines, with interv",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "cs.LG",
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "arxiv:2612.42106": {
+   "title": "Regression Discontinuity in Time",
+   "url": "https://arxiv.org/abs/2612.42106",
+   "authors": [
+    "Haojiao Zhao",
+    "Xiaojun Song"
+   ],
+   "date": "2026-12-25",
+   "abstract": "We study regression discontinuity in time (RDiT) when a policy begins at a known date and every observed unit is treated thereafter. Under no anticipation and continuity of the unconditional potential outcome means, the jump in the observed mean identifies the average treatment effect at the cutoff. We derive the joint limiting distribution of local linear estimators of the outcome and covariate jumps under local stationarity and weak dependence. Relative to no adjustment, pooled weighted least squares (WLS) can reduce the average single-period variance of the two adjusted outcomes yet increase the asymptotic variance of the estimated jump. Among linear adjustments with a common coefficient ",
+   "doi": "",
+   "venue": "arXiv econ.EM",
+   "sources": [
+    "arXiv econ.EM(計量経済学)"
+   ],
+   "groups": [
+    "ecm"
+   ],
+   "countries": [],
+   "tags": [
+    "econ.EM"
+   ],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2783439": {
+   "title": "Robust inference for many restrictions via cross-fitting: Application to testing for peer effects",
+   "url": "https://doi.org/10.1080/07350015.2026.2783439",
+   "authors": [
+    "Yukitoshi Matsushita",
+    "Masaya Nishihata",
+    "Taisuke Otsu"
+   ],
+   "date": "2026-12-29",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2783439",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": true,
+   "lang": "en"
+  },
+  "doi:10.1080/07350015.2026.2784946": {
+   "title": "Dimension-Reduced Wald Tests for High-Dimensional Quantile Regression Models",
+   "url": "https://doi.org/10.1080/07350015.2026.2784946",
+   "authors": [
+    "Yakun Liang",
+    "Jiang Jiancheng",
+    "Jiang Xuejun"
+   ],
+   "date": "2026-12-29",
+   "abstract": "",
+   "doi": "10.1080/07350015.2026.2784946",
+   "venue": "Journal of Business & Economic Statistics",
+   "sources": [
+    "Journal of Business & Economic Statistics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1016/j.jfineco.2026.104426": {
+   "title": "Shared culture and technological innovation: Evidence from corporate R&D teams",
+   "url": "https://doi.org/10.1016/j.jfineco.2026.104426",
+   "authors": [
+    "Tristan Fitzgerald",
+    "Xiaoding Liu"
+   ],
+   "date": "2027-01-01",
+   "abstract": "",
+   "doi": "10.1016/j.jfineco.2026.104426",
+   "venue": "Journal of Financial Economics",
+   "sources": [
+    "Journal of Financial Economics"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": false,
+   "econometrics": false,
+   "lang": "en"
+  },
+  "doi:10.1016/j.japwor.2026.101397": {
+   "title": "Female transitions from non-regular to regular employment: An empirical analysis using the Japanese Panel Study of Employment Dynamics",
+   "url": "https://doi.org/10.1016/j.japwor.2026.101397",
+   "authors": [
+    "Takuma Kawamoto"
+   ],
+   "date": "2027-03-01",
+   "abstract": "",
+   "doi": "10.1016/j.japwor.2026.101397",
+   "venue": "Japan and the World Economy",
+   "sources": [
+    "Japan and the World Economy"
+   ],
+   "groups": [
+    "journal"
+   ],
+   "countries": [],
+   "tags": [],
+   "first_seen": "2026-12-31",
+   "japan": true,
    "econometrics": false,
    "lang": "en"
   }
@@ -55511,6 +57376,41 @@
     "CiNii:ファイナンス 実証": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)"
    },
    "new": 24
+  },
+  {
+   "date": "2026-12-31 10:58",
+   "counts": {
+    "日本銀行(WP・日銀レビュー等)": 4,
+    "RIETI ディスカッション・ペーパー": 169,
+    "内閣府 経済社会総合研究所(ESRI)": 1,
+    "金融庁(金融研究センター等)": 0,
+    "NEP 計量経済学 (nep-ecm)": 31,
+    "NEP 計量時系列 (nep-ets)": 14,
+    "NEP 東南・東アジア (nep-sea)": 6,
+    "NEP 金融市場 (nep-fmk)": 7,
+    "NEP 金融政策 (nep-mon)": 29,
+    "NEP 銀行 (nep-ban)": 20,
+    "NEP コーポレートファイナンス (nep-cfn)": 6,
+    "NBER 新着ワーキングペーパー": 41,
+    "arXiv econ.EM(計量経済学)": 100,
+    "Econometrica": 0,
+    "Journal of Econometrics": 4,
+    "Journal of Business & Economic Statistics": 19,
+    "Journal of Financial Economics": 6,
+    "Journal of Finance": 5,
+    "Review of Financial Studies": 4,
+    "Japan and the World Economy": 4,
+    "Journal of the Japanese and International Economies": 1
+   },
+   "errors": {
+    "OpenAlex:日本の研究機関の著者を含む論文": "HTTPError: HTTP Error 401: Unauthorized",
+    "OpenAlex:タイトル・抄録に Japan を含む論文": "HTTPError: HTTP Error 401: Unauthorized",
+    "CiNii:計量経済": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)",
+    "CiNii:実証分析 経済": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)",
+    "CiNii:実証分析 金融": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)",
+    "CiNii:ファイナンス 実証": "CINII_APPID が未設定のため省略しました(手順書のステップ5参照)"
+   },
+   "new": 78
   }
  ]
 }

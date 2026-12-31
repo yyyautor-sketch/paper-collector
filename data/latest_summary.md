@@ -1,39 +1,49 @@
-# 論文新着コレクター 2026-12-28 10:43
+# 論文新着コレクター 2026-12-31 10:58
 
-今回の新着は **24 本** です。
+今回の新着は **78 本** です。
 一覧ページ(絞り込み・検索ができます): https://yyyautor-sketch.github.io/paper-collector/
 
-## 日本の機関・日本語論文 (2)
-- [（日銀レビュー）進化する決済システムと中央銀行の役割](http://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm)
-- [「「21世紀日本社会のウェルビーイング・幸福」に関する研究会」報告書](https://www.esri.cao.go.jp/jp/esri/prj/hou/houkoku_91-100.html)
+## 計量経済学 (33)
+- [Synthetic controls meet Lucas! Unifying causal effects and structural decompositions](https://d.repec.org/n?u=RePEc:ecb:ecbwps:20263313&r=&r=ecm)
+- [Hereâ€™s the Lo-Down: A Lomax / Lognormal Mixture Model for Medical Expenditure Data](https://d.repec.org/n?u=RePEc:hai:wpaper:202606&r=&r=ecm)
+- [Modeling Spatial Pollution Dynamics under Irregular Sampling, Missing Values, and Outliers](https://d.repec.org/n?u=RePEc:tin:wpaper:20260093&r=&r=ecm)
+- [Beyond Constant Markups. Identifying the Export Elasticity under Strategic Pricing](https://d.repec.org/n?u=RePEc:ssb:dispap:1041&r=&r=ecm)
+- [Some thoughts on modified X-11 seasonal adjustments for time series with complex seasonality](https://d.repec.org/n?u=RePEc:zbw:bubdps:344817&r=&r=ecm)
+- [Valid Inference with AI-Generated Covariates in Clustered Business Panels: Informative Validation, Temporal Contamination and Stabilization](https://d.repec.org/n?u=RePEc:arx:papers:2612.02996&r=&r=ecm)
+- [Difference-in-differences with fractional filtering](https://d.repec.org/n?u=RePEc:cpl:wpaper:2603&r=&r=ecm)
+- [Sparse latent class analysis for dichotomous responses: post-estimation refinement via item-level pseudo-likelihood](https://d.repec.org/n?u=RePEc:ehl:lserod:140945&r=&r=ecm)
+- [Doing Aggregative Economics with Disaggregate Data](https://d.repec.org/n?u=RePEc:fip:fedlwp:104158&r=&r=ecm)
+- [Refining disaster risk assessment through heterogeneity inference](https://d.repec.org/n?u=RePEc:tse:wpaper:132377&r=&r=ecm)
+- [Nonlinear and State-Dependent Impulse Responses in Structural VARs: A Neural Network Approach](https://arxiv.org/abs/2612.47131)
+- [Dynamic Spatial Panel Structural Equation Models: Estimation, Forecasting, and Shock Propagation](https://arxiv.org/abs/2612.46447)
+- [Complementarity in Program Take-Up: Marginal Treatment Effects in 2$\times$2 Factorial Experiments with Noncompliance](https://arxiv.org/abs/2612.46374)
+- [End-cut Preference in Regression Trees and Change-Point Tests: Mechanism and Correction](https://arxiv.org/abs/2612.46357)
+- [Empirical Processes for Two-Way Clustered Panels with Serial Dependence: A Stochastic Dominance Application](https://arxiv.org/abs/2612.46281)
+- …ほか 18 本は一覧ページで
 
-## 計量経済学 (14)
-- [Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch](https://arxiv.org/abs/2612.41248)
-- [Comparing effects in additive models with applications to electricity prices](https://arxiv.org/abs/2612.41048)
-- [Sequential ABCs to Estimate Nonlinear DSGEs](https://arxiv.org/abs/2612.40644)
-- [Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices](https://arxiv.org/abs/2612.40219)
-- [On Nonlinear Eigenvalue Methods for Estimation and Identification-Robust Inference in Moment Restriction Models](https://arxiv.org/abs/2612.40205)
-- [Gradient descent updates for a projection-based test of regression specification](https://arxiv.org/abs/2612.40192)
-- [AKM When Mobility May Be Endogenous](https://arxiv.org/abs/2612.39980)
-- [Mobility indices for Markov processes with continuous state space](https://arxiv.org/abs/2612.39330)
-- [Weak Identification in Nonparametric Instrumental Variables Models](https://arxiv.org/abs/2612.39251)
-- [Regret Lower Bounds for Best-of-Both-Worlds Bandits under Self-Bounding Constraints](https://arxiv.org/abs/2612.38682)
-- [Point Estimation for Sensitivity Families](https://arxiv.org/abs/2612.38496)
-- [Efficient Estimation of Sharp Bounds in a Class of Potential Outcomes Models](https://arxiv.org/abs/2612.38350)
-- [Testing High-Dimensional Forecasts against Autoregressive Benchmarks](https://arxiv.org/abs/2612.38230)
-- [Price Elasticities in Mixed Logit Demand Models](https://arxiv.org/abs/2612.38142)
+## 経済・金融WP全般 (41)
+- [The Macroeconomic Effects of a Crypto Winter -- by Francesco Bianchi, Guillermo Ordoñez, David E. Rappoport](https://www.nber.org/papers/w36167#fromrss)
+- [In Search of Geoeconomic Payoffs -- by Andrei A. Levchenko, Nitya Pandalai-Nayar, Henry Young](https://www.nber.org/papers/w36168#fromrss)
+- [The Limits of AI Trading -- by Winston Wei Dou, Itay Goldstein, Zigang Li, Liyan Yang](https://www.nber.org/papers/w36170#fromrss)
+- [When Does AI's Bitter Lesson Hold? -- by Joshua S. Gans](https://www.nber.org/papers/w36172#fromrss)
+- [Human Decisions and Machine Predictions in Multistage Systems -- by E. Jason Baron, Will S. Dobbie, Richard Lombardo, Ashesh Rambachan, Joseph P. Ryan](https://www.nber.org/papers/w36173#fromrss)
+- [Intergenerational Correlation in Mortality: The Role of Chronic Conditions -- by Dan Zeltzer, Liran Einav, Joseph Rashba, Nicholas Scott-Hearn, Ran D. Balicer](https://www.nber.org/papers/w36174#fromrss)
+- [International Currency Competition -- by Christopher Clayton, Amanda Dos Santos, Matteo Maggiori, Jesse Schreger](https://www.nber.org/papers/w36175#fromrss)
+- [The Missing Covariance: Perceived Consumption Risk and Household Portfolio Choice -- by Olivier Coibion, Yuriy Gorodnichenko, Kiyea Jin, Michael Weber](https://www.nber.org/papers/w36176#fromrss)
+- [What Do Certifications Certify? -- by Mark L. Egan, Gregor Matvos, Amit Seru, Hanbin Yang](https://www.nber.org/papers/w36177#fromrss)
+- [Lottery-Based Estimates of the Effects of Denver Public Schools’ Preschool -- by Parag A. Pathak, Anand V. Shah](https://www.nber.org/papers/w36178#fromrss)
+- [Double Duty: A Subsidy Design for Quality Promotion and Price Discipline -- by Colleen Carey, Ying Fan, Yiyi Zhou](https://www.nber.org/papers/w36179#fromrss)
+- [Data-Center Backlash and Political Risk to the AI Build-Out -- by Junho Choi, Harrison Hong](https://www.nber.org/papers/w36180#fromrss)
+- [The Economics of Adolescence - A Changing Critical Period -- by Adriana Lleras-Muney, Tauhidur Rahman, Carson Zhang](https://www.nber.org/papers/w36181#fromrss)
+- [Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking -- by Ahmad Lashkaripour, Ina Simonovska](https://www.nber.org/papers/w36182#fromrss)
+- [Beyond Stars: A Bayesian Shapley Framework for Model Comparison with an Application to the Phillips Curve -- by David Rapach, Tao Zha](https://www.nber.org/papers/w36183#fromrss)
+- …ほか 26 本は一覧ページで
 
-## 経済・金融WP全般 (5)
-- [The ability of mutual fund managers to identify underpriced securities and the relation between fund turnover and performance](https://d.repec.org/n?u=RePEc:zbw:cfrwps:345297&r=&r=fmk)
-- [Forecasting Index Rebalancing with Private Inventories](https://d.repec.org/n?u=RePEc:arx:papers:2612.11507&r=&r=fmk)
-- [Cross-Market Hedging in High Frequency: Lessons from the Greeks](https://d.repec.org/n?u=RePEc:dnb:dnbwpp:878&r=&r=fmk)
-- [Do Green Bonds Change How Banks Lend? Evidence from Post-Issuance Credit Allocation](https://d.repec.org/n?u=RePEc:bon:boncrc:crctr224_2025_809&r=&r=fmk)
-- [Asset Pricing when Traders Produce Payoff through Hard Computational Search](https://d.repec.org/n?u=RePEc:cam:camdae:26103&r=&r=fmk)
-
-## 主要学術誌 (3)
-- [Corrigendum to “Fast and accurate variational inference for models with many latent variables” [Journal of Econometrics,Volume 230, Issue 2, 339-362]](https://doi.org/10.1016/j.jeconom.2026.106371)
-- [0DTE Option Pricing](https://doi.org/10.1111/jofi.70112)
-- [Data-driven technologies and firm boundaries: Insourcing without reshoring](https://doi.org/10.1016/j.japwor.2026.101395)
+## 主要学術誌 (4)
+- [Robust inference for many restrictions via cross-fitting: Application to testing for peer effects](https://doi.org/10.1080/07350015.2026.2783439)
+- [Dimension-Reduced Wald Tests for High-Dimensional Quantile Regression Models](https://doi.org/10.1080/07350015.2026.2784946)
+- [Shared culture and technological innovation: Evidence from corporate R&D teams](https://doi.org/10.1016/j.jfineco.2026.104426)
+- [Female transitions from non-regular to regular employment: An empirical analysis using the Japanese Panel Study of Employment Dynamics](https://doi.org/10.1016/j.japwor.2026.101397)
 
 ## 取得できなかった情報源
 - OpenAlex:日本の研究機関の著者を含む論文: HTTPError: HTTP Error 401: Unauthorized
